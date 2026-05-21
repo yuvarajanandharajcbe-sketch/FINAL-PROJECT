@@ -1,0 +1,1501 @@
+Order_ID,Order_Date,Customer_Name,Region,Product,Category,Quantity,Unit_Price,Sales_Amount,Payment_Status,Discount_Applied,Discount_Percentage,GST_Percentage,Payment_Mode,Priority,Return_Status,Quarter,Country,City,Sales_Rep
+2001,03-01-2024,Anita  Verma ,South,Mobile,Tech,2,55000,,Paid,,,0,,,Returned,2024-Q1,India,Chennai,Sales Rep B
+2002,05-01-2024,,South,Monitor,Tech,-1,800,,Pending,Yes,5,,Card,Low,Returned,2024-Q1,india ,Mumbai,Sales Rep A
+2003,03-01-2024,Kavya Nair,East,Printer,Electronics,5,55000,275000,Cancelled,No,,0,UPI,High,,2024-Q2,INDIA,,
+2007,05-01-2024,,East,Mobile,Electronics,2,800,10000,,No,0,0,Online,Medium,,2024-Q1,INDIA,Bangalore,Sales Rep A
+2005,01-01-2024,Kavya Nair,South,Keyboard,Tech,2,500,1000,paid,Yes,15,,Card,Medium,,2024-Q2,India,Chennai,Sales Rep A
+2006,03-01-2024,Rahul Sharma,South,Keyboard,Tech,5,20000,10000,Pending,Yes,15,,UPI,Medium,Not Returned,2024-Q1,India,,
+2008,04-01-2024,Kavya Nair,East,Keyboard,Electronics,5,12000,60000,Cancelled,,0,28,Card,High,Not Returned,2024-Q2,India,Bangalore,Sales Rep A
+2009,05-01-2024,Meera Iyer,South,Keyboard,Electronics,2,500,10000,Cancelled,No,,18,Offline,Low,Returned,2024-Q3,INDIA,Mumbai,
+2012,01-02-2024,Kavya Nair,South,Laptop,Electronics,1,20000,-5000,Cancelled,,0,18,Online,High,Not Returned,2024-Q1,INDIA,Chennai,
+2010,03-01-2024,Anita  Verma ,North,Mobile,Tech,5,55000,9999,Paid,Yes,15,0,,Medium,Returned,2024-Q3,india ,,Sales Rep B
+2011,04-01-2024,Anita  Verma ,South ,Printer,Tech,3,800,2400,Cancelled,Yes,10,,Card,,,2024-Q2,India,Chennai,Sales Rep B
+2015,01-01-2024,,South ,Laptop,Electronics,3,12000,36000,Cancelled,,0,0,Offline,Medium,Not Returned,2024-Q2,india ,Chennai,Sales Rep C
+2019,03-01-2024,,East,Printer,Electronics,5,15000,75000,Paid,No,,0,Online,Medium,,2024-Q2,India,Delhi,Sales Rep A
+2023,01-01-2024,Arjun Singh,South,Mouse,Electronics,5,15000,9999,Cancelled,Yes,10,,,Medium,Returned,2024-Q1,India,Bangalore,Sales Rep A
+2024,04-01-2024,Meera Iyer,South,Tablet,Electronics,2,500,1000,Cancelled,Yes,15,0,UPI,Medium,Returned,2024-Q2,india ,Delhi,Sales Rep B
+2025,04-01-2024,Arjun Singh,East,Printer,Electronics,2,55000,110000,Pending,No,,,,Low,Returned,2024-Q1,india ,Chennai,
+2017,01-01-2024,Kavya Nair,West,Keyboard,Tech,2,20000,,paid,Yes,,0,Offline,High,,2024-Q1,INDIA,Chennai,Sales Rep C
+2027,03-01-2024,Kavya Nair,East,Mouse,Electronics,3,12000,-5000,Cancelled,No,,28,UPI,Low,Not Returned,2024-Q3,india ,,Sales Rep B
+2031,01-02-2024,Meera Iyer,South ,Monitor,Electronics,5,12000,,,Yes,0,,Offline,,,2024-Q3,INDIA,,
+2032,05-01-2024,,South ,Monitor,Electronics,5,12000,5000,Cancelled,No,15,28,Offline,Low,,2024-Q2,INDIA,Chennai,
+2021,03-01-2024,Arjun Singh,South ,Mobile,Tech,1,500,500,Pending,Yes,10,,Card,High,Returned,2024-Q3,india ,Delhi,Sales Rep A
+2022,03-01-2024,Anita  Verma ,West,Keyboard,Tech,1,20000,20000,Completed,,0,0,Online,Medium,,2024-Q1,india ,,Sales Rep B
+2041,05-01-2024,Arjun Singh,East,Printer,Electronics,5,12000,60000,Paid,No,15,18,UPI,,Not Returned,2024-Q1,india ,Delhi,Sales Rep B
+2049,01-02-2024,Kavya Nair,North,Mobile,Electronics,3,500,,Completed,No,,,Card,High,Returned,2024-Q2,INDIA,Delhi,Sales Rep C
+2050,03-01-2024,Meera Iyer,South ,Mouse,Electronics,1,500,500,Completed,Yes,,18,Offline,Low,Returned,2024-Q1,India,Chennai,
+2026,03-01-2024,Vikram Rao,East,Monitor,Tech,1,55000,55000,,Yes,15,18,Card,High,,2024-Q2,India,,Sales Rep B
+2061,01-02-2024,Vikram Rao,North,Monitor,Electronics,2,500,10000,Cancelled,,0,,Offline,Low,Returned,2024-Q1,india ,Mumbai,
+2028,04-01-2024,Vikram Rao,South,Keyboard,Tech,2,12000,24000,Pending,No,,0,Card,Low,Returned,2024-Q2,INDIA,,
+2029,01-02-2024,Kavya Nair,West,Printer,Tech,5,12000,60000,paid,,0,28,,Low,Returned,2024-Q1,INDIA,Delhi,Sales Rep B
+2030,01-01-2024,Rahul Sharma,South,Monitor,Tech,5,15000,,Paid,No,15,18,UPI,,Not Returned,2024-Q1,India,Mumbai,Sales Rep A
+2064,01-02-2024,,West,Laptop,Electronics,5,,10000,Completed,,10,28,Card,High,,2024-Q2,india ,Mumbai,Sales Rep A
+2067,03-01-2024,Meera Iyer,North,Monitor,Electronics,5,12000,10000,paid,Yes,15,28,Online,,Returned,2024-Q2,INDIA,Mumbai,Sales Rep C
+2033,01-02-2024,Arjun Singh,East,Tablet,Tech,5,55000,275000,Paid,Yes,5,18,UPI,Medium,,2024-Q1,India,Bangalore,Sales Rep C
+2034,01-01-2024,Anita  Verma ,West,Monitor,Tech,3,800,2400,Cancelled,Yes,,,UPI,High,Not Returned,2024-Q2,india ,Bangalore,Sales Rep B
+2035,04-01-2024,Rahul Sharma,West,Tablet,Tech,5,15000,75000,Cancelled,No,5,,Offline,High,Not Returned,2024-Q3,INDIA,Mumbai,Sales Rep A
+2069,04-01-2024,Rahul Sharma,South,Laptop,Electronics,2,20000,5000,Pending,No,0,0,Offline,Medium,Not Returned,2024-Q2,india ,,Sales Rep C
+2037,03-01-2024,Anita  Verma ,North,Printer,Tech,1,500,500,Paid,Yes,5,18,Online,Medium,Returned,2024-Q1,india ,Mumbai,Sales Rep B
+2038,03-01-2024,Anita  Verma ,South ,Keyboard,Tech,5,500,2500,Cancelled,Yes,5,28,Online,High,Not Returned,2024-Q3,INDIA,Bangalore,Sales Rep C
+2039,05-01-2024,Vikram Rao,South,Laptop,Tech,2,15000,,Pending,,,0,,High,Not Returned,2024-Q3,india ,Delhi,Sales Rep A
+2071,03-01-2024,Rahul Sharma,West,Tablet,Electronics,2,20000,5000,Paid,No,0,18,,High,Returned,2024-Q2,India,Chennai,Sales Rep B
+2072,01-02-2024,Kavya Nair,South,Printer,Electronics,1,,5000,Pending,Yes,,0,Card,Medium,Returned,2024-Q3,india ,Chennai,Sales Rep A
+2042,03-01-2024,Arjun Singh,East,Keyboard,Tech,5,15000,75000,Pending,,0,18,Online,Medium,,2024-Q2,india ,,Sales Rep B
+2073,01-02-2024,Rahul Sharma,East,Printer,Electronics,2,,,,No,0,18,Card,High,Returned,2024-Q3,india ,,Sales Rep A
+2077,04-01-2024,,West,Mouse,Electronics,5,15000,75000,Pending,No,10,28,Card,Medium,,2024-Q2,India,Mumbai,Sales Rep A
+2078,03-01-2024,Meera Iyer,South,Keyboard,Electronics,1,12000,-5000,,,,28,Online,,Not Returned,2024-Q3,india ,Mumbai,
+2081,05-01-2024,Vikram Rao,West,Laptop,Electronics,2,,,Cancelled,,0,0,,Medium,Not Returned,2024-Q2,india ,Delhi,Sales Rep B
+2047,01-01-2024,,West,Laptop,Tech,5,12000,,Cancelled,,0,18,Offline,Low,Returned,2024-Q1,India,,Sales Rep C
+2082,05-01-2024,Kavya Nair,North,Laptop,Electronics,3,20000,60000,paid,,0,0,Card,,,2024-Q2,india ,,Sales Rep C
+2083,05-01-2024,Rahul Sharma,East,Monitor,Electronics,5,20000,100000,Pending,,,,,Low,Returned,2024-Q1,india ,,Sales Rep A
+2087,03-01-2024,Anita  Verma ,East,Printer,Electronics,5,20000,5000,Paid,,0,18,Card,Low,,2024-Q3,India,Chennai,Sales Rep A
+2051,03-01-2024,,North,Monitor,Tech,-1,500,-500,Pending,,15,28,,,Not Returned,2024-Q1,INDIA,Mumbai,Sales Rep C
+2052,03-01-2024,Rahul Sharma,North,Mobile,Tech,2,20000,5000,,,0,28,,High,Returned,2024-Q2,INDIA,Bangalore,
+2090,01-01-2024,,South ,Mouse,Electronics,5,800,4000,Pending,,15,18,Online,,Returned,2024-Q2,INDIA,Mumbai,Sales Rep B
+2054,03-01-2024,Rahul Sharma,West,Printer,Tech,5,55000,275000,Paid,,,,UPI,High,Returned,2024-Q3,india ,,Sales Rep C
+2091,04-01-2024,Kavya Nair,South ,Keyboard,Electronics,1,15000,15000,Pending,No,10,,UPI,Low,,2024-Q3,India,Delhi,Sales Rep A
+2056,04-01-2024,Rahul Sharma,South,Monitor,Tech,-1,12000,,Pending,,10,,UPI,,Returned,2024-Q2,INDIA,Chennai,Sales Rep C
+2094,01-02-2024,Anita  Verma ,South,Mobile,Electronics,3,,10000,Pending,Yes,,0,Card,Medium,,2024-Q2,India,Chennai,Sales Rep B
+2097,01-01-2024,Vikram Rao,South ,Printer,Electronics,5,20000,5000,Pending,Yes,5,28,UPI,Medium,Not Returned,2024-Q1,India,Bangalore,
+2059,01-02-2024,,North,Mobile,Tech,5,500,2500,,No,0,,Online,,Returned,2024-Q3,India,Bangalore,Sales Rep B
+2099,04-01-2024,Kavya Nair,North,Laptop,Electronics,5,500,10000,Pending,Yes,5,,Online,Low,Returned,2024-Q2,India,Mumbai,Sales Rep B
+2105,04-01-2024,Arjun Singh,South ,Tablet,Electronics,3,15000,45000,Cancelled,No,0,,,Medium,,2024-Q2,india ,Mumbai,Sales Rep A
+2062,01-02-2024,Kavya Nair,West,Keyboard,Tech,3,20000,60000,paid,Yes,5,0,,,,2024-Q3,India,Bangalore,Sales Rep B
+2108,03-01-2024,Arjun Singh,West,Printer,Electronics,-1,15000,-15000,,Yes,,28,UPI,Low,,2024-Q2,India,Mumbai,Sales Rep A
+2113,05-01-2024,Meera Iyer,North,Printer,Electronics,5,15000,10000,,Yes,10,18,Offline,Low,,2024-Q1,india ,,
+2114,01-02-2024,Vikram Rao,South ,Tablet,Electronics,5,55000,10000,Cancelled,No,,0,,Medium,,2024-Q3,India,Chennai,
+2066,01-02-2024,Rahul Sharma,East,Tablet,Tech,1,800,800,Completed,Yes,5,18,,Low,,2024-Q3,india ,Chennai,
+2118,04-01-2024,Meera Iyer,South ,Monitor,Electronics,1,55000,55000,paid,No,,28,Offline,Medium,Not Returned,2024-Q3,india ,Bangalore,
+2068,03-01-2024,Kavya Nair,West,Printer,Tech,3,500,1500,Pending,Yes,5,,Online,Low,,2024-Q1,INDIA,Mumbai,Sales Rep C
+2120,04-01-2024,Arjun Singh,North,Monitor,Electronics,2,20000,40000,,,5,28,,Low,Returned,2024-Q2,INDIA,Bangalore,
+2124,05-01-2024,Kavya Nair,South,Mouse,Electronics,3,500,1500,,No,5,,Offline,Medium,Returned,2024-Q3,INDIA,Mumbai,Sales Rep B
+2128,03-01-2024,Vikram Rao,West,Mobile,Electronics,3,500,9999,,No,,28,Offline,High,,2024-Q3,INDIA,Chennai,Sales Rep B
+2129,01-02-2024,Vikram Rao,South,Laptop,Electronics,1,500,500,Completed,No,15,0,Offline,High,,2024-Q1,india ,Bangalore,Sales Rep C
+2130,03-01-2024,Arjun Singh,North,Printer,Electronics,2,15000,10000,Cancelled,,5,0,Offline,,Returned,2024-Q1,india ,Bangalore,Sales Rep B
+2074,04-01-2024,  Meera Iyer,East,Keyboard,Tech,2,55000,10000,Paid,No,,18,,High,,2024-Q3,INDIA,Delhi,Sales Rep C
+2075,04-01-2024,  Meera Iyer,West,Monitor,Tech,2,55000,,Paid,No,15,0,Online,Low,,2024-Q1,India,Chennai,
+2136,05-01-2024,Anita  Verma ,South ,Keyboard,Electronics,-1,55000,-5000,paid,No,,,Online,Medium,,2024-Q3,india ,Mumbai,Sales Rep C
+2139,05-01-2024,Anita  Verma ,East,Laptop,Electronics,1,500,500,,No,,18,Offline,High,Returned,2024-Q2,india ,,Sales Rep C
+2147,01-01-2024,Kavya Nair,South,Mouse,Electronics,2,20000,40000,Paid,No,,,Card,Medium,Returned,2024-Q2,India,Bangalore,Sales Rep B
+2079,05-01-2024,Kavya Nair,South,Mobile,Tech,-1,20000,-20000,Completed,Yes,0,28,,Low,Returned,2024-Q2,INDIA,Chennai,Sales Rep C
+2080,05-01-2024,Vikram Rao,South ,Laptop,Tech,5,800,5000,Cancelled,,10,0,Offline,Low,,2024-Q2,india ,Delhi,Sales Rep A
+2150,05-01-2024,,West,Laptop,Electronics,3,55000,165000,,,15,0,Online,Low,,2024-Q2,India,,Sales Rep C
+2151,01-01-2024,Kavya Nair,South,Mobile,Electronics,5,15000,,,,10,28,Card,,Returned,2024-Q2,india ,Bangalore,Sales Rep B
+2153,05-01-2024,Meera Iyer,North,Keyboard,Electronics,2,,10000,paid,Yes,,,Card,High,Returned,2024-Q3,india ,,Sales Rep A
+2156,03-01-2024,Meera Iyer,West,Monitor,Electronics,5,20000,,Pending,,15,,Offline,,Returned,2024-Q3,india ,Chennai,Sales Rep A
+2085,03-01-2024,Rahul Sharma,West,Printer,Tech,-1,800,-800,Paid,No,0,,Online,Low,,2024-Q2,INDIA,Bangalore,Sales Rep C
+2086,03-01-2024,Anita  Verma ,South ,Monitor,Tech,3,55000,165000,Pending,Yes,15,0,Offline,,,2024-Q2,INDIA,Mumbai,Sales Rep C
+2158,05-01-2024,,North,Laptop,Electronics,5,12000,60000,Pending,,0,28,UPI,High,Not Returned,2024-Q2,india ,Mumbai,Sales Rep B
+2088,01-02-2024,  Meera Iyer,North,Mobile,Tech,2,20000,-5000,Completed,No,,,,Low,,2024-Q2,India,Bangalore,Sales Rep A
+2089,03-01-2024,Kavya Nair,North,Tablet,Tech,5,12000,60000,Paid,No,15,,Online,High,Not Returned,2024-Q2,India,Mumbai,Sales Rep C
+2162,04-01-2024,Arjun Singh,North,Keyboard,Electronics,3,12000,36000,,,5,0,UPI,Medium,Not Returned,2024-Q2,INDIA,Mumbai,Sales Rep C
+2163,03-01-2024,Anita  Verma ,East,Mouse,Electronics,2,12000,,Cancelled,No,15,0,UPI,,,2024-Q2,INDIA,,Sales Rep C
+2092,04-01-2024,Arjun Singh,East,Mouse,Tech,3,55000,165000,,Yes,10,0,,Medium,Not Returned,2024-Q2,INDIA,Bangalore,Sales Rep B
+2168,01-02-2024,Meera Iyer,West,Mouse,Electronics,-1,12000,-12000,paid,,15,,Online,Medium,Not Returned,2024-Q3,india ,Bangalore,Sales Rep A
+2169,03-01-2024,Meera Iyer,North,Keyboard,Electronics,2,15000,,,Yes,10,28,Offline,,Returned,2024-Q2,INDIA,Bangalore,
+2174,04-01-2024,Kavya Nair,South,Monitor,Electronics,-1,,,Cancelled,,5,28,Online,,Not Returned,2024-Q2,India,Bangalore,Sales Rep A
+2177,01-02-2024,Meera Iyer,West,Monitor,Electronics,2,500,1000,,,10,,UPI,,Returned,2024-Q3,India,Bangalore,
+2181,01-02-2024,,North,Mouse,Electronics,2,20000,5000,Paid,Yes,15,0,Offline,Medium,,2024-Q3,india ,Mumbai,Sales Rep A
+2182,04-01-2024,Vikram Rao,South,Monitor,Electronics,2,20000,,paid,No,0,0,Online,Low,Not Returned,2024-Q2,India,Bangalore,Sales Rep B
+2186,05-01-2024,Rahul Sharma,East,Tablet,Electronics,2,800,,Completed,,15,28,,Medium,Not Returned,2024-Q1,India,,Sales Rep A
+2189,03-01-2024,Vikram Rao,South,Laptop,Electronics,5,800,4000,Cancelled,Yes,0,18,UPI,Low,,2024-Q3,INDIA,Delhi,Sales Rep B
+2101,01-01-2024,Kavya Nair,East,Laptop,Tech,-1,12000,-5000,,,,0,UPI,,Returned,2024-Q3,india ,Delhi,
+2102,01-01-2024,Arjun Singh,South,Mouse,Tech,2,55000,10000,Cancelled,Yes,,28,Offline,High,Not Returned,2024-Q3,india ,Chennai,Sales Rep C
+2103,01-02-2024,  Meera Iyer,South,Laptop,Tech,2,12000,5000,Completed,Yes,10,18,Online,Medium,Returned,2024-Q2,india ,,Sales Rep C
+2190,03-01-2024,Vikram Rao,North,Printer,Electronics,3,15000,45000,Pending,No,10,0,Card,High,Not Returned,2024-Q2,INDIA,Delhi,Sales Rep A
+2191,01-02-2024,Arjun Singh,South,Tablet,Electronics,5,,5000,,,0,18,,High,Returned,2024-Q1,India,Mumbai,Sales Rep C
+2106,04-01-2024,Kavya Nair,West,Mobile,Tech,3,500,1500,Completed,No,15,0,Card,,Not Returned,2024-Q3,India,Mumbai,Sales Rep C
+2107,01-02-2024,Rahul Sharma,South,Printer,Tech,3,800,2400,Cancelled,No,0,18,Online,Medium,,2024-Q2,india ,Bangalore,Sales Rep A
+2200,01-01-2024,Rahul Sharma,North,Printer,Electronics,1,12000,,paid,Yes,15,28,Online,Low,Returned,2024-Q1,India,Chennai,Sales Rep C
+2201,03-01-2024,Rahul Sharma,North,Monitor,Electronics,5,15000,,paid,,15,,UPI,High,Not Returned,2024-Q3,india ,Chennai,
+2110,01-02-2024,Vikram Rao,West,Laptop,Tech,5,55000,10000,Pending,,10,0,,Low,Not Returned,2024-Q1,INDIA,Chennai,
+2203,05-01-2024,Anita  Verma ,South ,Printer,Electronics,5,15000,75000,Completed,,10,,,,Not Returned,2024-Q3,INDIA,Delhi,Sales Rep C
+2112,05-01-2024,,West,Printer,Tech,2,500,10000,Paid,Yes,10,0,UPI,,,2024-Q3,india ,Chennai,Sales Rep B
+2205,04-01-2024,Arjun Singh,South,Mobile,Electronics,5,15000,5000,,No,10,0,Card,Medium,,2024-Q1,india ,,
+2209,05-01-2024,,South ,Laptop,Electronics,2,500,-5000,,No,,18,,High,Not Returned,2024-Q1,india ,Mumbai,Sales Rep B
+2115,01-01-2024,Rahul Sharma,North,Mouse,Tech,5,800,,Pending,,5,,,High,Not Returned,2024-Q3,INDIA,Delhi,
+2116,04-01-2024,Arjun Singh,West,Laptop,Tech,5,15000,75000,Paid,Yes,15,,UPI,,Returned,2024-Q2,INDIA,Chennai,
+2210,03-01-2024,,North,Tablet,Electronics,3,20000,,paid,,0,28,Card,High,,2024-Q1,India,Bangalore,Sales Rep C
+2212,04-01-2024,Anita  Verma ,North,Keyboard,Electronics,3,55000,,Pending,,,,Online,,,2024-Q1,INDIA,Bangalore,Sales Rep B
+2119,05-01-2024,,South,Mobile,Tech,5,55000,9999,Pending,Yes,0,28,UPI,,Not Returned,2024-Q3,India,Mumbai,Sales Rep C
+2216,01-02-2024,Meera Iyer,East,Keyboard,Electronics,3,12000,36000,paid,,0,0,Card,,,2024-Q1,INDIA,Mumbai,Sales Rep C
+2217,05-01-2024,Vikram Rao,West,Keyboard,Electronics,5,800,10000,Completed,No,0,,Online,Medium,Returned,2024-Q2,India,Chennai,Sales Rep B
+2122,04-01-2024,Kavya Nair,West,Mobile,Tech,1,55000,9999,,Yes,10,28,Offline,,,2024-Q3,india ,,
+2225,03-01-2024,Vikram Rao,North,Tablet,Electronics,3,15000,45000,Completed,Yes,5,18,Offline,Medium,,2024-Q1,india ,Bangalore,Sales Rep A
+2226,01-01-2024,,South,Mouse,Electronics,5,,5000,,Yes,5,28,,Low,,2024-Q3,INDIA,Delhi,Sales Rep C
+2125,01-02-2024,,South,Monitor,Tech,1,12000,12000,,No,0,18,,Medium,,2024-Q2,INDIA,Bangalore,Sales Rep C
+2126,05-01-2024,Arjun Singh,South ,Tablet,Tech,3,15000,45000,Cancelled,,10,,Offline,Medium,Not Returned,2024-Q3,india ,Chennai,
+2231,03-01-2024,Kavya Nair,East,Monitor,Electronics,5,20000,10000,Completed,Yes,,0,UPI,Medium,,2024-Q1,INDIA,Bangalore,
+2233,04-01-2024,Arjun Singh,South,Printer,Electronics,2,55000,,,Yes,15,0,Offline,,,2024-Q2,india ,Bangalore,Sales Rep C
+2238,03-01-2024,Kavya Nair,South ,Mouse,Electronics,5,500,-5000,Completed,Yes,,0,Card,High,Returned,2024-Q2,India,,Sales Rep B
+2239,01-02-2024,Arjun Singh,West,Tablet,Electronics,5,20000,5000,Paid,,15,18,UPI,Low,Returned,2024-Q1,India,Mumbai,Sales Rep A
+2131,01-01-2024,Rahul Sharma,East,Keyboard,Tech,2,,10000,Paid,No,10,,,,Returned,2024-Q3,india ,Delhi,Sales Rep B
+2245,04-01-2024,Anita  Verma ,South ,Keyboard,Electronics,3,500,1500,Paid,,5,,UPI,Medium,Returned,2024-Q2,india ,Chennai,
+2246,05-01-2024,Vikram Rao,West,Monitor,Electronics,3,55000,165000,Paid,No,15,,Online,,Not Returned,2024-Q2,India,Bangalore,Sales Rep A
+2247,05-01-2024,Kavya Nair,North,Printer,Electronics,1,12000,12000,,,10,18,UPI,Low,Not Returned,2024-Q1,India,Bangalore,
+2135,05-01-2024,Arjun Singh,West,Mouse,Tech,5,15000,75000,Completed,,5,18,,High,,2024-Q2,INDIA,Delhi,Sales Rep A
+2254,03-01-2024,Meera Iyer,West,Printer,Electronics,2,500,5000,,Yes,0,,Offline,High,,2024-Q1,India,Delhi,Sales Rep B
+2137,01-02-2024,Kavya Nair,West,Monitor,Tech,5,55000,10000,Paid,,15,28,Online,,Not Returned,2024-Q1,INDIA,Chennai,Sales Rep A
+2259,03-01-2024,Rahul Sharma,East,Keyboard,Electronics,5,800,5000,paid,,0,18,UPI,,Returned,2024-Q2,India,Chennai,
+2262,05-01-2024,Kavya Nair,North,Mouse,Electronics,1,15000,15000,paid,,5,,Online,Medium,,2024-Q3,INDIA,Bangalore,Sales Rep A
+2263,01-01-2024,,East,Laptop,Electronics,2,500,,Paid,Yes,5,28,,High,,2024-Q1,india ,Bangalore,Sales Rep C
+2264,03-01-2024,Rahul Sharma,West,Mouse,Electronics,5,500,2500,,Yes,,0,,High,,2024-Q1,india ,,Sales Rep A
+2271,03-01-2024,Meera Iyer,South,Keyboard,Electronics,2,800,,Pending,,0,0,Online,High,,2024-Q3,india ,,Sales Rep B
+2143,01-02-2024,Arjun Singh,West,Mobile,Tech,2,12000,10000,Completed,Yes,5,28,Offline,,Returned,2024-Q3,india ,Bangalore,Sales Rep B
+2276,05-01-2024,Vikram Rao,East,Mobile,Electronics,5,15000,75000,paid,Yes,10,0,Offline,,Not Returned,2024-Q3,India,Bangalore,Sales Rep C
+2277,04-01-2024,Rahul Sharma,South,Laptop,Electronics,5,15000,75000,,,5,18,,High,,2024-Q1,India,Chennai,
+2146,03-01-2024,,West,Keyboard,Tech,2,800,1600,Pending,No,10,28,,,Not Returned,2024-Q1,INDIA,Bangalore,
+2279,05-01-2024,Vikram Rao,South ,Tablet,Electronics,5,800,,Cancelled,,10,,,High,Returned,2024-Q2,india ,Chennai,Sales Rep A
+2148,03-01-2024,Arjun Singh,West,Mouse,Tech,5,800,4000,Cancelled,No,15,18,Card,Medium,Returned,2024-Q3,INDIA,Bangalore,Sales Rep B
+2149,05-01-2024,Rahul Sharma,North,Printer,Tech,-1,500,-500,Paid,Yes,15,18,Offline,High,,2024-Q1,India,Chennai,Sales Rep C
+2280,05-01-2024,Vikram Rao,West,Printer,Electronics,1,15000,15000,,Yes,5,,,High,,2024-Q3,India,Mumbai,Sales Rep C
+2286,01-01-2024,Meera Iyer,North,Printer,Electronics,2,12000,24000,Completed,,15,0,Online,Low,Returned,2024-Q2,India,,Sales Rep A
+2288,05-01-2024,Kavya Nair,South,Keyboard,Electronics,1,,5000,Cancelled,Yes,10,18,Online,Medium,Returned,2024-Q2,india ,Delhi,Sales Rep C
+2290,04-01-2024,Kavya Nair,North,Keyboard,Electronics,-1,55000,-55000,,No,10,0,,Low,,2024-Q3,india ,Bangalore,Sales Rep C
+2154,01-01-2024,Anita  Verma ,South ,Mobile,Tech,2,,10000,Completed,Yes,10,18,,Medium,,2024-Q2,INDIA,,
+2155,01-02-2024,  Meera Iyer,North,Keyboard,Tech,5,,5000,Pending,Yes,0,,Offline,High,Not Returned,2024-Q3,INDIA,,Sales Rep C
+2298,01-02-2024,Meera Iyer,South,Monitor,Electronics,5,12000,,paid,No,15,18,,Low,Not Returned,2024-Q2,india ,,Sales Rep A
+2303,01-01-2024,Anita  Verma ,South,Monitor,Electronics,2,500,5000,Paid,Yes,15,0,Online,,,2024-Q1,India,Delhi,Sales Rep B
+2305,05-01-2024,Arjun Singh,South ,Monitor,Electronics,5,12000,10000,Cancelled,,5,,,,,2024-Q3,INDIA,,
+2310,01-01-2024,Anita  Verma ,North,Mobile,Electronics,3,15000,45000,Completed,Yes,10,,Card,,Not Returned,2024-Q2,INDIA,Mumbai,
+2317,03-01-2024,Kavya Nair,East,Monitor,Electronics,1,800,9999,Cancelled,,15,18,Online,Low,,2024-Q1,india ,Mumbai,Sales Rep C
+2161,05-01-2024,Anita  Verma ,East,Tablet,Tech,5,,5000,Cancelled,Yes,15,28,Offline,,Not Returned,2024-Q2,INDIA,Bangalore,Sales Rep B
+2327,03-01-2024,Meera Iyer,West,Monitor,Electronics,5,55000,10000,paid,,,0,UPI,High,Not Returned,2024-Q3,India,Delhi,Sales Rep B
+2334,03-01-2024,Rahul Sharma,West,Mouse,Electronics,5,500,5000,Paid,No,10,28,Online,High,Not Returned,2024-Q3,india ,Chennai,Sales Rep C
+2164,03-01-2024,Vikram Rao,South ,Keyboard,Tech,-1,55000,-55000,Paid,Yes,5,28,Offline,High,,2024-Q3,INDIA,Bangalore,
+2165,01-01-2024,Rahul Sharma,East,Mobile,Tech,5,12000,,Cancelled,,,18,UPI,Low,Not Returned,2024-Q2,INDIA,,Sales Rep B
+2166,03-01-2024,,North,Laptop,Tech,3,55000,165000,paid,No,10,28,UPI,Medium,,2024-Q2,india ,Bangalore,Sales Rep A
+2167,03-01-2024,Rahul Sharma,East,Laptop,Tech,5,500,2500,Paid,Yes,10,0,Offline,Medium,,2024-Q1,INDIA,Chennai,
+2335,04-01-2024,Meera Iyer,South ,Keyboard,Electronics,-1,500,9999,paid,Yes,,,,High,Returned,2024-Q1,INDIA,Delhi,
+2338,01-02-2024,Kavya Nair,South ,Mouse,Electronics,-1,15000,-15000,paid,No,,18,UPI,Medium,,2024-Q3,India,Delhi,Sales Rep A
+2339,01-01-2024,Anita  Verma ,East,Printer,Electronics,-1,800,-800,Cancelled,Yes,10,,UPI,Low,Not Returned,2024-Q3,INDIA,Delhi,Sales Rep B
+2345,04-01-2024,Rahul Sharma,South ,Laptop,Electronics,5,,5000,,,,18,UPI,,Not Returned,2024-Q2,India,Chennai,Sales Rep C
+2348,04-01-2024,Arjun Singh,South,Laptop,Electronics,3,20000,60000,paid,Yes,,28,Online,,Not Returned,2024-Q2,INDIA,Mumbai,Sales Rep C
+2173,03-01-2024,Rahul Sharma,East,Mobile,Tech,1,800,,Pending,Yes,15,,,High,,2024-Q1,india ,,
+2349,04-01-2024,,West,Monitor,Electronics,2,15000,30000,,,0,18,,Low,,2024-Q3,INDIA,Chennai,Sales Rep A
+2353,05-01-2024,Vikram Rao,West,Monitor,Electronics,2,800,1600,,Yes,10,18,Online,High,Returned,2024-Q2,INDIA,Mumbai,Sales Rep B
+2176,01-02-2024,Arjun Singh,East,Tablet,Tech,-1,20000,-20000,Pending,,0,18,UPI,High,Not Returned,2024-Q3,India,Chennai,Sales Rep B
+2357,01-01-2024,Anita  Verma ,East,Printer,Electronics,5,,10000,Pending,No,,18,,,Returned,2024-Q3,India,Delhi,
+2178,04-01-2024,Arjun Singh,South ,Laptop,Tech,2,20000,10000,Paid,,15,28,Online,,Returned,2024-Q2,India,Bangalore,
+2179,03-01-2024,Kavya Nair,South ,Mobile,Tech,3,,10000,Completed,No,0,0,Online,,Returned,2024-Q1,India,Bangalore,Sales Rep C
+2360,05-01-2024,Rahul Sharma,North,Tablet,Electronics,5,12000,60000,Cancelled,,0,28,UPI,High,Returned,2024-Q3,INDIA,Delhi,Sales Rep A
+2363,01-01-2024,Rahul Sharma,West,Laptop,Electronics,1,15000,-5000,Completed,No,5,,,Low,Not Returned,2024-Q2,India,,Sales Rep A
+2366,01-01-2024,Arjun Singh,South ,Mouse,Electronics,-1,55000,-55000,Pending,,15,,,,Returned,2024-Q3,India,,Sales Rep B
+2183,01-01-2024,Kavya Nair,South ,Laptop,Tech,2,500,,Cancelled,Yes,15,28,Offline,Medium,Not Returned,2024-Q3,INDIA,Bangalore,Sales Rep B
+2369,01-01-2024,Meera Iyer,South,Mouse,Electronics,5,15000,5000,Completed,,10,,,,Returned,2024-Q1,INDIA,Delhi,
+2185,03-01-2024,Anita  Verma ,South ,Keyboard,Tech,5,500,,paid,,15,28,Online,Medium,Not Returned,2024-Q2,India,Chennai,Sales Rep C
+2371,01-01-2024,Meera Iyer,East,Printer,Electronics,2,800,10000,paid,No,,,Card,,Not Returned,2024-Q2,india ,,Sales Rep B
+2377,03-01-2024,Rahul Sharma,West,Keyboard,Electronics,2,,5000,,Yes,10,0,Card,,Returned,2024-Q1,INDIA,Mumbai,
+2385,03-01-2024,Arjun Singh,South,Printer,Electronics,5,12000,5000,Pending,Yes,15,,Card,High,Not Returned,2024-Q2,India,Bangalore,Sales Rep A
+2386,01-02-2024,Vikram Rao,West,Laptop,Electronics,5,15000,75000,,No,5,0,UPI,Low,Returned,2024-Q1,India,Mumbai,
+2390,04-01-2024,Vikram Rao,South,Mobile,Electronics,5,55000,275000,paid,Yes,,18,UPI,,Returned,2024-Q3,INDIA,Delhi,Sales Rep C
+2394,01-01-2024,Kavya Nair,South,Tablet,Electronics,3,,,Paid,No,5,,Offline,Low,,2024-Q1,india ,Chennai,Sales Rep A
+2192,01-02-2024,  Meera Iyer,North,Keyboard,Tech,3,12000,36000,Cancelled,,15,18,Card,Medium,Not Returned,2024-Q3,india ,Delhi,Sales Rep A
+2193,01-01-2024,Anita  Verma ,South,Printer,Tech,-1,20000,-5000,Paid,No,0,,Card,Low,Not Returned,2024-Q1,INDIA,Bangalore,Sales Rep A
+2398,01-01-2024,Rahul Sharma,East,Tablet,Electronics,2,15000,30000,Completed,No,10,,Online,High,,2024-Q1,INDIA,Chennai,Sales Rep B
+2195,01-01-2024,Arjun Singh,North,Printer,Tech,-1,20000,-20000,Completed,,10,0,Offline,Medium,Not Returned,2024-Q2,India,Chennai,
+2196,05-01-2024,,East,Monitor,Tech,1,55000,55000,Paid,,0,18,UPI,High,,2024-Q3,India,Bangalore,Sales Rep B
+2197,03-01-2024,  Meera Iyer,West,Mouse,Tech,2,20000,40000,Pending,No,15,28,Offline,High,Returned,2024-Q1,INDIA,Mumbai,Sales Rep B
+2400,04-01-2024,Meera Iyer,South,Monitor,Electronics,3,15000,-5000,Paid,No,,,Online,,Returned,2024-Q1,INDIA,Bangalore,Sales Rep B
+2401,01-02-2024,Vikram Rao,East,Tablet,Electronics,5,20000,-5000,Pending,Yes,0,0,Card,Medium,Returned,2024-Q2,india ,Bangalore,Sales Rep B
+2403,01-01-2024,Vikram Rao,West,Mouse,Electronics,5,12000,10000,paid,No,15,18,,Medium,,2024-Q1,india ,Mumbai,Sales Rep A
+2428,04-01-2024,Vikram Rao,North,Laptop,Electronics,2,15000,,Completed,No,0,18,Online,High,,2024-Q3,INDIA,Mumbai,Sales Rep C
+2202,04-01-2024,Anita  Verma ,North,Keyboard,Tech,2,15000,30000,,Yes,10,,UPI,,Returned,2024-Q1,india ,Bangalore,Sales Rep B
+2429,01-01-2024,Meera Iyer,North,Printer,Electronics,1,20000,9999,,Yes,,18,Offline,Low,Returned,2024-Q1,India,Delhi,
+2430,05-01-2024,Anita  Verma ,South ,Keyboard,Electronics,3,15000,45000,Paid,,0,18,Offline,Low,Returned,2024-Q3,India,Mumbai,Sales Rep B
+2436,04-01-2024,Anita  Verma ,South,Laptop,Electronics,1,55000,55000,Cancelled,Yes,0,,Online,Medium,Not Returned,2024-Q3,INDIA,Delhi,Sales Rep B
+2206,01-02-2024,Kavya Nair,South,Laptop,Tech,2,12000,,Completed,Yes,10,18,Offline,Low,,2024-Q1,india ,Mumbai,Sales Rep A
+2207,01-02-2024,  Meera Iyer,North,Printer,Tech,2,800,1600,Pending,Yes,10,,,High,Not Returned,2024-Q2,india ,Chennai,Sales Rep B
+2208,04-01-2024,Vikram Rao,East,Mobile,Tech,2,12000,5000,,,,28,Offline,Medium,Not Returned,2024-Q2,INDIA,Delhi,Sales Rep B
+2440,03-01-2024,Meera Iyer,East,Tablet,Electronics,-1,12000,-12000,Paid,,0,18,Card,Low,,2024-Q3,India,Delhi,Sales Rep C
+2446,01-02-2024,Rahul Sharma,South ,Printer,Electronics,2,,5000,,No,5,,Card,,,2024-Q3,INDIA,Mumbai,Sales Rep B
+2211,04-01-2024,,West,Tablet,Tech,2,12000,,Completed,Yes,15,18,Offline,,Returned,2024-Q1,india ,Mumbai,
+2449,01-01-2024,Vikram Rao,West,Printer,Electronics,2,800,,Paid,Yes,10,28,Online,,Not Returned,2024-Q3,INDIA,Mumbai,Sales Rep C
+2213,01-02-2024,,South ,Mouse,Tech,1,55000,55000,,No,10,28,Offline,High,Returned,2024-Q2,INDIA,,Sales Rep C
+2214,04-01-2024,Rahul Sharma,East,Printer,Tech,2,55000,110000,Cancelled,,15,18,Online,High,Returned,2024-Q1,INDIA,Delhi,Sales Rep A
+2451,04-01-2024,Meera Iyer,South,Monitor,Electronics,5,800,5000,paid,Yes,5,18,Card,,Not Returned,2024-Q2,INDIA,Mumbai,Sales Rep C
+2454,01-02-2024,Arjun Singh,South,Printer,Electronics,3,55000,165000,Completed,,10,,Online,Low,Returned,2024-Q2,india ,Bangalore,
+2455,01-02-2024,Vikram Rao,East,Keyboard,Electronics,2,12000,,Pending,No,,28,UPI,High,Returned,2024-Q3,INDIA,Chennai,Sales Rep C
+2457,04-01-2024,Meera Iyer,South,Tablet,Electronics,5,20000,10000,Cancelled,,10,28,Offline,High,Not Returned,2024-Q2,India,Bangalore,Sales Rep C
+2219,04-01-2024,  Meera Iyer,North,Printer,Tech,5,20000,5000,,,,,Online,,Returned,2024-Q1,INDIA,,Sales Rep A
+2460,01-02-2024,,South,Keyboard,Electronics,2,12000,10000,Pending,,5,,Offline,,Returned,2024-Q1,india ,Delhi,Sales Rep B
+2221,03-01-2024,Vikram Rao,South,Laptop,Tech,1,12000,12000,Completed,No,10,0,Card,Low,Not Returned,2024-Q2,india ,Mumbai,Sales Rep B
+2222,04-01-2024,  Meera Iyer,East,Tablet,Tech,2,20000,40000,Completed,,0,18,UPI,Medium,Not Returned,2024-Q3,india ,,
+2223,01-02-2024,Rahul Sharma,East,Mouse,Tech,5,55000,5000,Completed,Yes,,0,Offline,Medium,Returned,2024-Q1,India,Mumbai,Sales Rep C
+2461,03-01-2024,Kavya Nair,West,Laptop,Electronics,-1,12000,-12000,Completed,Yes,10,,Offline,,,2024-Q2,INDIA,,
+2465,04-01-2024,Rahul Sharma,South,Mobile,Electronics,-1,,5000,paid,Yes,0,,Card,Medium,,2024-Q2,india ,Mumbai,Sales Rep C
+2466,05-01-2024,,West,Monitor,Electronics,1,12000,12000,Cancelled,Yes,0,28,Online,Medium,Not Returned,2024-Q1,India,,
+2468,01-01-2024,Meera Iyer,East,Mobile,Electronics,3,800,2400,Paid,No,15,,Card,High,Not Returned,2024-Q1,INDIA,,Sales Rep C
+2469,05-01-2024,Anita  Verma ,South,Printer,Electronics,3,500,1500,Cancelled,No,10,0,Online,,Returned,2024-Q2,india ,Chennai,Sales Rep B
+2474,03-01-2024,Arjun Singh,East,Keyboard,Electronics,2,500,5000,,Yes,0,,Offline,Medium,Not Returned,2024-Q1,India,Bangalore,
+2475,04-01-2024,Kavya Nair,East,Tablet,Electronics,3,800,2400,paid,Yes,0,28,Online,,,2024-Q1,India,Bangalore,Sales Rep A
+2477,01-01-2024,Meera Iyer,North,Mouse,Electronics,1,15000,,Paid,Yes,15,18,Offline,,,2024-Q3,India,Mumbai,
+2478,04-01-2024,,North,Laptop,Electronics,5,12000,,paid,,15,,UPI,High,Not Returned,2024-Q3,India,Chennai,
+2480,04-01-2024,Kavya Nair,East,Keyboard,Electronics,2,500,,Pending,,15,,Online,,,2024-Q3,india ,Bangalore,Sales Rep C
+2234,03-01-2024,Rahul Sharma,East,Printer,Tech,5,55000,,paid,Yes,0,18,Offline,Low,Not Returned,2024-Q1,India,Bangalore,
+2235,03-01-2024,Arjun Singh,West,Mouse,Tech,2,55000,110000,,,10,,Offline,Low,Not Returned,2024-Q2,India,Chennai,Sales Rep C
+2236,01-02-2024,Anita  Verma ,North,Keyboard,Tech,1,15000,15000,paid,Yes,10,0,UPI,Low,,2024-Q3,India,,Sales Rep A
+2481,01-02-2024,,East,Monitor,Electronics,1,15000,15000,,Yes,,28,,,Returned,2024-Q2,INDIA,Bangalore,Sales Rep C
+2482,03-01-2024,Meera Iyer,West,Printer,Electronics,5,500,5000,,Yes,10,0,UPI,Medium,Returned,2024-Q1,India,,Sales Rep C
+2486,01-01-2024,Anita  Verma ,East,Tablet,Electronics,5,800,10000,Paid,Yes,15,,Online,Medium,Not Returned,2024-Q2,india ,,Sales Rep B
+2240,04-01-2024,Anita  Verma ,North,Printer,Tech,5,800,5000,Paid,,0,28,Offline,,Not Returned,2024-Q2,india ,Mumbai,Sales Rep A
+2241,03-01-2024,Arjun Singh,East,Monitor,Tech,5,15000,,Paid,Yes,0,0,Offline,Medium,Not Returned,2024-Q2,india ,,
+2492,03-01-2024,Vikram Rao,South ,Tablet,Electronics,2,55000,10000,Paid,,0,,Card,High,Not Returned,2024-Q2,India,,Sales Rep B
+2497,03-01-2024,Arjun Singh,East,Monitor,Electronics,1,20000,20000,paid,Yes,,,Online,Low,Not Returned,2024-Q1,India,Bangalore,Sales Rep A
+2244,01-01-2024,Arjun Singh,East,Laptop,Tech,1,12000,12000,Cancelled,,,18,Card,High,Not Returned,2024-Q3,INDIA,Chennai,Sales Rep C
+2501,01-02-2024,Rahul Sharma,East,Printer,Electronics,1,500,500,paid,,,,Online,Low,Not Returned,2024-Q3,India,Bangalore,Sales Rep A
+2502,05-01-2024,Arjun Singh,West,Tablet,Electronics,3,12000,,Paid,Yes,,18,Card,Medium,Returned,2024-Q2,India,Chennai,
+2503,03-01-2024,Anita  Verma ,North,Mouse,Electronics,5,500,-5000,Pending,No,0,28,Offline,,Not Returned,2024-Q2,india ,Mumbai,Sales Rep A
+2509,01-01-2024,Kavya Nair,West,Laptop,Electronics,2,15000,5000,Cancelled,Yes,15,,UPI,High,,2024-Q3,India,,Sales Rep A
+2249,01-02-2024,,South,Printer,Tech,2,55000,,Cancelled,,15,0,Card,Medium,Returned,2024-Q1,india ,Chennai,Sales Rep C
+2250,03-01-2024,Rahul Sharma,West,Laptop,Tech,5,,,Cancelled,,0,,UPI,Medium,Not Returned,2024-Q1,INDIA,Mumbai,Sales Rep C
+2251,05-01-2024,  Meera Iyer,South,Mouse,Tech,5,800,10000,paid,,5,0,UPI,Low,,2024-Q2,india ,,Sales Rep B
+2515,05-01-2024,Meera Iyer,North,Mouse,Electronics,5,15000,75000,Cancelled,No,0,18,Offline,Medium,Not Returned,2024-Q2,India,Mumbai,Sales Rep A
+2253,03-01-2024,Vikram Rao,South,Mouse,Tech,2,800,1600,paid,,,28,Online,Low,,2024-Q2,INDIA,,Sales Rep C
+2517,04-01-2024,Kavya Nair,North,Laptop,Electronics,5,55000,5000,Paid,No,10,0,Offline,High,Not Returned,2024-Q1,india ,,Sales Rep C
+2255,01-01-2024,Vikram Rao,East,Mobile,Tech,3,500,1500,Paid,No,15,0,,Medium,,2024-Q3,INDIA,Bangalore,Sales Rep B
+2520,05-01-2024,,South,Mobile,Electronics,3,12000,36000,Paid,Yes,5,28,,,,2024-Q3,india ,Delhi,Sales Rep B
+2523,01-02-2024,Rahul Sharma,South,Mouse,Electronics,5,55000,10000,Completed,,5,18,UPI,Low,,2024-Q2,India,Bangalore,Sales Rep B
+2258,03-01-2024,Rahul Sharma,East,Monitor,Tech,2,15000,30000,paid,Yes,5,28,,High,,2024-Q3,INDIA,Delhi,Sales Rep C
+2525,01-02-2024,Arjun Singh,South ,Mobile,Electronics,2,15000,30000,paid,Yes,5,28,Online,High,,2024-Q1,india ,Mumbai,
+2260,05-01-2024,Kavya Nair,West,Keyboard,Tech,3,20000,60000,Paid,Yes,10,,Offline,Medium,Returned,2024-Q3,india ,Bangalore,Sales Rep A
+2526,03-01-2024,Meera Iyer,East,Mouse,Electronics,2,20000,40000,,,15,0,Online,Medium,Returned,2024-Q1,India,,Sales Rep C
+2532,05-01-2024,Kavya Nair,South ,Mouse,Electronics,3,55000,165000,Pending,Yes,0,0,Online,Low,Returned,2024-Q3,India,Delhi,Sales Rep B
+2534,01-02-2024,Meera Iyer,West,Mobile,Electronics,5,500,2500,Cancelled,,5,,Offline,,,2024-Q2,india ,Mumbai,
+2538,05-01-2024,,North,Mobile,Electronics,1,,5000,Paid,No,10,18,Offline,Low,,2024-Q3,India,Bangalore,Sales Rep A
+2539,04-01-2024,,South,Laptop,Electronics,3,800,9999,,No,15,0,UPI,Medium,Returned,2024-Q1,india ,Bangalore,Sales Rep C
+2266,03-01-2024,Rahul Sharma,South ,Printer,Tech,2,15000,10000,paid,Yes,0,0,,,,2024-Q3,India,Delhi,Sales Rep B
+2267,03-01-2024,Anita  Verma ,West,Mouse,Tech,2,500,5000,paid,Yes,5,18,,Low,Returned,2024-Q1,India,,Sales Rep A
+2541,04-01-2024,,West,Keyboard,Electronics,-1,20000,-20000,Cancelled,Yes,10,,Card,Low,Not Returned,2024-Q3,India,Bangalore,Sales Rep B
+2269,03-01-2024,,West,Tablet,Tech,3,800,,Cancelled,No,,18,,Low,Not Returned,2024-Q2,India,Mumbai,
+2270,04-01-2024,Arjun Singh,East,Mobile,Tech,2,,,Cancelled,No,15,,UPI,Low,Not Returned,2024-Q2,INDIA,Mumbai,Sales Rep B
+2543,05-01-2024,Rahul Sharma,East,Laptop,Electronics,5,12000,60000,,No,15,,Offline,Low,Returned,2024-Q3,India,Bangalore,Sales Rep A
+2550,05-01-2024,Arjun Singh,North,Laptop,Electronics,2,,10000,Completed,No,,,Online,Medium,Not Returned,2024-Q1,INDIA,Delhi,Sales Rep C
+2552,01-01-2024,Anita  Verma ,North,Keyboard,Electronics,-1,800,-800,Pending,Yes,15,18,,High,Returned,2024-Q1,india ,Bangalore,
+2555,01-02-2024,Rahul Sharma,South,Mobile,Electronics,5,12000,,Paid,Yes,,18,Offline,High,Not Returned,2024-Q3,india ,Delhi,Sales Rep B
+2557,05-01-2024,Vikram Rao,West,Printer,Electronics,5,12000,60000,Completed,Yes,15,,Online,Low,,2024-Q3,India,,Sales Rep B
+2564,04-01-2024,Anita  Verma ,South,Tablet,Electronics,2,20000,5000,Cancelled,Yes,5,,Offline,High,Not Returned,2024-Q3,India,Chennai,Sales Rep B
+2566,04-01-2024,Vikram Rao,North,Laptop,Electronics,1,800,800,Pending,Yes,,0,Online,Medium,,2024-Q1,india ,,
+2278,05-01-2024,Kavya Nair,North,Mouse,Tech,2,800,1600,Cancelled,No,0,18,UPI,,Not Returned,2024-Q1,India,Bangalore,Sales Rep B
+2569,03-01-2024,Rahul Sharma,East,Printer,Electronics,2,15000,,Cancelled,No,15,18,,,Not Returned,2024-Q3,INDIA,Mumbai,
+2571,04-01-2024,Vikram Rao,South ,Mobile,Electronics,2,12000,24000,paid,Yes,0,0,UPI,High,Returned,2024-Q2,india ,Delhi,Sales Rep B
+2281,05-01-2024,  Meera Iyer,North,Printer,Tech,2,15000,5000,Cancelled,No,,,Card,High,,2024-Q3,india ,Chennai,Sales Rep C
+2572,04-01-2024,Vikram Rao,North,Mouse,Electronics,2,20000,5000,,,15,0,Card,Medium,,2024-Q3,India,Delhi,Sales Rep C
+2283,01-01-2024,Kavya Nair,South ,Laptop,Tech,1,500,500,Paid,No,5,28,UPI,Low,Returned,2024-Q1,india ,,
+2579,01-02-2024,,West,Tablet,Electronics,2,15000,5000,paid,Yes,5,0,Card,High,,2024-Q1,india ,Bangalore,Sales Rep B
+2285,04-01-2024,Vikram Rao,South,Printer,Tech,3,20000,60000,Paid,,5,,Offline,High,Returned,2024-Q3,india ,Delhi,Sales Rep A
+2586,01-01-2024,Anita  Verma ,North,Mobile,Electronics,2,55000,5000,Pending,Yes,5,18,,Low,Not Returned,2024-Q1,INDIA,,Sales Rep C
+2287,05-01-2024,Vikram Rao,South ,Tablet,Tech,2,12000,10000,,Yes,5,,UPI,High,Returned,2024-Q3,INDIA,Delhi,Sales Rep B
+2588,05-01-2024,Kavya Nair,South,Monitor,Electronics,2,20000,5000,Pending,No,15,0,,Medium,Returned,2024-Q2,India,,Sales Rep A
+2289,01-01-2024,Vikram Rao,North,Laptop,Tech,5,800,4000,Pending,,,28,Card,Low,Returned,2024-Q3,India,Bangalore,Sales Rep C
+2592,03-01-2024,Rahul Sharma,East,Mouse,Electronics,2,12000,24000,Cancelled,,15,,Offline,,Not Returned,2024-Q2,INDIA,Delhi,
+2594,01-01-2024,,South ,Mouse,Electronics,-1,12000,-12000,Completed,No,,0,UPI,High,,2024-Q1,INDIA,Mumbai,Sales Rep C
+2598,01-01-2024,Rahul Sharma,West,Monitor,Electronics,3,500,9999,Paid,,,18,UPI,High,Not Returned,2024-Q1,India,Delhi,Sales Rep B
+2293,01-02-2024,,South,Mobile,Tech,2,500,1000,paid,No,5,18,Offline,Medium,,2024-Q2,India,Mumbai,Sales Rep A
+2294,04-01-2024,Kavya Nair,North,Printer,Tech,1,500,500,Paid,No,10,28,UPI,Low,Not Returned,2024-Q1,INDIA,Delhi,Sales Rep C
+2601,05-01-2024,Vikram Rao,West,Mobile,Electronics,3,,10000,Paid,Yes,5,18,Card,High,,2024-Q1,India,Delhi,Sales Rep C
+2603,01-01-2024,Vikram Rao,South ,Keyboard,Electronics,2,12000,24000,paid,,5,18,Online,Medium,Not Returned,2024-Q1,india ,Chennai,Sales Rep B
+2606,04-01-2024,Arjun Singh,East,Tablet,Electronics,5,15000,75000,Paid,,0,18,Card,Low,,2024-Q2,INDIA,,
+2607,05-01-2024,,North,Laptop,Electronics,2,500,1000,Cancelled,,,0,Online,Medium,Returned,2024-Q3,india ,Mumbai,Sales Rep A
+2299,01-01-2024,Anita  Verma ,East,Monitor,Tech,5,55000,275000,Paid,No,10,28,Card,Low,,2024-Q3,india ,Delhi,Sales Rep A
+2300,05-01-2024,Anita  Verma ,South ,Keyboard,Tech,5,55000,275000,Cancelled,,5,28,Card,Low,,2024-Q3,india ,Bangalore,Sales Rep A
+2612,01-02-2024,Arjun Singh,North,Mouse,Electronics,2,15000,10000,paid,,0,0,Card,Low,Not Returned,2024-Q1,INDIA,,
+2615,04-01-2024,Arjun Singh,South,Monitor,Electronics,2,12000,24000,Completed,Yes,15,18,Offline,Medium,,2024-Q2,INDIA,Chennai,
+2616,04-01-2024,Vikram Rao,South ,Mobile,Electronics,1,20000,,paid,Yes,15,18,UPI,,Returned,2024-Q3,INDIA,Chennai,Sales Rep A
+2304,04-01-2024,Arjun Singh,South,Mobile,Tech,1,500,500,Pending,No,5,18,,Medium,Returned,2024-Q1,INDIA,Delhi,
+2620,01-01-2024,,South,Laptop,Electronics,2,500,1000,Paid,No,10,0,,Low,Returned,2024-Q2,India,Mumbai,Sales Rep B
+2624,04-01-2024,Kavya Nair,South ,Printer,Electronics,-1,12000,-12000,Completed,Yes,,,,Medium,,2024-Q1,India,Delhi,Sales Rep A
+2625,03-01-2024,Kavya Nair,West,Mobile,Electronics,2,,,Paid,No,10,18,Card,,Returned,2024-Q3,india ,Chennai,Sales Rep B
+2628,01-01-2024,Arjun Singh,North,Mobile,Electronics,5,500,5000,Cancelled,Yes,,18,,Medium,Returned,2024-Q2,india ,Bangalore,
+2309,05-01-2024,,East,Mouse,Tech,3,55000,165000,Completed,Yes,10,0,Offline,High,,2024-Q1,India,Mumbai,
+2629,01-02-2024,,South,Tablet,Electronics,-1,800,-800,,No,5,18,UPI,High,Returned,2024-Q2,India,,Sales Rep A
+2311,01-01-2024,Arjun Singh,West,Laptop,Tech,1,,,Completed,Yes,5,28,UPI,High,Returned,2024-Q3,India,Bangalore,Sales Rep C
+2312,01-02-2024,,North,Keyboard,Tech,2,500,1000,paid,No,15,28,Card,Medium,,2024-Q3,India,,Sales Rep A
+2313,01-02-2024,Arjun Singh,North,Printer,Tech,3,12000,36000,paid,Yes,5,,Card,High,Returned,2024-Q2,INDIA,Mumbai,Sales Rep C
+2314,01-01-2024,Kavya Nair,West,Mouse,Tech,5,15000,,paid,No,0,18,Offline,,Returned,2024-Q3,INDIA,Delhi,Sales Rep A
+2644,03-01-2024,Rahul Sharma,South,Monitor,Electronics,3,500,1500,Completed,No,0,,Card,High,Not Returned,2024-Q1,INDIA,Bangalore,Sales Rep A
+2316,04-01-2024,Kavya Nair,East,Keyboard,Tech,3,55000,165000,Completed,Yes,,18,,Low,Not Returned,2024-Q3,india ,Delhi,Sales Rep B
+2645,01-02-2024,,South ,Printer,Electronics,1,15000,15000,,No,5,28,Offline,Medium,,2024-Q3,India,Delhi,
+2650,01-02-2024,Rahul Sharma,West,Laptop,Electronics,5,,10000,Paid,Yes,10,28,Card,Medium,,2024-Q2,India,,Sales Rep C
+2651,01-01-2024,Meera Iyer,South ,Monitor,Electronics,2,800,1600,Cancelled,No,5,,Card,Medium,Not Returned,2024-Q1,India,Chennai,Sales Rep A
+2320,01-01-2024,,North,Tablet,Tech,2,500,1000,Cancelled,No,10,0,,Low,,2024-Q1,INDIA,Mumbai,
+2653,01-02-2024,,East,Mobile,Electronics,-1,12000,-5000,Cancelled,Yes,10,18,,Medium,,2024-Q2,india ,Mumbai,
+2322,03-01-2024,Vikram Rao,West,Mouse,Tech,5,500,5000,Completed,Yes,5,18,,,,2024-Q2,INDIA,Chennai,Sales Rep C
+2323,03-01-2024,  Meera Iyer,East,Monitor,Tech,3,20000,60000,Completed,,10,18,,Medium,Not Returned,2024-Q3,INDIA,Delhi,
+2324,01-01-2024,Vikram Rao,North,Tablet,Tech,5,12000,60000,Paid,,5,28,Online,Low,Returned,2024-Q1,india ,Mumbai,
+2655,01-01-2024,,North,Monitor,Electronics,5,15000,10000,Completed,,0,18,UPI,,Not Returned,2024-Q3,india ,Chennai,Sales Rep B
+2656,05-01-2024,Vikram Rao,South ,Printer,Electronics,3,55000,165000,Paid,No,10,,,High,Returned,2024-Q3,INDIA,Delhi,Sales Rep A
+2659,05-01-2024,Arjun Singh,South,Printer,Electronics,5,55000,275000,Cancelled,No,15,,UPI,Low,Not Returned,2024-Q3,India,,Sales Rep C
+2328,01-02-2024,Rahul Sharma,West,Monitor,Tech,3,800,2400,,,0,18,UPI,Low,Not Returned,2024-Q1,India,Delhi,Sales Rep A
+2660,03-01-2024,Vikram Rao,North,Monitor,Electronics,5,15000,75000,Paid,,10,,Card,Low,Not Returned,2024-Q1,India,Chennai,
+2663,03-01-2024,Meera Iyer,East,Mobile,Electronics,2,,10000,Paid,No,15,0,Card,,Returned,2024-Q1,india ,Chennai,
+2666,03-01-2024,Kavya Nair,North,Laptop,Electronics,5,500,,Paid,Yes,5,0,Card,,Returned,2024-Q1,India,Chennai,
+2667,01-01-2024,Arjun Singh,North,Laptop,Electronics,5,800,,Pending,Yes,10,28,,,Not Returned,2024-Q3,India,Chennai,Sales Rep C
+2333,03-01-2024,Kavya Nair,West,Keyboard,Tech,2,800,1600,paid,,0,,,High,Not Returned,2024-Q1,India,Delhi,Sales Rep B
+2671,05-01-2024,Anita  Verma ,West,Mobile,Electronics,5,12000,60000,Pending,No,5,28,,High,Returned,2024-Q2,India,Mumbai,Sales Rep B
+2674,01-02-2024,Rahul Sharma,South,Laptop,Electronics,-1,12000,,Paid,,10,18,Online,High,Not Returned,2024-Q1,INDIA,Bangalore,Sales Rep C
+2336,01-01-2024,Arjun Singh,East,Tablet,Tech,5,12000,60000,Pending,Yes,,28,Online,Low,Not Returned,2024-Q1,INDIA,Delhi,Sales Rep B
+2337,01-02-2024,Rahul Sharma,West,Keyboard,Tech,2,20000,40000,,,5,,Offline,Medium,Not Returned,2024-Q2,INDIA,Delhi,Sales Rep C
+2675,03-01-2024,,South,Mobile,Electronics,5,55000,275000,Pending,,10,28,Online,High,Returned,2024-Q3,INDIA,,Sales Rep C
+2676,01-02-2024,Anita  Verma ,East,Mouse,Electronics,2,20000,5000,paid,Yes,10,,Offline,High,,2024-Q2,india ,Delhi,Sales Rep A
+2340,01-02-2024,Anita  Verma ,North,Printer,Tech,5,15000,,,No,,18,,Medium,Returned,2024-Q3,India,Delhi,Sales Rep A
+2341,01-02-2024,Kavya Nair,South ,Monitor,Tech,2,,10000,Cancelled,No,5,,UPI,,Returned,2024-Q1,India,Chennai,Sales Rep A
+2342,03-01-2024,,South,Mouse,Tech,5,,,paid,Yes,0,18,UPI,,,2024-Q2,india ,Chennai,Sales Rep C
+2678,05-01-2024,Anita  Verma ,South,Printer,Electronics,5,15000,5000,Paid,No,10,,UPI,Low,,2024-Q2,INDIA,Bangalore,
+2680,04-01-2024,Arjun Singh,South,Mouse,Electronics,5,55000,275000,paid,No,0,28,,,,2024-Q1,india ,Delhi,
+2683,01-01-2024,Rahul Sharma,West,Tablet,Electronics,3,,5000,Completed,No,0,0,Card,Medium,Not Returned,2024-Q2,INDIA,,Sales Rep B
+2346,04-01-2024,Rahul Sharma,East,Tablet,Tech,-1,500,-500,Cancelled,,5,0,Online,High,,2024-Q2,INDIA,Delhi,Sales Rep A
+2347,05-01-2024,Kavya Nair,South,Monitor,Tech,-1,500,-500,Completed,Yes,5,28,,Medium,Returned,2024-Q1,India,Mumbai,Sales Rep C
+2688,04-01-2024,Meera Iyer,North,Laptop,Electronics,5,,5000,Pending,,0,28,,High,Not Returned,2024-Q3,india ,Delhi,Sales Rep A
+2689,05-01-2024,Vikram Rao,North,Mouse,Electronics,1,500,500,,Yes,,,Offline,Medium,,2024-Q3,India,Delhi,
+2350,01-01-2024,Anita  Verma ,North,Mouse,Tech,2,15000,9999,,No,10,0,Online,High,Not Returned,2024-Q1,India,Delhi,Sales Rep B
+2690,05-01-2024,Vikram Rao,South,Laptop,Electronics,2,55000,10000,Paid,Yes,,0,,High,Returned,2024-Q1,India,Bangalore,Sales Rep A
+2352,01-02-2024,Kavya Nair,North,Laptop,Tech,-1,12000,-12000,Cancelled,,,0,UPI,Low,Not Returned,2024-Q3,india ,Delhi,
+2694,05-01-2024,,North,Tablet,Electronics,1,500,500,Completed,,15,28,Online,Medium,Not Returned,2024-Q3,INDIA,Chennai,
+2354,04-01-2024,Rahul Sharma,East,Tablet,Tech,5,800,10000,Cancelled,Yes,0,18,Card,Low,Returned,2024-Q2,india ,,
+2355,03-01-2024,Arjun Singh,West,Mouse,Tech,5,55000,,,Yes,5,18,Card,Low,,2024-Q2,india ,Mumbai,Sales Rep B
+2695,05-01-2024,Rahul Sharma,South,Mouse,Electronics,2,800,10000,Pending,,,28,UPI,Medium,Not Returned,2024-Q3,india ,Bangalore,Sales Rep A
+2696,04-01-2024,,South ,Mouse,Electronics,5,500,10000,,,,28,Offline,Low,,2024-Q3,india ,,Sales Rep C
+2697,01-02-2024,Anita  Verma ,North,Mouse,Electronics,1,55000,-5000,Completed,,15,28,Offline,Medium,Returned,2024-Q1,INDIA,Bangalore,Sales Rep C
+2699,03-01-2024,Anita  Verma ,South,Mouse,Electronics,2,20000,40000,Completed,,5,0,,High,,2024-Q3,India,Chennai,Sales Rep A
+2705,01-01-2024,Rahul Sharma,West,Keyboard,Electronics,2,20000,40000,Cancelled,No,15,,Card,Medium,Returned,2024-Q1,India,Chennai,Sales Rep C
+2708,05-01-2024,Vikram Rao,South,Tablet,Electronics,2,20000,9999,,No,15,0,Online,High,Not Returned,2024-Q3,India,Bangalore,
+2712,01-02-2024,Vikram Rao,West,Keyboard,Electronics,1,15000,15000,Cancelled,No,0,28,Online,Low,Not Returned,2024-Q3,India,Mumbai,
+2717,01-02-2024,Meera Iyer,South ,Mouse,Electronics,2,15000,30000,paid,Yes,0,18,,,,2024-Q2,India,,Sales Rep B
+2364,05-01-2024,Anita  Verma ,North,Printer,Tech,5,,10000,Completed,Yes,15,28,UPI,,Returned,2024-Q1,India,,
+2720,01-01-2024,Arjun Singh,South,Keyboard,Electronics,3,800,9999,Paid,,5,28,,Low,Returned,2024-Q2,INDIA,Mumbai,Sales Rep B
+2725,04-01-2024,Rahul Sharma,South,Laptop,Electronics,2,,,,,15,,Card,Medium,Not Returned,2024-Q3,INDIA,Chennai,
+2726,03-01-2024,Kavya Nair,South ,Keyboard,Electronics,1,20000,20000,Cancelled,Yes,0,28,UPI,,,2024-Q2,INDIA,Bangalore,
+2368,01-02-2024,Arjun Singh,West,Laptop,Tech,-1,55000,-55000,Paid,,,,Card,,,2024-Q3,India,Mumbai,Sales Rep B
+2732,01-02-2024,Arjun Singh,North,Tablet,Electronics,5,12000,60000,Cancelled,Yes,0,28,Offline,Low,Not Returned,2024-Q2,INDIA,,Sales Rep A
+2370,03-01-2024,,East,Laptop,Tech,-1,,5000,Paid,,,,Offline,Low,Returned,2024-Q2,INDIA,Mumbai,Sales Rep A
+2740,01-02-2024,Arjun Singh,South ,Mobile,Electronics,2,55000,5000,,No,5,28,Offline,Low,Not Returned,2024-Q2,India,,Sales Rep B
+2742,04-01-2024,Anita  Verma ,East,Printer,Electronics,2,55000,10000,Paid,Yes,,,Online,High,,2024-Q3,INDIA,Chennai,Sales Rep A
+2749,04-01-2024,,North,Tablet,Electronics,2,500,1000,Completed,No,10,28,,Low,,2024-Q3,India,Chennai,
+2374,05-01-2024,,South,Mouse,Tech,2,12000,24000,Pending,No,,28,Online,High,,2024-Q2,INDIA,Delhi,Sales Rep A
+2751,01-01-2024,Rahul Sharma,East,Mouse,Electronics,3,12000,9999,paid,,0,,Card,High,Returned,2024-Q3,india ,,Sales Rep B
+2753,03-01-2024,Anita  Verma ,East,Keyboard,Electronics,-1,15000,,paid,,,,Card,Low,,2024-Q3,INDIA,Bangalore,Sales Rep B
+2754,01-02-2024,Rahul Sharma,South ,Mobile,Electronics,2,55000,110000,paid,No,0,28,Online,High,Returned,2024-Q3,india ,Bangalore,Sales Rep C
+2378,03-01-2024,  Meera Iyer,East,Laptop,Tech,3,15000,45000,Paid,,5,18,UPI,Low,Returned,2024-Q2,INDIA,Chennai,Sales Rep C
+2379,01-01-2024,Arjun Singh,North,Mobile,Tech,2,,5000,paid,No,15,,Offline,,,2024-Q3,India,Chennai,
+2758,01-01-2024,Arjun Singh,East,Keyboard,Electronics,1,800,800,,No,0,28,UPI,,Returned,2024-Q3,INDIA,Delhi,
+2381,04-01-2024,,East,Keyboard,Tech,1,20000,20000,Paid,Yes,,28,UPI,Low,Not Returned,2024-Q2,india ,Mumbai,
+2382,04-01-2024,  Meera Iyer,South,Mouse,Tech,2,800,10000,,Yes,,28,Offline,Low,,2024-Q1,INDIA,Mumbai,Sales Rep A
+2760,01-02-2024,Rahul Sharma,West,Printer,Electronics,2,500,,Paid,No,0,28,Online,Low,Returned,2024-Q3,INDIA,Mumbai,
+2384,05-01-2024,Anita  Verma ,West,Mouse,Tech,2,55000,,,Yes,0,18,Card,Low,Not Returned,2024-Q3,India,Bangalore,
+2761,01-02-2024,Kavya Nair,East,Keyboard,Electronics,5,500,10000,Cancelled,No,15,0,Online,Medium,,2024-Q1,INDIA,Delhi,Sales Rep A
+2762,01-02-2024,Vikram Rao,South ,Monitor,Electronics,2,12000,-5000,Cancelled,,0,28,Card,Low,Returned,2024-Q2,india ,,Sales Rep A
+2387,04-01-2024,Anita  Verma ,North,Laptop,Tech,5,12000,,Completed,No,5,28,UPI,High,,2024-Q3,india ,Bangalore,Sales Rep C
+2764,01-02-2024,Vikram Rao,South,Tablet,Electronics,3,,5000,Completed,,10,18,Card,Medium,,2024-Q2,india ,Chennai,Sales Rep B
+2765,03-01-2024,Vikram Rao,West,Tablet,Electronics,3,15000,9999,Completed,No,,28,Card,,,2024-Q3,India,Mumbai,Sales Rep C
+2772,04-01-2024,Kavya Nair,West,Mouse,Electronics,1,12000,,Completed,,15,,Offline,High,Not Returned,2024-Q1,india ,Chennai,Sales Rep C
+2773,04-01-2024,Kavya Nair,West,Keyboard,Electronics,5,20000,10000,Pending,No,,0,Offline,Medium,Returned,2024-Q2,india ,Delhi,Sales Rep A
+2392,04-01-2024,Vikram Rao,North,Monitor,Tech,1,55000,55000,Paid,Yes,5,0,Offline,High,Not Returned,2024-Q1,india ,,Sales Rep B
+2393,01-01-2024,Rahul Sharma,West,Keyboard,Tech,5,800,,paid,Yes,5,,Card,,Not Returned,2024-Q1,INDIA,,Sales Rep B
+2775,04-01-2024,Rahul Sharma,East,Monitor,Electronics,2,20000,40000,paid,No,,0,UPI,High,Not Returned,2024-Q3,INDIA,Mumbai,Sales Rep C
+2782,03-01-2024,,West,Laptop,Electronics,-1,500,-5000,Cancelled,No,0,,Online,Medium,,2024-Q2,india ,,Sales Rep B
+2396,04-01-2024,,South,Mobile,Tech,2,500,1000,Cancelled,Yes,,18,UPI,High,,2024-Q2,india ,Bangalore,Sales Rep A
+2397,01-01-2024,Kavya Nair,East,Printer,Tech,-1,15000,-5000,,Yes,15,18,Card,High,Returned,2024-Q1,India,Bangalore,Sales Rep C
+2786,04-01-2024,Anita  Verma ,South ,Mouse,Electronics,2,12000,24000,Cancelled,No,10,,Online,High,,2024-Q2,INDIA,Delhi,Sales Rep A
+2399,05-01-2024,Rahul Sharma,North,Mobile,Tech,5,55000,10000,Completed,,,28,UPI,Medium,,2024-Q3,india ,Chennai,Sales Rep A
+2789,04-01-2024,Kavya Nair,West,Tablet,Electronics,2,,,Completed,,10,28,Card,High,,2024-Q3,INDIA,Delhi,Sales Rep C
+2791,04-01-2024,,South,Mouse,Electronics,-1,500,-500,,Yes,5,0,,,Returned,2024-Q2,INDIA,Chennai,Sales Rep B
+2402,03-01-2024,Kavya Nair,South,Printer,Tech,5,20000,,,Yes,,18,Online,,,2024-Q2,India,,Sales Rep C
+2793,01-02-2024,Arjun Singh,North,Laptop,Electronics,2,15000,10000,,No,15,18,,,Returned,2024-Q1,india ,,Sales Rep A
+2794,01-02-2024,Anita  Verma ,West,Mouse,Electronics,5,800,10000,Paid,,0,,,,Not Returned,2024-Q1,india ,Delhi,Sales Rep A
+2797,01-01-2024,,West,Printer,Electronics,1,20000,20000,Pending,No,10,,Card,,,2024-Q2,INDIA,Delhi,Sales Rep A
+2406,01-01-2024,  Meera Iyer,North,Monitor,Tech,2,12000,5000,Pending,,0,28,UPI,Low,,2024-Q3,INDIA,,Sales Rep B
+2407,05-01-2024,Arjun Singh,North,Keyboard,Tech,5,500,,Pending,Yes,0,,Card,,,2024-Q1,india ,Delhi,Sales Rep B
+2800,05-01-2024,,West,Keyboard,Electronics,2,800,5000,Pending,,5,28,,Low,Not Returned,2024-Q2,INDIA,Chennai,Sales Rep C
+2801,01-01-2024,Vikram Rao,North,Tablet,Electronics,2,12000,24000,Pending,Yes,5,18,Card,High,,2024-Q1,india ,Bangalore,Sales Rep C
+2804,01-02-2024,Kavya Nair,East,Laptop,Electronics,1,500,,paid,Yes,,,UPI,High,,2024-Q1,india ,Mumbai,Sales Rep B
+2411,04-01-2024,Arjun Singh,West,Monitor,Tech,2,800,,Cancelled,Yes,10,18,Online,High,Returned,2024-Q3,INDIA,Delhi,Sales Rep C
+2412,03-01-2024,,South ,Mouse,Tech,-1,20000,-20000,,,15,,Card,Medium,Not Returned,2024-Q1,india ,Chennai,Sales Rep C
+2809,01-01-2024,Vikram Rao,East,Keyboard,Electronics,5,800,10000,,,5,28,Offline,Medium,Not Returned,2024-Q1,India,,Sales Rep B
+2818,05-01-2024,,South ,Mouse,Electronics,5,800,,Paid,,15,28,UPI,,,2024-Q1,INDIA,Delhi,Sales Rep A
+2827,01-02-2024,Arjun Singh,North,Printer,Electronics,2,,5000,Paid,No,5,28,UPI,Low,Not Returned,2024-Q3,india ,Mumbai,Sales Rep A
+2828,01-01-2024,Vikram Rao,South,Monitor,Electronics,3,55000,165000,,No,,18,Offline,High,Returned,2024-Q2,India,Mumbai,Sales Rep C
+2417,03-01-2024,Anita  Verma ,North,Laptop,Tech,-1,800,-800,Completed,,0,,Offline,,Not Returned,2024-Q3,INDIA,,Sales Rep A
+2829,04-01-2024,,South ,Monitor,Electronics,1,55000,55000,,,0,28,UPI,,Not Returned,2024-Q1,india ,,
+2830,04-01-2024,,South ,Mobile,Electronics,-1,500,-500,paid,,5,18,Offline,High,,2024-Q1,INDIA,Bangalore,
+2832,01-01-2024,Meera Iyer,South,Mobile,Electronics,2,,10000,paid,,0,18,Offline,,Not Returned,2024-Q1,INDIA,Bangalore,Sales Rep C
+2421,05-01-2024,Arjun Singh,West,Keyboard,Tech,1,,10000,Completed,Yes,0,0,Offline,Low,Not Returned,2024-Q3,INDIA,Bangalore,Sales Rep A
+2422,04-01-2024,Anita  Verma ,West,Mouse,Tech,2,500,10000,paid,Yes,0,28,UPI,High,,2024-Q3,india ,,Sales Rep C
+2423,04-01-2024,Vikram Rao,North,Tablet,Tech,-1,12000,-12000,Cancelled,,0,28,Offline,High,Returned,2024-Q2,india ,Chennai,
+2841,01-01-2024,Kavya Nair,South ,Monitor,Electronics,2,500,1000,Paid,,10,28,Online,,Not Returned,2024-Q1,INDIA,Bangalore,Sales Rep C
+2425,03-01-2024,Arjun Singh,East,Laptop,Tech,5,,5000,,No,5,0,Offline,Low,Not Returned,2024-Q2,india ,Delhi,Sales Rep B
+2426,01-02-2024,  Meera Iyer,South ,Keyboard,Tech,1,15000,,,,,0,UPI,,Returned,2024-Q1,India,Mumbai,Sales Rep C
+2427,01-02-2024,  Meera Iyer,West,Keyboard,Tech,3,20000,60000,Pending,Yes,10,0,Online,Medium,Returned,2024-Q3,India,Chennai,
+2847,03-01-2024,,East,Printer,Electronics,3,12000,36000,paid,,,28,UPI,Low,Returned,2024-Q2,India,Delhi,
+2849,03-01-2024,Arjun Singh,West,Tablet,Electronics,5,500,10000,paid,No,0,0,Offline,Low,,2024-Q3,INDIA,,
+2850,01-02-2024,,South ,Mouse,Electronics,5,800,5000,paid,Yes,0,,Card,Medium,,2024-Q2,INDIA,Delhi,Sales Rep C
+2852,01-02-2024,Anita  Verma ,West,Mouse,Electronics,5,500,,paid,Yes,10,18,Online,,Not Returned,2024-Q2,INDIA,,Sales Rep B
+2854,01-02-2024,Meera Iyer,South ,Keyboard,Electronics,1,500,-5000,Paid,,15,28,Online,Medium,,2024-Q2,INDIA,,Sales Rep B
+2857,05-01-2024,Vikram Rao,East,Tablet,Electronics,2,12000,10000,,,15,18,,Low,Returned,2024-Q3,India,Delhi,Sales Rep A
+2858,01-01-2024,Kavya Nair,West,Mouse,Electronics,5,55000,5000,Cancelled,Yes,5,18,Offline,High,,2024-Q2,INDIA,Mumbai,
+2861,01-02-2024,Rahul Sharma,South ,Laptop,Electronics,2,20000,,Pending,No,10,0,,Low,Returned,2024-Q1,India,,Sales Rep C
+2867,05-01-2024,Vikram Rao,South ,Keyboard,Electronics,2,55000,110000,Cancelled,No,0,0,Online,Low,Not Returned,2024-Q1,india ,,Sales Rep A
+2868,04-01-2024,Vikram Rao,South ,Keyboard,Electronics,5,,5000,,No,0,18,Online,,Returned,2024-Q1,INDIA,Delhi,Sales Rep A
+2869,01-02-2024,Kavya Nair,South ,Laptop,Electronics,2,15000,10000,Completed,Yes,0,28,Online,Medium,,2024-Q2,India,Bangalore,Sales Rep B
+2439,01-01-2024,Kavya Nair,West,Mouse,Tech,3,500,1500,Cancelled,,,,UPI,Medium,,2024-Q1,india ,Delhi,Sales Rep C
+2870,01-01-2024,Anita  Verma ,South,Keyboard,Electronics,3,,10000,,,10,,,Low,Returned,2024-Q3,INDIA,Delhi,Sales Rep C
+2441,03-01-2024,,East,Laptop,Tech,1,12000,12000,paid,Yes,5,28,,High,,2024-Q1,india ,Mumbai,
+2442,01-01-2024,,West,Keyboard,Tech,2,55000,110000,Completed,No,0,,,High,Not Returned,2024-Q2,INDIA,Bangalore,
+2871,04-01-2024,,East,Printer,Electronics,2,55000,10000,Completed,No,,0,UPI,High,,2024-Q2,India,Chennai,Sales Rep A
+2872,01-02-2024,Meera Iyer,West,Laptop,Electronics,2,55000,,,No,5,28,UPI,Low,,2024-Q2,india ,,
+2876,04-01-2024,Rahul Sharma,West,Laptop,Electronics,2,15000,10000,,,10,18,Offline,Low,Returned,2024-Q1,INDIA,Mumbai,Sales Rep C
+2877,01-02-2024,Vikram Rao,East,Tablet,Electronics,-1,800,-5000,paid,Yes,5,0,UPI,High,,2024-Q1,india ,,Sales Rep A
+2878,01-01-2024,Kavya Nair,South ,Laptop,Electronics,5,15000,5000,Cancelled,No,,,Card,,Not Returned,2024-Q3,India,Bangalore,
+2879,01-02-2024,,South ,Tablet,Electronics,3,500,1500,paid,No,5,,Card,Medium,Not Returned,2024-Q3,India,Bangalore,
+2880,05-01-2024,Meera Iyer,South,Monitor,Electronics,2,55000,110000,Cancelled,No,5,,UPI,,Not Returned,2024-Q3,india ,Bangalore,Sales Rep C
+2450,01-02-2024,Rahul Sharma,South ,Mouse,Tech,5,500,,Paid,,,28,UPI,High,Returned,2024-Q3,India,Delhi,
+2881,04-01-2024,Anita  Verma ,South ,Mobile,Electronics,5,20000,100000,paid,,5,18,,Low,Not Returned,2024-Q3,india ,Delhi,
+2885,01-02-2024,Anita  Verma ,East,Printer,Electronics,3,20000,60000,Pending,,10,,UPI,Low,,2024-Q1,india ,Delhi,Sales Rep A
+2453,01-01-2024,Vikram Rao,South,Tablet,Tech,5,500,5000,Completed,No,10,0,,Medium,Not Returned,2024-Q2,India,Bangalore,
+2887,04-01-2024,,West,Monitor,Electronics,5,55000,,Paid,,10,,,Medium,Not Returned,2024-Q1,india ,,
+2892,01-02-2024,,East,Tablet,Electronics,2,20000,5000,Completed,,0,28,,High,Returned,2024-Q1,India,Chennai,Sales Rep A
+2893,01-02-2024,Meera Iyer,North,Printer,Electronics,2,20000,-5000,Paid,,0,28,,High,Returned,2024-Q3,INDIA,Bangalore,
+2894,05-01-2024,Rahul Sharma,North,Mouse,Electronics,5,500,,paid,,0,18,Online,High,Returned,2024-Q2,INDIA,Chennai,Sales Rep B
+2458,01-01-2024,Rahul Sharma,South ,Mouse,Tech,5,800,,Cancelled,Yes,0,,Offline,Low,,2024-Q1,India,Bangalore,Sales Rep C
+2459,01-02-2024,Kavya Nair,North,Laptop,Tech,-1,20000,9999,,No,15,,Online,Medium,,2024-Q1,India,Delhi,
+2895,05-01-2024,Anita  Verma ,West,Printer,Electronics,1,500,9999,Cancelled,No,,18,UPI,Low,,2024-Q3,INDIA,Mumbai,Sales Rep C
+2900,04-01-2024,,West,Monitor,Electronics,5,20000,100000,paid,,15,,Online,Medium,Not Returned,2024-Q2,INDIA,Chennai,Sales Rep C
+2901,01-02-2024,Anita  Verma ,South ,Mobile,Electronics,3,55000,165000,Paid,Yes,15,,Offline,Low,Not Returned,2024-Q1,India,Bangalore,Sales Rep C
+2907,01-02-2024,Meera Iyer,East,Mouse,Electronics,1,12000,12000,Pending,Yes,15,18,Offline,High,Not Returned,2024-Q2,INDIA,Bangalore,Sales Rep B
+2908,04-01-2024,Arjun Singh,South ,Keyboard,Electronics,5,20000,10000,Cancelled,Yes,,0,Card,High,,2024-Q1,INDIA,,
+2916,01-02-2024,Anita  Verma ,South ,Monitor,Electronics,1,15000,15000,Pending,,0,28,,Medium,Not Returned,2024-Q1,India,,Sales Rep A
+2918,05-01-2024,Meera Iyer,West,Mobile,Electronics,5,55000,275000,Paid,Yes,15,0,Offline,Medium,,2024-Q3,INDIA,Delhi,Sales Rep B
+2467,05-01-2024,Rahul Sharma,South ,Printer,Tech,-1,500,-500,paid,No,0,18,UPI,High,Not Returned,2024-Q1,india ,Mumbai,Sales Rep C
+2921,05-01-2024,Rahul Sharma,North,Tablet,Electronics,1,,,Pending,No,15,18,Online,High,Not Returned,2024-Q1,INDIA,Chennai,Sales Rep C
+2922,03-01-2024,,North,Tablet,Electronics,2,20000,,Paid,No,5,28,UPI,Medium,Returned,2024-Q3,INDIA,Mumbai,Sales Rep C
+2929,03-01-2024,Kavya Nair,South,Mouse,Electronics,-1,55000,-55000,Cancelled,,10,,Online,Low,,2024-Q2,INDIA,Bangalore,Sales Rep C
+2931,01-02-2024,Kavya Nair,North,Printer,Electronics,5,12000,10000,Paid,Yes,0,28,Online,Medium,Returned,2024-Q3,India,Mumbai,
+2472,04-01-2024,Vikram Rao,South,Mouse,Tech,1,55000,55000,Cancelled,Yes,15,0,Card,,Not Returned,2024-Q1,india ,Delhi,Sales Rep B
+2473,01-02-2024,Kavya Nair,West,Tablet,Tech,2,500,1000,Paid,,0,0,,High,,2024-Q2,india ,Mumbai,Sales Rep C
+2934,04-01-2024,Rahul Sharma,West,Printer,Electronics,2,12000,,Completed,No,,0,Online,Medium,,2024-Q3,INDIA,Mumbai,Sales Rep C
+2940,03-01-2024,,West,Keyboard,Electronics,1,55000,55000,paid,Yes,0,18,Online,Medium,,2024-Q1,india ,,
+2476,04-01-2024,Vikram Rao,West,Printer,Tech,1,15000,15000,Cancelled,,15,28,,Low,,2024-Q3,INDIA,Bangalore,
+2943,05-01-2024,Vikram Rao,South ,Printer,Electronics,5,15000,9999,paid,,5,18,Online,,,2024-Q1,INDIA,Chennai,Sales Rep B
+2944,03-01-2024,Anita  Verma ,East,Monitor,Electronics,2,,10000,Completed,Yes,10,,Online,Medium,,2024-Q3,india ,Bangalore,Sales Rep C
+2479,01-01-2024,Arjun Singh,North,Laptop,Tech,-1,,10000,Cancelled,No,15,,,Low,Returned,2024-Q2,india ,Bangalore,Sales Rep C
+2949,01-02-2024,Meera Iyer,South ,Printer,Electronics,3,20000,60000,Cancelled,No,5,28,,Low,Returned,2024-Q2,INDIA,,Sales Rep B
+2955,05-01-2024,Arjun Singh,West,Laptop,Electronics,2,55000,110000,paid,No,5,18,UPI,Medium,Returned,2024-Q1,india ,Mumbai,Sales Rep A
+2963,03-01-2024,Meera Iyer,South,Keyboard,Electronics,1,,,Completed,,10,18,Offline,Medium,Returned,2024-Q1,india ,Chennai,
+2483,04-01-2024,Arjun Singh,South,Mobile,Tech,1,,10000,Paid,Yes,10,28,Card,Medium,Returned,2024-Q3,India,Mumbai,
+2964,05-01-2024,Kavya Nair,North,Monitor,Electronics,-1,,,paid,Yes,15,18,Offline,Medium,,2024-Q2,INDIA,Delhi,Sales Rep C
+2485,05-01-2024,  Meera Iyer,North,Printer,Tech,1,,5000,Paid,,0,18,Online,Medium,Not Returned,2024-Q1,INDIA,Delhi,Sales Rep C
+2965,01-02-2024,Anita  Verma ,South ,Printer,Electronics,2,12000,,Paid,No,5,0,Card,,,2024-Q2,INDIA,Bangalore,Sales Rep C
+2487,04-01-2024,Arjun Singh,South,Mobile,Tech,1,20000,20000,Completed,Yes,5,,UPI,,Not Returned,2024-Q3,INDIA,Delhi,Sales Rep A
+2968,01-02-2024,Vikram Rao,East,Monitor,Electronics,5,800,5000,paid,Yes,5,,Card,,Not Returned,2024-Q2,INDIA,Bangalore,
+2489,05-01-2024,Arjun Singh,West,Monitor,Tech,2,500,5000,Cancelled,,10,28,Card,High,Not Returned,2024-Q3,INDIA,Chennai,Sales Rep C
+2973,01-02-2024,Anita  Verma ,West,Keyboard,Electronics,1,55000,55000,Completed,Yes,15,28,Offline,High,Returned,2024-Q1,India,Delhi,Sales Rep C
+2491,01-01-2024,Kavya Nair,South ,Tablet,Tech,-1,800,-800,Pending,,5,0,Online,Low,Returned,2024-Q2,INDIA,Bangalore,Sales Rep A
+2974,04-01-2024,Anita  Verma ,West,Laptop,Electronics,5,55000,,Cancelled,No,10,28,UPI,Low,,2024-Q3,INDIA,Delhi,
+2976,03-01-2024,Rahul Sharma,South,Keyboard,Electronics,1,800,800,paid,Yes,15,18,Online,Low,Not Returned,2024-Q3,india ,Bangalore,
+2980,03-01-2024,Vikram Rao,South ,Laptop,Electronics,5,20000,5000,paid,No,10,0,Online,High,Returned,2024-Q3,India,Chennai,Sales Rep B
+2983,03-01-2024,Anita  Verma ,South,Monitor,Electronics,5,15000,10000,Cancelled,Yes,0,0,Online,High,Returned,2024-Q1,india ,Chennai,Sales Rep B
+2984,03-01-2024,Vikram Rao,East,Keyboard,Electronics,2,55000,10000,Cancelled,No,15,,Online,Low,,2024-Q1,india ,Mumbai,
+2985,01-01-2024,Rahul Sharma,East,Monitor,Electronics,2,12000,,Completed,No,15,28,UPI,Medium,Not Returned,2024-Q3,INDIA,Bangalore,
+2991,03-01-2024,Kavya Nair,South ,Monitor,Electronics,1,12000,,,,10,0,UPI,Medium,,2024-Q3,INDIA,Delhi,Sales Rep A
+2499,03-01-2024,Rahul Sharma,South ,Mouse,Tech,2,12000,,Completed,No,5,,Card,High,,2024-Q2,INDIA,Delhi,Sales Rep A
+2500,01-01-2024,Kavya Nair,East,Keyboard,Tech,5,15000,5000,Paid,,,0,Offline,High,,2024-Q3,India,Bangalore,Sales Rep A
+2995,01-01-2024,Arjun Singh,South,Monitor,Electronics,5,55000,10000,,No,0,0,Online,Medium,Returned,2024-Q2,India,,Sales Rep B
+3004,01-02-2024,Rahul Sharma,East,Mobile,Electronics,-1,800,-800,Cancelled,,0,0,UPI,Medium,,2024-Q3,India,Chennai,Sales Rep B
+3008,01-01-2024,Kavya Nair,North,Mouse,Electronics,2,15000,30000,Cancelled,Yes,0,,Online,Low,Returned,2024-Q2,India,Chennai,Sales Rep A
+2504,05-01-2024,Anita  Verma ,West,Keyboard,Tech,2,15000,30000,Completed,Yes,10,0,Card,,,2024-Q2,India,Bangalore,Sales Rep A
+2505,01-01-2024,Arjun Singh,South ,Keyboard,Tech,5,500,2500,Paid,Yes,,18,Card,,Not Returned,2024-Q1,INDIA,,Sales Rep B
+3010,03-01-2024,Rahul Sharma,West,Monitor,Electronics,5,20000,100000,Paid,Yes,15,28,Offline,,Returned,2024-Q2,India,Delhi,
+2507,04-01-2024,Arjun Singh,South,Keyboard,Tech,3,800,2400,Pending,Yes,5,0,Card,High,Not Returned,2024-Q3,India,Chennai,
+3018,04-01-2024,Anita  Verma ,North,Tablet,Electronics,1,20000,20000,,Yes,0,28,,Medium,Returned,2024-Q2,INDIA,Delhi,Sales Rep B
+3019,01-01-2024,Meera Iyer,West,Printer,Electronics,2,,5000,Completed,No,0,0,,Medium,,2024-Q2,India,Bangalore,
+3021,01-02-2024,Anita  Verma ,East,Monitor,Electronics,2,,,Cancelled,No,5,18,Online,High,,2024-Q3,India,Delhi,
+2511,03-01-2024,Anita  Verma ,North,Printer,Tech,2,500,9999,Cancelled,No,5,18,UPI,Low,Returned,2024-Q2,india ,,Sales Rep B
+2512,04-01-2024,Rahul Sharma,East,Keyboard,Tech,1,15000,15000,Completed,Yes,,18,,Medium,Returned,2024-Q3,India,Mumbai,Sales Rep B
+2513,05-01-2024,Vikram Rao,East,Mobile,Tech,3,800,2400,Paid,,,28,,,Returned,2024-Q2,INDIA,Mumbai,
+3022,01-02-2024,Vikram Rao,North,Printer,Electronics,5,500,10000,Completed,No,0,18,Card,High,,2024-Q1,INDIA,Bangalore,Sales Rep A
+3023,01-02-2024,Rahul Sharma,South,Monitor,Electronics,1,,,Completed,Yes,5,28,,Low,Not Returned,2024-Q1,INDIA,,Sales Rep B
+3024,03-01-2024,Arjun Singh,East,Keyboard,Electronics,5,12000,9999,Cancelled,Yes,5,,Card,,,2024-Q2,India,,Sales Rep A
+3025,01-01-2024,Anita  Verma ,South ,Printer,Electronics,5,500,,,No,15,18,Online,Medium,,2024-Q1,India,Chennai,Sales Rep A
+3028,03-01-2024,Rahul Sharma,North,Printer,Electronics,5,15000,75000,Paid,,0,0,Online,Low,Returned,2024-Q3,INDIA,,Sales Rep A
+2519,01-01-2024,,South ,Tablet,Tech,3,500,1500,paid,Yes,0,0,,High,,2024-Q1,INDIA,Chennai,
+3030,01-02-2024,Rahul Sharma,South ,Printer,Electronics,5,20000,10000,,,,,Card,,,2024-Q1,India,Chennai,
+2521,03-01-2024,Arjun Singh,East,Laptop,Tech,2,12000,24000,,,5,0,Offline,High,Not Returned,2024-Q2,India,Chennai,Sales Rep B
+2522,01-02-2024,Vikram Rao,West,Mouse,Tech,5,55000,10000,Completed,,10,28,,Low,Not Returned,2024-Q2,India,Mumbai,Sales Rep C
+3042,01-01-2024,Kavya Nair,North,Keyboard,Electronics,-1,12000,-12000,paid,,0,18,UPI,Medium,Returned,2024-Q2,INDIA,Delhi,Sales Rep B
+2524,01-01-2024,Rahul Sharma,East,Laptop,Tech,5,55000,10000,Paid,Yes,10,,Offline,Low,Returned,2024-Q1,India,Chennai,
+3047,01-02-2024,Kavya Nair,South ,Keyboard,Electronics,5,500,,Paid,Yes,15,28,Card,Low,Not Returned,2024-Q1,India,Delhi,Sales Rep A
+3049,01-02-2024,,North,Laptop,Electronics,-1,500,-5000,Paid,,5,28,UPI,,,2024-Q1,India,Bangalore,Sales Rep B
+2527,05-01-2024,,South,Laptop,Tech,2,20000,10000,,Yes,,28,Offline,Low,Returned,2024-Q1,INDIA,Delhi,Sales Rep B
+3050,03-01-2024,Vikram Rao,South,Laptop,Electronics,2,12000,,paid,No,10,28,Online,,,2024-Q3,India,Bangalore,Sales Rep A
+3051,04-01-2024,Meera Iyer,South ,Mouse,Electronics,5,500,2500,,Yes,,28,Card,High,Returned,2024-Q1,india ,,Sales Rep A
+3053,04-01-2024,Vikram Rao,North,Keyboard,Electronics,1,55000,55000,,No,,0,Card,Low,,2024-Q1,India,Bangalore,
+3056,04-01-2024,,South ,Keyboard,Electronics,3,,,Completed,,0,,Offline,,,2024-Q1,india ,Bangalore,Sales Rep A
+3057,01-02-2024,Arjun Singh,South ,Mouse,Electronics,2,12000,,,,5,28,,Low,,2024-Q1,INDIA,Chennai,Sales Rep A
+2533,03-01-2024,Vikram Rao,East,Mobile,Tech,2,20000,10000,,Yes,,28,Online,Low,Not Returned,2024-Q2,india ,Bangalore,Sales Rep A
+3058,01-01-2024,Arjun Singh,West,Mouse,Electronics,5,,10000,paid,,,,Card,High,,2024-Q1,india ,,
+2535,04-01-2024,Anita  Verma ,West,Monitor,Tech,5,15000,10000,Paid,No,5,18,Card,High,Not Returned,2024-Q3,india ,Delhi,Sales Rep B
+3060,03-01-2024,Kavya Nair,East,Printer,Electronics,5,15000,5000,Pending,Yes,10,,,Medium,Returned,2024-Q3,india ,,
+3061,01-02-2024,,South,Laptop,Electronics,2,55000,,Cancelled,,15,,UPI,High,Returned,2024-Q1,india ,,Sales Rep B
+3062,05-01-2024,Arjun Singh,North,Laptop,Electronics,1,55000,55000,Completed,,0,28,Online,Low,,2024-Q3,India,Delhi,Sales Rep A
+3070,01-01-2024,,South ,Keyboard,Electronics,2,55000,,Paid,,5,28,,,Returned,2024-Q3,INDIA,Delhi,Sales Rep C
+2540,03-01-2024,Kavya Nair,South,Keyboard,Tech,2,800,1600,Cancelled,No,10,18,Online,Medium,Not Returned,2024-Q1,india ,,Sales Rep B
+3073,01-02-2024,Meera Iyer,North,Tablet,Electronics,2,12000,24000,Completed,,5,0,Offline,Medium,Returned,2024-Q3,india ,Delhi,Sales Rep B
+2542,04-01-2024,,South,Mouse,Tech,2,800,1600,Paid,No,0,18,Offline,Low,,2024-Q3,india ,Mumbai,Sales Rep B
+3077,05-01-2024,Kavya Nair,North,Mouse,Electronics,5,500,5000,Pending,No,15,,Online,,Returned,2024-Q2,India,Chennai,Sales Rep C
+3082,05-01-2024,Arjun Singh,South,Mouse,Electronics,2,15000,30000,Cancelled,Yes,,28,UPI,Medium,Returned,2024-Q3,INDIA,Mumbai,
+3086,05-01-2024,,South,Laptop,Electronics,5,55000,10000,,,10,18,Card,High,Returned,2024-Q2,India,Bangalore,
+3087,01-01-2024,Arjun Singh,East,Mobile,Electronics,1,20000,20000,paid,,5,28,,Medium,Not Returned,2024-Q2,INDIA,,Sales Rep A
+3088,04-01-2024,Meera Iyer,East,Laptop,Electronics,2,,10000,,No,5,0,Card,High,Returned,2024-Q2,India,Bangalore,Sales Rep C
+2548,01-01-2024,Anita  Verma ,North,Printer,Tech,5,15000,5000,paid,,5,0,UPI,High,Not Returned,2024-Q2,INDIA,Chennai,Sales Rep B
+3090,03-01-2024,Kavya Nair,West,Monitor,Electronics,5,15000,75000,Pending,,,,UPI,,Not Returned,2024-Q2,India,Chennai,Sales Rep C
+3092,01-01-2024,Meera Iyer,West,Tablet,Electronics,3,800,2400,paid,Yes,0,0,Offline,Low,Not Returned,2024-Q3,India,,Sales Rep B
+2551,01-02-2024,Arjun Singh,South,Mouse,Tech,2,,5000,Pending,,15,0,Card,High,,2024-Q3,india ,Bangalore,Sales Rep B
+3093,03-01-2024,Meera Iyer,East,Laptop,Electronics,1,15000,,Paid,No,10,,Online,Medium,,2024-Q3,india ,,Sales Rep B
+2553,01-01-2024,Anita  Verma ,South ,Monitor,Tech,2,15000,30000,Pending,Yes,10,28,Online,,,2024-Q2,India,Chennai,
+2554,01-01-2024,Vikram Rao,South,Printer,Tech,3,15000,45000,Cancelled,,5,,,Low,Returned,2024-Q2,INDIA,Mumbai,Sales Rep A
+3096,01-01-2024,Anita  Verma ,South,Keyboard,Electronics,2,15000,,Cancelled,Yes,10,0,Online,,,2024-Q1,India,,Sales Rep B
+3098,03-01-2024,Kavya Nair,East,Monitor,Electronics,5,12000,60000,Completed,Yes,,0,Card,Medium,,2024-Q1,INDIA,Bangalore,Sales Rep C
+3099,01-01-2024,,North,Keyboard,Electronics,2,800,,Cancelled,No,0,,Offline,High,Not Returned,2024-Q3,India,Chennai,Sales Rep C
+2558,04-01-2024,Arjun Singh,West,Keyboard,Tech,3,12000,36000,Completed,Yes,10,18,UPI,Medium,Returned,2024-Q1,India,Mumbai,
+3100,01-02-2024,Kavya Nair,South ,Mobile,Electronics,5,500,5000,Pending,Yes,5,18,,Medium,,2024-Q2,India,Mumbai,Sales Rep C
+2560,03-01-2024,Kavya Nair,West,Mouse,Tech,5,12000,10000,Pending,,0,,UPI,Medium,Returned,2024-Q2,India,Delhi,Sales Rep A
+2561,01-02-2024,Arjun Singh,South ,Monitor,Tech,2,500,5000,paid,No,5,18,Online,High,Returned,2024-Q3,INDIA,Bangalore,Sales Rep C
+3105,01-01-2024,Kavya Nair,South,Mobile,Electronics,5,20000,10000,Paid,No,,,,,,2024-Q3,INDIA,,Sales Rep C
+3106,03-01-2024,Vikram Rao,South ,Tablet,Electronics,3,500,1500,paid,,,,Online,High,Returned,2024-Q1,india ,Delhi,Sales Rep B
+3107,05-01-2024,Arjun Singh,North,Monitor,Electronics,5,500,-5000,Pending,Yes,5,0,Online,Medium,,2024-Q3,India,,
+2565,03-01-2024,  Meera Iyer,West,Monitor,Tech,1,500,,,Yes,5,0,Card,High,Not Returned,2024-Q1,india ,Mumbai,
+3113,05-01-2024,Vikram Rao,East,Mobile,Electronics,3,,,,No,15,18,Online,Medium,,2024-Q2,india ,Bangalore,Sales Rep A
+2567,05-01-2024,,East,Tablet,Tech,5,12000,60000,Pending,No,5,28,UPI,,,2024-Q1,india ,Delhi,Sales Rep A
+2568,04-01-2024,Vikram Rao,South,Laptop,Tech,1,12000,12000,Paid,,10,18,Card,,,2024-Q3,INDIA,Bangalore,Sales Rep C
+3122,01-02-2024,Rahul Sharma,South,Laptop,Electronics,5,20000,9999,,No,5,28,,Low,Not Returned,2024-Q2,INDIA,Bangalore,
+2570,01-01-2024,Vikram Rao,West,Tablet,Tech,5,12000,60000,paid,,5,0,Offline,,Returned,2024-Q2,INDIA,,Sales Rep C
+3124,01-02-2024,Vikram Rao,West,Laptop,Electronics,3,800,,Paid,No,15,,UPI,High,Not Returned,2024-Q2,INDIA,,Sales Rep A
+3126,03-01-2024,Kavya Nair,North,Tablet,Electronics,5,500,5000,Cancelled,,0,28,Offline,High,Not Returned,2024-Q3,INDIA,,Sales Rep A
+3128,03-01-2024,Rahul Sharma,West,Monitor,Electronics,5,800,4000,paid,Yes,15,28,Online,,Not Returned,2024-Q3,india ,Chennai,Sales Rep B
+2574,03-01-2024,Anita  Verma ,East,Monitor,Tech,2,55000,5000,Cancelled,Yes,10,0,,Medium,Not Returned,2024-Q2,india ,Delhi,Sales Rep B
+2575,01-02-2024,Rahul Sharma,West,Laptop,Tech,-1,500,-500,Completed,No,5,28,Offline,,,2024-Q2,India,,
+2576,01-01-2024,Kavya Nair,East,Tablet,Tech,2,500,1000,Cancelled,Yes,10,,Offline,,Not Returned,2024-Q3,india ,Mumbai,
+2577,01-02-2024,  Meera Iyer,South,Mouse,Tech,2,,5000,Paid,Yes,15,,Card,Medium,Returned,2024-Q3,india ,Delhi,Sales Rep C
+2578,04-01-2024,,North,Keyboard,Tech,2,12000,10000,Pending,No,5,,Online,Medium,Not Returned,2024-Q3,India,Delhi,Sales Rep C
+3130,01-02-2024,Rahul Sharma,South,Monitor,Electronics,2,12000,24000,,No,,18,Online,High,Not Returned,2024-Q1,India,Mumbai,
+2580,04-01-2024,Anita  Verma ,North,Laptop,Tech,1,55000,55000,Cancelled,No,,,Offline,,Returned,2024-Q1,India,Chennai,Sales Rep C
+2581,01-02-2024,Vikram Rao,West,Printer,Tech,5,20000,100000,Cancelled,,0,,UPI,Low,,2024-Q3,india ,Delhi,Sales Rep A
+2582,05-01-2024,Anita  Verma ,North,Keyboard,Tech,1,55000,9999,,No,10,0,,Medium,Not Returned,2024-Q2,INDIA,Bangalore,
+2583,05-01-2024,Anita  Verma ,West,Printer,Tech,-1,15000,,Paid,No,,,Online,High,Returned,2024-Q3,India,Chennai,Sales Rep B
+2584,03-01-2024,Rahul Sharma,North,Mobile,Tech,1,800,800,paid,,5,0,,Low,Returned,2024-Q1,India,,
+2585,01-01-2024,Anita  Verma ,East,Laptop,Tech,3,800,-5000,Pending,,,,Offline,,,2024-Q2,INDIA,Delhi,Sales Rep B
+3133,01-01-2024,Kavya Nair,South,Laptop,Electronics,-1,20000,-20000,Pending,,0,,UPI,Low,Not Returned,2024-Q3,India,Chennai,Sales Rep B
+3135,04-01-2024,Vikram Rao,North,Tablet,Electronics,-1,500,-500,,No,5,0,Card,High,,2024-Q2,India,Delhi,Sales Rep C
+3140,01-01-2024,Arjun Singh,North,Mobile,Electronics,-1,,,,,5,28,,Medium,Returned,2024-Q3,india ,Mumbai,Sales Rep B
+3141,01-01-2024,Arjun Singh,South,Mobile,Electronics,2,12000,24000,Pending,No,,0,UPI,Low,,2024-Q1,India,Delhi,
+2590,03-01-2024,Kavya Nair,West,Laptop,Tech,2,800,1600,Pending,,,28,,Low,,2024-Q1,India,Chennai,
+2591,03-01-2024,  Meera Iyer,South ,Keyboard,Tech,5,12000,,Completed,No,,18,Card,High,,2024-Q3,INDIA,Chennai,Sales Rep B
+3142,01-02-2024,Arjun Singh,North,Keyboard,Electronics,5,20000,10000,Completed,No,0,18,Card,Low,Returned,2024-Q3,india ,Bangalore,Sales Rep A
+3144,04-01-2024,Kavya Nair,North,Printer,Electronics,3,55000,165000,Pending,,5,,UPI,Low,,2024-Q2,INDIA,,Sales Rep B
+3146,01-02-2024,Rahul Sharma,West,Tablet,Electronics,1,800,-5000,Cancelled,No,0,28,Online,High,Not Returned,2024-Q1,india ,Mumbai,Sales Rep B
+2595,03-01-2024,Anita  Verma ,South ,Mouse,Tech,2,800,5000,Paid,,15,18,,Medium,Returned,2024-Q1,india ,Chennai,
+2596,01-02-2024,Arjun Singh,North,Tablet,Tech,1,12000,12000,paid,,0,28,Card,,Not Returned,2024-Q2,India,Mumbai,Sales Rep C
+2597,05-01-2024,  Meera Iyer,North,Monitor,Tech,2,20000,40000,Completed,Yes,10,0,,,Not Returned,2024-Q2,india ,Mumbai,Sales Rep A
+3149,03-01-2024,Meera Iyer,West,Tablet,Electronics,5,12000,60000,Paid,No,10,,Card,,Not Returned,2024-Q2,INDIA,Mumbai,Sales Rep C
+3154,05-01-2024,Anita  Verma ,South,Printer,Electronics,5,500,2500,paid,,,28,UPI,High,Not Returned,2024-Q2,India,Bangalore,
+3155,04-01-2024,Rahul Sharma,South,Mouse,Electronics,5,15000,5000,paid,Yes,5,28,Offline,,Not Returned,2024-Q1,india ,Delhi,Sales Rep C
+3159,05-01-2024,,South,Printer,Electronics,5,15000,-5000,Completed,No,0,0,Online,,Returned,2024-Q1,india ,Delhi,Sales Rep B
+3160,01-02-2024,Arjun Singh,South ,Keyboard,Electronics,1,12000,12000,Pending,,5,28,Offline,Low,Returned,2024-Q1,INDIA,Mumbai,Sales Rep A
+3166,04-01-2024,Rahul Sharma,West,Printer,Electronics,2,500,5000,,Yes,5,0,,Medium,Returned,2024-Q1,India,Mumbai,Sales Rep A
+3169,01-01-2024,Kavya Nair,South ,Printer,Electronics,2,15000,5000,Completed,No,15,18,Offline,Low,Not Returned,2024-Q2,INDIA,Delhi,Sales Rep A
+3170,04-01-2024,Meera Iyer,West,Mobile,Electronics,1,55000,,Pending,No,10,,UPI,High,Not Returned,2024-Q1,INDIA,Mumbai,Sales Rep C
+3172,05-01-2024,Arjun Singh,South ,Monitor,Electronics,1,12000,12000,,,0,28,,Medium,Not Returned,2024-Q2,INDIA,Chennai,
+3173,05-01-2024,Kavya Nair,South ,Monitor,Electronics,-1,15000,-15000,Completed,,15,0,,Medium,,2024-Q2,INDIA,,Sales Rep A
+2608,04-01-2024,  Meera Iyer,South,Keyboard,Tech,-1,800,-800,paid,Yes,5,18,UPI,Low,,2024-Q2,india ,Bangalore,Sales Rep A
+2609,05-01-2024,Kavya Nair,North,Mobile,Tech,5,55000,275000,Pending,,5,28,Online,High,,2024-Q1,INDIA,Bangalore,Sales Rep C
+2610,01-01-2024,Anita  Verma ,West,Printer,Tech,2,800,5000,Completed,,15,,,Low,Returned,2024-Q1,India,Chennai,Sales Rep B
+3176,03-01-2024,Arjun Singh,South ,Tablet,Electronics,2,55000,110000,Completed,No,15,28,Online,Medium,Not Returned,2024-Q2,india ,,Sales Rep B
+3179,01-02-2024,Rahul Sharma,South ,Mobile,Electronics,3,12000,36000,Pending,No,0,0,Online,High,,2024-Q2,India,Delhi,Sales Rep C
+2613,05-01-2024,Arjun Singh,East,Laptop,Tech,2,15000,10000,Paid,No,5,28,Offline,Low,Returned,2024-Q3,INDIA,,Sales Rep A
+2614,04-01-2024,Vikram Rao,East,Printer,Tech,2,500,5000,Cancelled,,,18,UPI,Medium,Not Returned,2024-Q2,India,,Sales Rep C
+3183,01-01-2024,Meera Iyer,South ,Mobile,Electronics,5,,10000,Paid,Yes,15,0,UPI,Low,,2024-Q1,India,Bangalore,
+3186,01-01-2024,Rahul Sharma,East,Tablet,Electronics,2,,5000,paid,No,,,Offline,Medium,Returned,2024-Q2,india ,Chennai,
+2617,01-01-2024,Rahul Sharma,North,Printer,Tech,-1,55000,-55000,Paid,Yes,5,0,Card,Medium,,2024-Q3,India,Mumbai,Sales Rep A
+2618,01-01-2024,Anita  Verma ,South,Monitor,Tech,-1,500,-500,Completed,Yes,10,28,UPI,Medium,Returned,2024-Q1,INDIA,Delhi,Sales Rep A
+2619,01-01-2024,Kavya Nair,East,Laptop,Tech,1,,,Completed,Yes,0,18,Online,Medium,Not Returned,2024-Q2,India,Delhi,
+3192,03-01-2024,Vikram Rao,North,Mouse,Electronics,2,20000,40000,Paid,Yes,5,18,UPI,Low,,2024-Q2,India,Mumbai,Sales Rep B
+2621,05-01-2024,Anita  Verma ,West,Mobile,Tech,2,12000,24000,Cancelled,No,,28,Card,High,Not Returned,2024-Q2,INDIA,Delhi,
+2622,01-01-2024,  Meera Iyer,South,Printer,Tech,5,500,,paid,No,5,,UPI,,Returned,2024-Q1,INDIA,Bangalore,
+3194,01-01-2024,Meera Iyer,West,Mouse,Electronics,5,20000,9999,paid,No,,0,Card,Low,,2024-Q1,India,Mumbai,Sales Rep A
+3197,01-02-2024,Rahul Sharma,East,Monitor,Electronics,2,800,10000,Paid,Yes,15,,,High,,2024-Q1,india ,,Sales Rep C
+3199,03-01-2024,Kavya Nair,East,Printer,Electronics,-1,,10000,Paid,Yes,15,,UPI,,Returned,2024-Q2,india ,Mumbai,Sales Rep B
+2626,01-02-2024,Rahul Sharma,South,Monitor,Tech,5,15000,,Paid,,15,28,Online,High,,2024-Q3,India,Bangalore,Sales Rep B
+2627,01-01-2024,Anita  Verma ,North,Laptop,Tech,1,15000,15000,Completed,Yes,5,,Offline,Low,Not Returned,2024-Q2,INDIA,Delhi,Sales Rep C
+3201,05-01-2024,Vikram Rao,South,Mobile,Electronics,-1,55000,-55000,Pending,No,0,0,Online,High,,2024-Q1,INDIA,Bangalore,Sales Rep A
+3202,05-01-2024,,South ,Tablet,Electronics,3,15000,-5000,Paid,Yes,0,0,UPI,,Not Returned,2024-Q1,India,,Sales Rep A
+3204,04-01-2024,Vikram Rao,South,Printer,Electronics,2,12000,,Cancelled,Yes,15,28,Card,Medium,Returned,2024-Q2,india ,Bangalore,Sales Rep A
+2631,05-01-2024,Rahul Sharma,North,Mobile,Tech,1,15000,15000,Paid,No,5,18,Online,Medium,Not Returned,2024-Q1,INDIA,,Sales Rep A
+3211,01-02-2024,Vikram Rao,North,Mobile,Electronics,2,55000,5000,Cancelled,Yes,0,28,Offline,Medium,Returned,2024-Q1,INDIA,Bangalore,Sales Rep C
+2633,03-01-2024,,South ,Laptop,Tech,2,500,,paid,Yes,,,UPI,High,Not Returned,2024-Q1,India,Bangalore,Sales Rep A
+2634,01-02-2024,Anita  Verma ,South,Printer,Tech,2,55000,5000,paid,,,28,UPI,Medium,Not Returned,2024-Q2,india ,,Sales Rep C
+2635,04-01-2024,Anita  Verma ,South,Keyboard,Tech,1,500,500,Paid,Yes,,,Online,High,Returned,2024-Q2,INDIA,Mumbai,Sales Rep C
+2636,03-01-2024,Anita  Verma ,North,Tablet,Tech,1,12000,12000,Pending,No,0,0,Offline,,Not Returned,2024-Q2,india ,Bangalore,Sales Rep B
+3212,01-01-2024,Anita  Verma ,East,Mouse,Electronics,3,,,Paid,Yes,,0,UPI,Low,Returned,2024-Q2,india ,Bangalore,Sales Rep B
+2638,01-01-2024,Vikram Rao,South,Mouse,Tech,3,500,-5000,Paid,Yes,0,28,UPI,Medium,,2024-Q2,India,Chennai,Sales Rep C
+2639,01-01-2024,Arjun Singh,West,Monitor,Tech,5,12000,5000,,No,0,0,Offline,High,Not Returned,2024-Q2,India,Bangalore,
+2640,05-01-2024,,South,Mouse,Tech,1,20000,20000,Completed,Yes,10,,Online,Medium,Not Returned,2024-Q1,INDIA,Chennai,
+3218,05-01-2024,,South,Monitor,Electronics,3,55000,165000,paid,Yes,15,18,UPI,High,Returned,2024-Q2,India,Delhi,Sales Rep B
+3231,01-01-2024,Meera Iyer,East,Printer,Electronics,3,55000,165000,Completed,,0,0,Card,Low,,2024-Q3,INDIA,Mumbai,Sales Rep A
+3233,05-01-2024,Meera Iyer,North,Monitor,Electronics,5,15000,10000,Paid,Yes,0,18,UPI,Low,Not Returned,2024-Q3,India,,Sales Rep C
+3234,01-02-2024,Kavya Nair,West,Printer,Electronics,2,500,-5000,Pending,Yes,10,28,Offline,Medium,Returned,2024-Q1,India,Bangalore,Sales Rep B
+3235,05-01-2024,Kavya Nair,South ,Mobile,Electronics,2,800,,Pending,No,15,18,Card,Medium,Returned,2024-Q1,india ,Bangalore,Sales Rep A
+3240,04-01-2024,Anita  Verma ,West,Printer,Electronics,2,20000,40000,Paid,,0,0,Card,,,2024-Q2,india ,Mumbai,Sales Rep B
+2647,01-02-2024,Kavya Nair,South ,Mobile,Tech,2,12000,24000,Completed,No,10,,Card,High,Returned,2024-Q1,India,Mumbai,Sales Rep C
+3241,01-02-2024,Meera Iyer,South ,Tablet,Electronics,1,12000,12000,Cancelled,,10,18,Online,High,Returned,2024-Q2,India,Bangalore,Sales Rep A
+2649,01-01-2024,Arjun Singh,West,Monitor,Tech,2,,10000,Cancelled,,15,0,Card,Medium,,2024-Q2,india ,Delhi,
+3243,01-02-2024,Vikram Rao,North,Tablet,Electronics,3,20000,60000,Completed,,10,0,Online,Low,Not Returned,2024-Q2,india ,Mumbai,Sales Rep A
+3248,04-01-2024,Arjun Singh,East,Mobile,Electronics,2,55000,110000,,,,28,Offline,Medium,Returned,2024-Q1,India,Chennai,Sales Rep A
+3251,01-01-2024,Arjun Singh,East,Laptop,Electronics,3,12000,36000,Completed,Yes,10,28,Offline,,Returned,2024-Q1,INDIA,Bangalore,
+3253,01-02-2024,Arjun Singh,East,Laptop,Electronics,-1,12000,-12000,,Yes,15,,Offline,,Not Returned,2024-Q1,India,Delhi,
+3256,05-01-2024,Anita  Verma ,South,Mobile,Electronics,5,20000,-5000,,No,,,Offline,,,2024-Q1,INDIA,,
+3259,01-02-2024,Kavya Nair,North,Printer,Electronics,5,55000,-5000,paid,,10,0,Offline,High,Returned,2024-Q3,india ,Delhi,Sales Rep C
+3262,01-02-2024,Vikram Rao,South,Laptop,Electronics,3,15000,9999,paid,No,15,28,Offline,Low,Not Returned,2024-Q1,INDIA,Mumbai,Sales Rep A
+3266,01-02-2024,Kavya Nair,South,Laptop,Electronics,2,15000,30000,Paid,Yes,10,,,High,Returned,2024-Q1,India,Chennai,Sales Rep A
+3270,01-02-2024,Arjun Singh,North,Tablet,Electronics,2,15000,,Completed,,15,28,,,,2024-Q1,india ,Bangalore,
+3271,01-01-2024,Kavya Nair,South ,Printer,Electronics,5,20000,10000,Pending,Yes,15,28,,Medium,,2024-Q2,India,Bangalore,Sales Rep B
+3273,04-01-2024,Kavya Nair,North,Printer,Electronics,5,15000,75000,Paid,Yes,0,0,Online,High,,2024-Q2,INDIA,Mumbai,Sales Rep B
+2661,03-01-2024,Anita  Verma ,North,Mobile,Tech,5,,,Pending,No,5,28,Online,High,Not Returned,2024-Q3,India,Delhi,Sales Rep B
+3277,01-01-2024,Vikram Rao,South ,Printer,Electronics,5,15000,,paid,No,10,28,UPI,High,Not Returned,2024-Q3,INDIA,Bangalore,
+3283,01-02-2024,Vikram Rao,South ,Printer,Electronics,2,15000,30000,Paid,No,,18,Offline,High,,2024-Q1,India,Chennai,Sales Rep A
+2664,01-01-2024,Arjun Singh,North,Mouse,Tech,-1,12000,-12000,Paid,No,10,18,UPI,High,,2024-Q3,India,Delhi,Sales Rep A
+3286,04-01-2024,,South ,Monitor,Electronics,-1,800,-800,Pending,,10,,UPI,Low,Not Returned,2024-Q3,india ,Mumbai,Sales Rep C
+3294,01-02-2024,Anita  Verma ,South ,Mobile,Electronics,2,800,,Cancelled,,,18,Card,Medium,Not Returned,2024-Q3,INDIA,Mumbai,Sales Rep C
+3296,01-02-2024,Meera Iyer,North,Keyboard,Electronics,5,500,10000,Completed,,15,,Online,,,2024-Q3,India,Delhi,Sales Rep C
+3304,03-01-2024,Kavya Nair,North,Printer,Electronics,3,800,2400,Paid,,,18,Online,Low,Not Returned,2024-Q2,INDIA,,Sales Rep B
+2669,03-01-2024,Vikram Rao,North,Tablet,Tech,2,55000,110000,paid,,5,0,Online,,Returned,2024-Q1,India,Chennai,Sales Rep C
+2670,04-01-2024,Rahul Sharma,East,Mobile,Tech,5,12000,,,,10,28,UPI,Medium,,2024-Q1,India,Chennai,
+3307,03-01-2024,,West,Keyboard,Electronics,5,12000,5000,,No,0,0,,,Returned,2024-Q2,INDIA,Mumbai,Sales Rep A
+3308,04-01-2024,Arjun Singh,North,Laptop,Electronics,1,500,500,Pending,No,10,28,Offline,High,Not Returned,2024-Q2,india ,Delhi,Sales Rep C
+3310,01-01-2024,Kavya Nair,North,Tablet,Electronics,2,,,paid,,10,,Online,Low,Not Returned,2024-Q2,india ,Bangalore,
+3317,05-01-2024,Anita  Verma ,North,Tablet,Electronics,2,20000,40000,Completed,,,0,Offline,Medium,Returned,2024-Q3,India,Bangalore,Sales Rep A
+3318,01-02-2024,Anita  Verma ,South ,Keyboard,Electronics,5,,,Completed,Yes,,,,Medium,,2024-Q1,india ,Chennai,Sales Rep C
+3321,01-02-2024,Kavya Nair,West,Keyboard,Electronics,5,500,2500,Pending,Yes,5,,Offline,Low,Not Returned,2024-Q3,india ,Delhi,
+3322,05-01-2024,Meera Iyer,North,Mouse,Electronics,1,800,800,Paid,Yes,,28,UPI,Medium,,2024-Q1,INDIA,Chennai,
+3325,05-01-2024,Kavya Nair,North,Printer,Electronics,5,500,2500,Pending,,,18,,,Returned,2024-Q2,India,Delhi,
+2679,03-01-2024,Vikram Rao,East,Keyboard,Tech,3,12000,9999,,No,0,28,,High,Returned,2024-Q2,India,Chennai,
+3327,04-01-2024,Meera Iyer,South ,Laptop,Electronics,-1,800,-800,,Yes,,,,High,Not Returned,2024-Q2,INDIA,Mumbai,Sales Rep A
+2681,03-01-2024,Arjun Singh,South,Laptop,Tech,5,800,4000,,,10,0,UPI,,,2024-Q2,india ,Mumbai,Sales Rep A
+2682,01-02-2024,Kavya Nair,East,Keyboard,Tech,5,500,-5000,Cancelled,Yes,10,,Card,High,Not Returned,2024-Q1,india ,Mumbai,Sales Rep B
+3328,05-01-2024,Vikram Rao,South,Printer,Electronics,2,,5000,Completed,No,,0,Card,Low,Returned,2024-Q3,india ,Bangalore,Sales Rep B
+3331,03-01-2024,Meera Iyer,South ,Printer,Electronics,-1,55000,-55000,,,0,0,Card,Low,Returned,2024-Q1,india ,Chennai,Sales Rep C
+2685,03-01-2024,  Meera Iyer,South ,Mobile,Tech,-1,20000,9999,paid,No,5,,,Medium,Not Returned,2024-Q2,India,Delhi,Sales Rep C
+3334,01-02-2024,Arjun Singh,East,Printer,Electronics,2,800,1600,Paid,No,10,18,UPI,High,,2024-Q1,INDIA,Chennai,Sales Rep C
+3337,05-01-2024,Rahul Sharma,South,Monitor,Electronics,1,15000,15000,Paid,No,5,,UPI,Medium,Not Returned,2024-Q1,INDIA,Mumbai,
+3339,05-01-2024,Vikram Rao,North,Keyboard,Electronics,3,500,1500,paid,,,28,,,Not Returned,2024-Q2,india ,Mumbai,Sales Rep B
+3342,04-01-2024,Arjun Singh,West,Monitor,Electronics,2,15000,,Pending,Yes,5,0,,High,,2024-Q1,india ,Chennai,Sales Rep C
+3343,04-01-2024,Anita  Verma ,East,Tablet,Electronics,1,15000,15000,Paid,No,0,18,Offline,High,,2024-Q1,INDIA,Delhi,Sales Rep C
+3345,05-01-2024,Arjun Singh,North,Mouse,Electronics,1,800,800,paid,No,,,Online,,Returned,2024-Q3,india ,Delhi,Sales Rep C
+2692,01-02-2024,  Meera Iyer,South,Mobile,Tech,2,55000,,Cancelled,,,18,UPI,,Not Returned,2024-Q2,INDIA,Mumbai,Sales Rep C
+3346,04-01-2024,Meera Iyer,East,Printer,Electronics,2,15000,,paid,No,0,28,Offline,Medium,Not Returned,2024-Q1,India,,Sales Rep A
+3348,01-01-2024,Kavya Nair,East,Printer,Electronics,2,,,Completed,No,5,0,,Low,Returned,2024-Q2,INDIA,,Sales Rep A
+3349,05-01-2024,Arjun Singh,North,Laptop,Electronics,1,20000,20000,Completed,Yes,5,28,,High,Returned,2024-Q2,India,,Sales Rep C
+3350,01-01-2024,Vikram Rao,West,Mobile,Electronics,1,15000,15000,Paid,Yes,5,,,High,,2024-Q3,india ,Mumbai,Sales Rep C
+3352,01-02-2024,Meera Iyer,East,Tablet,Electronics,2,12000,,paid,No,5,0,UPI,High,Returned,2024-Q2,India,Chennai,
+3356,05-01-2024,Vikram Rao,West,Mobile,Electronics,3,12000,36000,Completed,No,0,0,,Low,Not Returned,2024-Q2,india ,Mumbai,Sales Rep B
+3360,03-01-2024,Rahul Sharma,South,Printer,Electronics,5,55000,10000,Paid,Yes,0,0,,,Returned,2024-Q2,INDIA,Bangalore,Sales Rep C
+2700,03-01-2024,  Meera Iyer,West,Keyboard,Tech,5,15000,,Paid,No,5,,Offline,Medium,,2024-Q2,INDIA,Delhi,
+3364,04-01-2024,Rahul Sharma,North,Keyboard,Electronics,1,500,500,Pending,Yes,,28,Card,Low,,2024-Q1,INDIA,Delhi,Sales Rep B
+3367,01-01-2024,Vikram Rao,South ,Mobile,Electronics,2,,5000,Cancelled,Yes,,,,Low,Returned,2024-Q1,india ,Chennai,Sales Rep A
+2703,01-01-2024,Kavya Nair,West,Tablet,Tech,5,800,-5000,Paid,Yes,10,,Card,Medium,Not Returned,2024-Q1,India,Chennai,
+2704,01-02-2024,,North,Printer,Tech,5,500,,,,0,28,Online,,,2024-Q3,INDIA,Mumbai,Sales Rep C
+3379,03-01-2024,Vikram Rao,North,Printer,Electronics,2,500,10000,Paid,,,,Offline,High,,2024-Q1,india ,Chennai,Sales Rep A
+3381,01-01-2024,Arjun Singh,North,Printer,Electronics,5,20000,100000,Paid,Yes,0,18,Card,Low,Returned,2024-Q3,INDIA,Delhi,Sales Rep A
+2707,01-01-2024,Anita  Verma ,South,Laptop,Tech,3,15000,45000,Paid,Yes,15,0,Online,Medium,Returned,2024-Q1,India,Chennai,Sales Rep C
+3384,01-02-2024,Rahul Sharma,West,Mouse,Electronics,5,,,,No,,,Online,High,,2024-Q2,India,Delhi,Sales Rep A
+2709,03-01-2024,Arjun Singh,South ,Tablet,Tech,5,15000,10000,paid,,10,28,,High,Returned,2024-Q2,india ,,Sales Rep C
+3388,01-01-2024,,West,Keyboard,Electronics,5,20000,100000,Paid,Yes,10,0,,Low,Not Returned,2024-Q2,INDIA,Mumbai,Sales Rep A
+3391,04-01-2024,Arjun Singh,South,Monitor,Electronics,3,55000,165000,Paid,No,0,18,Offline,Low,Returned,2024-Q3,INDIA,Delhi,Sales Rep B
+3392,01-01-2024,Kavya Nair,South ,Printer,Electronics,3,,,,Yes,10,28,,High,Returned,2024-Q1,India,Delhi,Sales Rep A
+2713,04-01-2024,  Meera Iyer,West,Printer,Tech,2,,5000,Cancelled,Yes,0,,Card,,Not Returned,2024-Q3,INDIA,,
+2714,01-02-2024,Anita  Verma ,North,Tablet,Tech,2,12000,24000,Pending,Yes,5,28,Card,,Returned,2024-Q3,india ,Delhi,
+2715,05-01-2024,Rahul Sharma,North,Tablet,Tech,2,20000,5000,Cancelled,No,10,18,UPI,,Returned,2024-Q2,India,Bangalore,Sales Rep A
+2716,05-01-2024,Anita  Verma ,West,Laptop,Tech,3,12000,36000,Paid,No,,28,Online,,Returned,2024-Q2,india ,Delhi,Sales Rep C
+3393,01-01-2024,Meera Iyer,North,Tablet,Electronics,2,12000,5000,Paid,Yes,0,28,Online,,Not Returned,2024-Q3,india ,,Sales Rep C
+2718,03-01-2024,Rahul Sharma,East,Keyboard,Tech,1,500,500,Paid,,5,28,Online,High,,2024-Q2,India,,Sales Rep A
+2719,03-01-2024,  Meera Iyer,West,Laptop,Tech,2,15000,30000,Completed,No,5,0,Card,Low,Not Returned,2024-Q2,INDIA,Delhi,Sales Rep C
+3398,01-01-2024,Meera Iyer,South ,Monitor,Electronics,5,55000,,Pending,No,10,,,Medium,Not Returned,2024-Q3,INDIA,Mumbai,Sales Rep B
+2721,01-01-2024,Rahul Sharma,South,Keyboard,Tech,5,,5000,,,,,,High,,2024-Q1,INDIA,Bangalore,Sales Rep C
+3399,01-02-2024,Kavya Nair,North,Printer,Electronics,1,12000,12000,Completed,No,0,28,,Low,,2024-Q2,INDIA,Chennai,Sales Rep C
+3403,01-02-2024,Arjun Singh,North,Tablet,Electronics,2,20000,10000,Cancelled,,,18,UPI,Medium,,2024-Q2,INDIA,Mumbai,
+2724,05-01-2024,Anita  Verma ,South ,Monitor,Tech,1,55000,55000,paid,Yes,15,0,Offline,High,Not Returned,2024-Q2,INDIA,Bangalore,Sales Rep A
+3404,04-01-2024,Arjun Singh,North,Tablet,Electronics,-1,,10000,Cancelled,,10,,UPI,High,,2024-Q2,INDIA,,Sales Rep C
+3405,03-01-2024,Anita  Verma ,West,Printer,Electronics,5,500,2500,,,0,18,,Low,Returned,2024-Q1,india ,Chennai,Sales Rep C
+2727,01-02-2024,Vikram Rao,South,Mouse,Tech,5,12000,5000,,Yes,5,0,,Low,,2024-Q3,india ,Bangalore,
+3406,04-01-2024,Vikram Rao,South,Mobile,Electronics,2,,,Cancelled,Yes,5,18,UPI,High,Returned,2024-Q1,india ,Delhi,Sales Rep C
+2729,01-02-2024,,South ,Tablet,Tech,5,500,5000,,No,0,28,Card,Medium,Returned,2024-Q2,india ,Bangalore,Sales Rep C
+2730,03-01-2024,Kavya Nair,North,Mobile,Tech,2,15000,30000,Pending,Yes,0,18,,Medium,Returned,2024-Q3,India,,Sales Rep B
+2731,01-01-2024,Arjun Singh,South,Tablet,Tech,1,12000,12000,Completed,,15,18,UPI,Low,Returned,2024-Q3,INDIA,Mumbai,Sales Rep C
+3409,01-01-2024,,South ,Laptop,Electronics,5,,,Completed,No,0,18,Online,,Returned,2024-Q2,India,Delhi,Sales Rep A
+2733,01-01-2024,,North,Mouse,Tech,2,500,10000,Pending,Yes,,0,Online,Medium,Returned,2024-Q3,india ,Chennai,Sales Rep B
+2734,04-01-2024,Arjun Singh,South,Mobile,Tech,3,12000,,Paid,,5,0,UPI,High,Not Returned,2024-Q3,INDIA,Chennai,Sales Rep B
+2735,05-01-2024,,South ,Mobile,Tech,1,12000,12000,Pending,No,,18,Card,Medium,Not Returned,2024-Q3,india ,Bangalore,Sales Rep C
+3411,01-02-2024,Kavya Nair,North,Keyboard,Electronics,5,12000,10000,,Yes,15,28,Card,High,Returned,2024-Q2,INDIA,,
+3421,03-01-2024,Arjun Singh,South,Laptop,Electronics,5,12000,60000,Completed,Yes,,28,Online,Medium,Not Returned,2024-Q2,INDIA,Mumbai,Sales Rep B
+3422,01-02-2024,Rahul Sharma,West,Tablet,Electronics,2,12000,24000,Cancelled,No,5,,Card,,Not Returned,2024-Q1,INDIA,,Sales Rep C
+2739,05-01-2024,Anita  Verma ,North,Keyboard,Tech,2,800,1600,Pending,Yes,,0,Online,,Returned,2024-Q3,india ,Delhi,Sales Rep A
+3424,01-02-2024,Meera Iyer,East,Tablet,Electronics,2,500,9999,Pending,Yes,10,18,Offline,High,,2024-Q3,India,Delhi,Sales Rep B
+3427,04-01-2024,Meera Iyer,South ,Mobile,Electronics,5,55000,275000,paid,Yes,,,Card,High,Not Returned,2024-Q3,India,Chennai,
+3430,04-01-2024,Anita  Verma ,South ,Mobile,Electronics,1,,5000,paid,No,0,0,,Medium,Not Returned,2024-Q3,INDIA,Bangalore,Sales Rep B
+3432,05-01-2024,Vikram Rao,West,Monitor,Electronics,-1,55000,-55000,Cancelled,No,0,18,UPI,,Returned,2024-Q2,india ,Mumbai,
+3434,04-01-2024,Rahul Sharma,North,Keyboard,Electronics,2,15000,30000,Completed,Yes,0,,Online,Medium,Not Returned,2024-Q2,INDIA,Mumbai,
+3436,01-01-2024,,West,Mouse,Electronics,5,15000,9999,paid,,0,18,Offline,,Returned,2024-Q1,INDIA,,
+3437,03-01-2024,Anita  Verma ,South,Mouse,Electronics,3,500,9999,Completed,No,10,28,Online,Medium,Not Returned,2024-Q1,india ,Bangalore,Sales Rep C
+2747,05-01-2024,,North,Tablet,Tech,1,20000,20000,paid,,15,,Card,Medium,Not Returned,2024-Q2,INDIA,Bangalore,Sales Rep A
+2748,04-01-2024,Anita  Verma ,North,Mobile,Tech,1,12000,12000,Cancelled,Yes,5,18,UPI,High,Returned,2024-Q2,india ,Chennai,Sales Rep C
+3439,05-01-2024,Kavya Nair,West,Laptop,Electronics,5,20000,,Completed,,,18,Offline,Low,,2024-Q1,India,Chennai,
+2750,05-01-2024,Vikram Rao,East,Keyboard,Tech,-1,500,-500,Pending,No,15,18,Card,Medium,Returned,2024-Q3,INDIA,Bangalore,Sales Rep A
+3443,03-01-2024,Meera Iyer,South ,Keyboard,Electronics,2,20000,,Paid,,5,,,High,Not Returned,2024-Q3,india ,Mumbai,
+3444,04-01-2024,Vikram Rao,North,Tablet,Electronics,5,,5000,Completed,,,28,Card,Medium,Not Returned,2024-Q1,india ,Bangalore,Sales Rep A
+3446,05-01-2024,Kavya Nair,North,Laptop,Electronics,5,800,5000,Completed,No,5,0,Online,Low,Not Returned,2024-Q1,INDIA,Bangalore,Sales Rep C
+3452,01-02-2024,Kavya Nair,North,Monitor,Electronics,5,55000,10000,,,5,0,,Medium,Not Returned,2024-Q1,INDIA,Chennai,Sales Rep C
+3457,03-01-2024,Vikram Rao,South,Mouse,Electronics,2,12000,5000,Pending,,,0,Online,,,2024-Q2,INDIA,Chennai,Sales Rep A
+3459,01-01-2024,,South,Monitor,Electronics,-1,500,-500,,Yes,,,,Medium,,2024-Q2,india ,,
+2757,03-01-2024,Vikram Rao,West,Mobile,Tech,5,12000,5000,,Yes,15,28,Offline,High,Returned,2024-Q2,india ,,Sales Rep B
+3463,04-01-2024,Rahul Sharma,North,Mobile,Electronics,-1,500,-500,Cancelled,,10,18,Card,Medium,,2024-Q2,India,Bangalore,Sales Rep A
+2759,01-01-2024,  Meera Iyer,West,Keyboard,Tech,2,55000,5000,Completed,No,5,,,High,Returned,2024-Q2,India,,Sales Rep B
+3464,01-02-2024,Anita  Verma ,West,Tablet,Electronics,-1,55000,-55000,Paid,Yes,,28,,,Not Returned,2024-Q3,India,Chennai,Sales Rep C
+3466,03-01-2024,Meera Iyer,East,Mouse,Electronics,2,800,10000,paid,No,10,18,Online,Low,,2024-Q3,india ,Bangalore,Sales Rep B
+3467,04-01-2024,,South,Mobile,Electronics,-1,20000,-20000,paid,No,0,,UPI,,,2024-Q3,INDIA,Bangalore,
+3471,01-01-2024,Kavya Nair,East,Keyboard,Electronics,2,20000,40000,Paid,No,5,18,,High,Returned,2024-Q1,india ,Mumbai,Sales Rep A
+3472,01-01-2024,Vikram Rao,West,Monitor,Electronics,1,55000,55000,,,0,28,Offline,High,Not Returned,2024-Q3,INDIA,Mumbai,Sales Rep B
+3479,01-02-2024,Anita  Verma ,West,Laptop,Electronics,-1,15000,-15000,Pending,,5,28,Card,Low,Not Returned,2024-Q2,INDIA,,Sales Rep A
+3481,01-01-2024,Meera Iyer,West,Mouse,Electronics,5,,5000,Cancelled,,10,0,UPI,Medium,,2024-Q1,INDIA,,
+2767,01-02-2024,,South,Monitor,Tech,1,800,800,Pending,No,,,,High,Not Returned,2024-Q3,India,Delhi,Sales Rep A
+3482,01-02-2024,Arjun Singh,North,Keyboard,Electronics,1,20000,20000,,No,,0,Card,Low,,2024-Q3,India,Mumbai,
+3487,04-01-2024,Arjun Singh,East,Printer,Electronics,1,15000,15000,,,0,,UPI,High,,2024-Q3,INDIA,,Sales Rep C
+2770,01-02-2024,Kavya Nair,South,Tablet,Tech,-1,12000,-12000,Cancelled,,5,18,Offline,Low,Returned,2024-Q1,india ,Chennai,
+3489,03-01-2024,Kavya Nair,East,Keyboard,Electronics,1,55000,55000,Pending,Yes,15,18,Offline,High,Returned,2024-Q3,INDIA,Bangalore,Sales Rep A
+3490,01-02-2024,Anita  Verma ,North,Tablet,Electronics,3,12000,36000,,No,0,,UPI,Low,Not Returned,2024-Q3,india ,Delhi,Sales Rep C
+3491,05-01-2024,Vikram Rao,South,Mouse,Electronics,2,500,,Paid,No,0,28,UPI,High,,2024-Q3,india ,Chennai,
+3494,04-01-2024,Meera Iyer,North,Tablet,Electronics,1,12000,12000,paid,,,0,UPI,Low,Returned,2024-Q3,INDIA,,Sales Rep A
+3495,05-01-2024,Rahul Sharma,South ,Laptop,Electronics,1,,,Paid,,5,0,Offline,Low,Returned,2024-Q1,INDIA,Delhi,
+2776,01-02-2024,Arjun Singh,South,Keyboard,Tech,5,,,Completed,,15,0,UPI,,Not Returned,2024-Q1,india ,Bangalore,
+3499,03-01-2024,,West,Mobile,Electronics,3,,10000,,,10,18,Online,,,2024-Q2,India,Delhi,Sales Rep C
+2778,05-01-2024,Arjun Singh,South,Keyboard,Tech,1,20000,20000,Cancelled,No,15,0,UPI,Low,Returned,2024-Q1,india ,Bangalore,
+3500,04-01-2024,Rahul Sharma,West,Printer,Electronics,5,55000,275000,Pending,,15,0,UPI,High,Not Returned,2024-Q2,INDIA,Chennai,Sales Rep C
+2780,01-01-2024,Arjun Singh,North,Keyboard,Tech,2,55000,5000,Completed,Yes,5,0,,High,Returned,2024-Q3,India,Bangalore,Sales Rep C
+2004,01-01-2024,Vikram Rao,South,Printer,electronics ,-1,15000,-15000,Paid,Yes,0,,Card,,,2024-Q2,India,Delhi,
+2013,05-01-2024,Anita  Verma ,South ,Keyboard,electronics ,2,12000,,paid,No,15,18,Online,High,,2024-Q2,india ,Bangalore,Sales Rep C
+2014,01-01-2024,Vikram Rao,North,Laptop,electronics ,5,,5000,Cancelled,No,0,18,Offline,Medium,,2024-Q2,India,Bangalore,Sales Rep B
+2016,04-01-2024,Arjun Singh,West,Tablet,electronics ,1,15000,15000,Cancelled,,,,Offline,Medium,Not Returned,2024-Q1,India,,Sales Rep A
+2018,05-01-2024,Rahul Sharma,South ,Laptop,electronics ,1,800,800,Cancelled,,,28,Card,Medium,,2024-Q3,india ,Chennai,
+2020,04-01-2024,Meera Iyer,South ,Mouse,electronics ,2,20000,40000,,,,0,,Low,,2024-Q1,India,Delhi,Sales Rep A
+2036,04-01-2024,Anita  Verma ,North,Tablet,electronics ,2,12000,,Pending,Yes,15,28,Card,,Not Returned,2024-Q2,india ,Mumbai,Sales Rep C
+2040,04-01-2024,Meera Iyer,West,Laptop,electronics ,-1,500,-500,Pending,,15,18,UPI,Medium,,2024-Q3,INDIA,Delhi,Sales Rep C
+2043,04-01-2024,,North,Laptop,electronics ,2,12000,5000,paid,No,5,28,,Low,Not Returned,2024-Q3,INDIA,Delhi,Sales Rep C
+2044,03-01-2024,Vikram Rao,West,Tablet,electronics ,2,800,10000,Pending,Yes,0,18,Card,High,,2024-Q3,INDIA,Chennai,Sales Rep B
+2045,05-01-2024,Meera Iyer,South ,Keyboard,electronics ,2,500,1000,Paid,Yes,10,18,Card,Medium,Not Returned,2024-Q1,INDIA,,Sales Rep B
+2792,01-01-2024,Arjun Singh,North,Mouse,Tech,-1,500,-500,Cancelled,No,,18,Offline,,Not Returned,2024-Q3,India,Chennai,Sales Rep C
+2046,05-01-2024,Arjun Singh,South,Mouse,electronics ,3,55000,165000,Paid,Yes,,28,UPI,,Not Returned,2024-Q2,India,Mumbai,
+2048,01-02-2024,Meera Iyer,South ,Monitor,electronics ,-1,800,-800,Completed,No,,,Card,High,,2024-Q3,India,Chennai,Sales Rep B
+2053,04-01-2024,Rahul Sharma,West,Tablet,electronics ,2,800,1600,Pending,No,0,18,Card,,,2024-Q2,india ,Bangalore,Sales Rep A
+2796,01-02-2024,  Meera Iyer,East,Printer,Tech,5,55000,,Paid,,5,28,UPI,Low,Returned,2024-Q1,india ,Chennai,
+2055,01-02-2024,Arjun Singh,South ,Mobile,electronics ,2,12000,,Completed,,15,0,Online,Medium,,2024-Q1,india ,,Sales Rep A
+2057,01-02-2024,Meera Iyer,North,Tablet,electronics ,2,800,1600,Pending,,10,0,Card,Low,,2024-Q3,INDIA,Bangalore,Sales Rep B
+2058,03-01-2024,Kavya Nair,South ,Monitor,electronics ,5,800,4000,Pending,Yes,5,,Offline,,Returned,2024-Q2,INDIA,Bangalore,Sales Rep C
+2060,03-01-2024,Arjun Singh,South ,Mouse,electronics ,1,12000,12000,Cancelled,Yes,10,,Card,,,2024-Q1,INDIA,Mumbai,Sales Rep B
+2063,04-01-2024,Arjun Singh,North,Printer,electronics ,2,12000,24000,Pending,,,18,Online,,Not Returned,2024-Q3,india ,Bangalore,
+2802,05-01-2024,Anita  Verma ,South,Tablet,Tech,-1,500,-500,Paid,No,0,28,,High,Not Returned,2024-Q3,INDIA,,Sales Rep A
+2065,03-01-2024,Meera Iyer,South,Keyboard,electronics ,-1,500,-500,paid,,5,28,Offline,High,,2024-Q3,India,Delhi,Sales Rep C
+2070,04-01-2024,Vikram Rao,North,Printer,electronics ,-1,500,-500,,No,10,0,Card,Medium,Not Returned,2024-Q2,India,Delhi,Sales Rep A
+2805,04-01-2024,Anita  Verma ,North,Keyboard,Tech,5,55000,275000,paid,,15,28,,High,,2024-Q2,India,Bangalore,Sales Rep B
+2076,03-01-2024,,South ,Keyboard,electronics ,-1,500,-500,Completed,,,,Online,High,,2024-Q3,INDIA,Chennai,Sales Rep C
+2807,01-02-2024,Arjun Singh,East,Mouse,Tech,3,,5000,,No,15,0,Offline,,Returned,2024-Q2,INDIA,Bangalore,Sales Rep C
+2808,03-01-2024,Rahul Sharma,West,Tablet,Tech,2,15000,9999,Cancelled,,5,18,Online,Medium,Returned,2024-Q2,INDIA,Delhi,
+2084,01-02-2024,Meera Iyer,South,Printer,electronics ,1,15000,15000,Pending,No,0,0,UPI,,Returned,2024-Q1,india ,,Sales Rep B
+2810,05-01-2024,  Meera Iyer,West,Printer,Tech,3,800,2400,Pending,Yes,10,,Card,Low,Returned,2024-Q2,india ,Delhi,
+2093,03-01-2024,Kavya Nair,West,Mouse,electronics ,-1,500,-500,paid,,,0,UPI,Low,Returned,2024-Q2,india ,Chennai,Sales Rep B
+2095,01-02-2024,Vikram Rao,West,Laptop,electronics ,5,500,5000,Pending,,5,,,Low,,2024-Q2,India,,Sales Rep B
+2813,05-01-2024,,North,Printer,Tech,3,500,1500,Completed,,15,18,Card,,Returned,2024-Q1,India,Delhi,
+2814,03-01-2024,Rahul Sharma,West,Mobile,Tech,-1,20000,-20000,Paid,No,15,18,Offline,Low,,2024-Q1,INDIA,Mumbai,Sales Rep C
+2096,01-02-2024,Arjun Singh,South ,Monitor,electronics ,3,,10000,Pending,No,,,Offline,Medium,,2024-Q1,india ,Mumbai,Sales Rep C
+2816,03-01-2024,Anita  Verma ,East,Tablet,Tech,5,15000,75000,Cancelled,Yes,5,0,UPI,,Not Returned,2024-Q2,India,,Sales Rep A
+2817,01-01-2024,Kavya Nair,East,Printer,Tech,-1,20000,9999,Completed,No,,28,Online,High,,2024-Q1,INDIA,Mumbai,Sales Rep B
+2098,03-01-2024,Anita  Verma ,West,Laptop,electronics ,1,12000,-5000,paid,Yes,10,0,Card,Medium,Returned,2024-Q1,india ,Bangalore,Sales Rep B
+2100,04-01-2024,Rahul Sharma,North,Printer,electronics ,5,500,2500,,,0,18,Offline,Low,Not Returned,2024-Q1,INDIA,Delhi,Sales Rep B
+2820,03-01-2024,Kavya Nair,West,Mouse,Tech,5,15000,5000,paid,,10,18,Offline,Medium,Returned,2024-Q2,India,Mumbai,Sales Rep A
+2104,03-01-2024,Rahul Sharma,South,Tablet,electronics ,5,800,10000,Paid,,10,28,Online,Low,Not Returned,2024-Q2,INDIA,Bangalore,Sales Rep C
+2109,05-01-2024,,South ,Laptop,electronics ,2,15000,10000,Pending,,15,18,,Low,,2024-Q2,India,Mumbai,Sales Rep B
+2823,01-01-2024,Anita  Verma ,South ,Keyboard,Tech,-1,,,,Yes,5,18,Online,,,2024-Q3,india ,Delhi,Sales Rep C
+2824,05-01-2024,Arjun Singh,West,Tablet,Tech,2,15000,30000,Paid,No,0,0,UPI,,Not Returned,2024-Q1,india ,Delhi,
+2825,03-01-2024,Anita  Verma ,North,Mouse,Tech,5,55000,10000,Completed,No,0,28,Card,High,Returned,2024-Q1,India,,Sales Rep A
+2826,04-01-2024,  Meera Iyer,North,Laptop,Tech,2,800,-5000,paid,,10,28,,,Returned,2024-Q2,India,Chennai,Sales Rep B
+2111,01-02-2024,Anita  Verma ,West,Laptop,electronics ,-1,15000,,,,10,,,Medium,,2024-Q1,India,Delhi,Sales Rep C
+2117,03-01-2024,,South,Printer,electronics ,5,500,10000,,,0,28,Offline,,Returned,2024-Q2,india ,Chennai,Sales Rep B
+2121,05-01-2024,Rahul Sharma,South,Laptop,electronics ,5,800,5000,Pending,No,,28,Offline,Medium,,2024-Q3,india ,,Sales Rep A
+2123,05-01-2024,,South ,Tablet,electronics ,-1,,5000,Paid,No,10,0,UPI,Low,,2024-Q3,INDIA,Mumbai,Sales Rep C
+2831,03-01-2024,Anita  Verma ,East,Tablet,Tech,-1,55000,-55000,Completed,,,28,Offline,Low,Not Returned,2024-Q2,INDIA,Chennai,Sales Rep A
+2127,01-02-2024,Vikram Rao,West,Tablet,electronics ,5,20000,5000,Pending,,10,28,Online,,Not Returned,2024-Q2,India,Delhi,Sales Rep A
+2132,01-02-2024,Vikram Rao,West,Mouse,electronics ,5,55000,10000,Cancelled,Yes,0,28,Card,Medium,Returned,2024-Q3,INDIA,Bangalore,Sales Rep C
+2834,04-01-2024,  Meera Iyer,South ,Monitor,Tech,3,20000,60000,Paid,,10,28,Online,Low,Not Returned,2024-Q3,India,,Sales Rep B
+2133,01-01-2024,Anita  Verma ,South,Monitor,electronics ,-1,20000,-5000,paid,Yes,10,,Offline,,Not Returned,2024-Q2,india ,,Sales Rep A
+2836,01-02-2024,  Meera Iyer,North,Mobile,Tech,2,,5000,Cancelled,No,,18,,High,,2024-Q2,INDIA,Chennai,Sales Rep B
+2837,05-01-2024,Anita  Verma ,South,Keyboard,Tech,3,15000,,Completed,Yes,10,0,UPI,Low,Not Returned,2024-Q3,india ,Bangalore,Sales Rep C
+2838,03-01-2024,Rahul Sharma,North,Tablet,Tech,3,15000,45000,,,10,18,,High,Returned,2024-Q2,India,Chennai,Sales Rep C
+2134,01-02-2024,Rahul Sharma,North,Monitor,electronics ,3,500,1500,paid,No,,28,Online,Low,Not Returned,2024-Q3,India,Chennai,Sales Rep B
+2840,01-02-2024,Anita  Verma ,West,Mobile,Tech,2,500,5000,Pending,No,0,0,,Low,,2024-Q1,INDIA,,Sales Rep C
+2138,01-01-2024,Kavya Nair,North,Laptop,electronics ,1,12000,12000,Paid,No,15,18,Offline,,Not Returned,2024-Q2,india ,Bangalore,Sales Rep C
+2842,04-01-2024,  Meera Iyer,East,Mobile,Tech,-1,15000,-15000,Paid,Yes,,28,Offline,,,2024-Q2,india ,Mumbai,Sales Rep A
+2140,01-02-2024,,East,Mobile,electronics ,-1,12000,-12000,paid,,0,0,UPI,High,Returned,2024-Q1,India,Mumbai,Sales Rep A
+2844,03-01-2024,Rahul Sharma,West,Keyboard,Tech,2,800,1600,,No,,,Online,High,,2024-Q3,India,,Sales Rep A
+2141,01-01-2024,Anita  Verma ,North,Monitor,electronics ,5,800,4000,paid,,5,0,Offline,Low,Returned,2024-Q3,INDIA,Delhi,
+2142,05-01-2024,Anita  Verma ,West,Tablet,electronics ,2,20000,40000,Paid,,,18,UPI,,Returned,2024-Q2,INDIA,Bangalore,
+2144,03-01-2024,Vikram Rao,North,Monitor,electronics ,5,15000,75000,Paid,,5,0,Card,,,2024-Q3,INDIA,Mumbai,Sales Rep A
+2848,01-02-2024,Arjun Singh,East,Laptop,Tech,-1,800,-800,Paid,,15,28,,,,2024-Q1,india ,Chennai,
+2145,05-01-2024,Anita  Verma ,West,Mobile,electronics ,2,,5000,Pending,Yes,5,18,Online,,Returned,2024-Q3,INDIA,Chennai,Sales Rep C
+2152,01-01-2024,Vikram Rao,North,Laptop,electronics ,2,15000,10000,Completed,No,,,Online,High,,2024-Q1,India,Bangalore,Sales Rep C
+2157,01-02-2024,Vikram Rao,West,Tablet,electronics ,1,20000,-5000,Paid,Yes,0,28,UPI,Low,Not Returned,2024-Q1,India,Mumbai,Sales Rep B
+2159,01-02-2024,Anita  Verma ,East,Tablet,electronics ,-1,800,9999,Completed,Yes,0,18,UPI,Low,Not Returned,2024-Q2,india ,Mumbai,
+2853,05-01-2024,,South ,Monitor,Tech,5,15000,75000,Pending,,10,28,UPI,Low,Not Returned,2024-Q1,india ,,
+2160,04-01-2024,Kavya Nair,South ,Mobile,electronics ,3,15000,45000,Paid,Yes,10,0,UPI,Low,,2024-Q2,india ,Bangalore,
+2170,05-01-2024,Rahul Sharma,East,Tablet,electronics ,-1,12000,-12000,,Yes,10,0,Offline,Low,Returned,2024-Q1,india ,Mumbai,Sales Rep B
+2856,01-01-2024,Vikram Rao,East,Laptop,Tech,5,500,,Pending,,10,0,,,Not Returned,2024-Q3,India,Bangalore,Sales Rep B
+2171,04-01-2024,Kavya Nair,South,Keyboard,electronics ,3,500,9999,Completed,Yes,15,18,,Medium,Not Returned,2024-Q2,India,Chennai,
+2172,01-01-2024,Meera Iyer,East,Laptop,electronics ,5,12000,5000,paid,Yes,15,,UPI,,Not Returned,2024-Q3,india ,Bangalore,Sales Rep B
+2175,01-02-2024,Meera Iyer,South ,Mouse,electronics ,5,,,Cancelled,,15,18,,Medium,Returned,2024-Q1,India,,
+2860,04-01-2024,Anita  Verma ,South,Tablet,Tech,3,12000,9999,Cancelled,Yes,10,,Online,Low,Returned,2024-Q3,India,,Sales Rep A
+2180,01-02-2024,Vikram Rao,East,Mobile,electronics ,1,12000,12000,Paid,,10,28,Online,Low,,2024-Q3,India,Mumbai,Sales Rep C
+2184,05-01-2024,Vikram Rao,West,Tablet,electronics ,1,55000,,Pending,Yes,5,28,Online,Medium,,2024-Q3,INDIA,,
+2863,01-01-2024,Arjun Singh,South,Keyboard,Tech,5,20000,10000,paid,Yes,15,18,,Medium,,2024-Q2,india ,,Sales Rep C
+2187,01-01-2024,Meera Iyer,West,Keyboard,electronics ,1,20000,20000,Cancelled,,,,UPI,,Returned,2024-Q3,INDIA,,Sales Rep B
+2865,03-01-2024,Kavya Nair,South ,Keyboard,Tech,5,800,,,,15,18,Card,Low,Returned,2024-Q2,India,Delhi,Sales Rep C
+2188,05-01-2024,Anita  Verma ,South,Keyboard,electronics ,3,55000,165000,Completed,,0,28,UPI,Medium,Returned,2024-Q1,India,Bangalore,Sales Rep A
+2194,03-01-2024,Vikram Rao,South ,Mobile,electronics ,3,15000,45000,Pending,,15,18,,Medium,Returned,2024-Q1,india ,Mumbai,Sales Rep B
+2198,03-01-2024,,North,Keyboard,electronics ,1,15000,15000,paid,No,10,,Card,High,Returned,2024-Q1,INDIA,Delhi,Sales Rep A
+2199,01-02-2024,Rahul Sharma,South,Tablet,electronics ,2,,10000,,Yes,10,28,Offline,High,Not Returned,2024-Q2,INDIA,,Sales Rep B
+2204,01-02-2024,Rahul Sharma,East,Laptop,electronics ,3,15000,-5000,,No,,18,Offline,High,Returned,2024-Q3,India,Delhi,Sales Rep A
+2215,03-01-2024,Meera Iyer,West,Monitor,electronics ,5,,,Cancelled,No,0,,Offline,Low,Not Returned,2024-Q2,India,Bangalore,Sales Rep A
+2218,01-01-2024,,North,Mouse,electronics ,5,15000,,paid,,5,28,Card,High,Returned,2024-Q2,INDIA,Bangalore,
+2873,04-01-2024,  Meera Iyer,South,Laptop,Tech,1,,,Completed,Yes,5,0,UPI,,Returned,2024-Q1,India,Mumbai,Sales Rep C
+2220,03-01-2024,Meera Iyer,South ,Tablet,electronics ,1,800,800,Pending,No,15,,Online,Medium,Not Returned,2024-Q2,India,,Sales Rep C
+2224,03-01-2024,Arjun Singh,West,Keyboard,electronics ,1,20000,20000,Cancelled,Yes,0,18,Card,,,2024-Q2,India,Bangalore,
+2227,04-01-2024,Arjun Singh,South,Monitor,electronics ,5,,10000,Cancelled,,,,,High,Returned,2024-Q3,INDIA,Delhi,
+2228,03-01-2024,Arjun Singh,East,Printer,electronics ,3,500,,Pending,,10,18,Offline,Medium,Returned,2024-Q3,india ,Delhi,Sales Rep B
+2229,04-01-2024,Arjun Singh,East,Monitor,electronics ,2,55000,5000,Completed,,0,18,Card,Medium,,2024-Q3,INDIA,Bangalore,
+2230,05-01-2024,Anita  Verma ,East,Laptop,electronics ,-1,20000,-20000,paid,,10,18,Card,High,Returned,2024-Q2,India,Delhi,Sales Rep C
+2232,01-02-2024,Anita  Verma ,South,Tablet,electronics ,5,55000,275000,,No,5,28,Offline,High,Not Returned,2024-Q2,INDIA,Chennai,
+2237,01-01-2024,Rahul Sharma,North,Monitor,electronics ,2,55000,5000,Completed,Yes,,28,UPI,Medium,Returned,2024-Q3,INDIA,Mumbai,
+2882,05-01-2024,Vikram Rao,West,Tablet,Tech,2,12000,,Completed,Yes,5,18,Card,Medium,,2024-Q2,INDIA,Bangalore,Sales Rep B
+2883,04-01-2024,Kavya Nair,South,Tablet,Tech,5,55000,275000,Cancelled,,5,,,Medium,Returned,2024-Q2,india ,Bangalore,Sales Rep B
+2884,04-01-2024,Arjun Singh,South ,Printer,Tech,5,500,,,,0,0,Online,High,Returned,2024-Q1,India,Delhi,Sales Rep A
+2242,03-01-2024,Anita  Verma ,North,Monitor,electronics ,2,55000,10000,Completed,No,15,,UPI,Medium,Returned,2024-Q1,INDIA,Mumbai,Sales Rep B
+2886,01-02-2024,Anita  Verma ,West,Laptop,Tech,5,800,,,No,5,,Card,Medium,Returned,2024-Q3,India,Bangalore,Sales Rep A
+2243,04-01-2024,Meera Iyer,South ,Mouse,electronics ,1,12000,12000,paid,,15,28,,High,,2024-Q3,India,Bangalore,Sales Rep C
+2248,05-01-2024,,East,Mouse,electronics ,-1,,5000,Paid,Yes,5,0,Card,Low,,2024-Q2,INDIA,,
+2252,03-01-2024,,South,Mobile,electronics ,3,12000,36000,,,,28,,Low,,2024-Q3,INDIA,Chennai,Sales Rep B
+2890,03-01-2024,Rahul Sharma,East,Mouse,Tech,3,12000,36000,Completed,,0,28,,High,Returned,2024-Q3,India,,Sales Rep A
+2891,04-01-2024,,North,Mouse,Tech,3,12000,9999,Pending,,15,28,Card,,Not Returned,2024-Q3,india ,Chennai,
+2256,03-01-2024,Vikram Rao,North,Monitor,electronics ,-1,,5000,Completed,,10,0,Online,Low,Returned,2024-Q3,india ,Chennai,
+2257,05-01-2024,Anita  Verma ,South,Tablet,electronics ,5,800,5000,paid,,0,18,Offline,High,Not Returned,2024-Q1,india ,Delhi,
+2261,03-01-2024,Rahul Sharma,South ,Printer,electronics ,5,20000,100000,,,15,,Online,Low,,2024-Q1,india ,,Sales Rep A
+2265,03-01-2024,Kavya Nair,North,Tablet,electronics ,3,,5000,Completed,No,0,,Offline,Medium,Returned,2024-Q3,india ,,
+2896,01-02-2024,Arjun Singh,South,Keyboard,Tech,2,800,,paid,,0,0,Offline,Medium,Not Returned,2024-Q1,India,Bangalore,
+2268,04-01-2024,Vikram Rao,South ,Laptop,electronics ,5,,5000,Cancelled,Yes,10,0,Offline,,Not Returned,2024-Q2,India,Chennai,Sales Rep A
+2898,01-01-2024,Vikram Rao,West,Laptop,Tech,3,500,9999,Cancelled,Yes,10,28,,High,,2024-Q2,INDIA,Delhi,Sales Rep C
+2272,05-01-2024,,South,Tablet,electronics ,1,800,800,paid,,10,18,UPI,High,Not Returned,2024-Q2,INDIA,Mumbai,Sales Rep B
+2273,01-02-2024,Meera Iyer,South ,Mobile,electronics ,5,,5000,paid,Yes,,18,UPI,Low,Returned,2024-Q1,india ,Chennai,Sales Rep A
+2274,01-02-2024,Kavya Nair,East,Monitor,electronics ,3,20000,60000,Completed,Yes,0,28,Online,Low,,2024-Q2,INDIA,,Sales Rep B
+2275,05-01-2024,Vikram Rao,North,Keyboard,electronics ,5,500,2500,Completed,Yes,,,Card,Low,Not Returned,2024-Q2,INDIA,Mumbai,Sales Rep B
+2903,05-01-2024,Arjun Singh,South,Mobile,Tech,1,20000,20000,Completed,Yes,15,,Online,Low,,2024-Q1,india ,Delhi,Sales Rep C
+2282,03-01-2024,Kavya Nair,South ,Laptop,electronics ,5,,10000,paid,No,15,18,Online,Low,,2024-Q3,india ,Delhi,Sales Rep B
+2284,04-01-2024,Kavya Nair,East,Keyboard,electronics ,3,,5000,Cancelled,No,5,,,,Returned,2024-Q2,INDIA,,Sales Rep C
+2291,03-01-2024,Meera Iyer,West,Mouse,electronics ,-1,12000,-12000,,Yes,15,0,Card,High,Not Returned,2024-Q3,India,Chennai,
+2292,01-01-2024,Vikram Rao,East,Mobile,electronics ,5,20000,100000,Paid,No,10,0,,Medium,Not Returned,2024-Q2,india ,Chennai,
+2295,01-02-2024,Rahul Sharma,South ,Printer,electronics ,2,,5000,Completed,,0,28,UPI,Medium,Not Returned,2024-Q1,INDIA,,Sales Rep C
+2296,01-02-2024,,South ,Laptop,electronics ,3,500,-5000,Pending,,10,18,,Low,Returned,2024-Q2,india ,,
+2297,01-02-2024,,East,Tablet,electronics ,3,15000,45000,Pending,No,5,18,,Medium,Returned,2024-Q3,india ,Chennai,Sales Rep C
+2301,01-02-2024,Meera Iyer,South,Mouse,electronics ,5,800,4000,Completed,,,,Online,High,Returned,2024-Q2,India,Delhi,
+2912,05-01-2024,  Meera Iyer,South ,Laptop,Tech,2,20000,10000,Paid,,5,,Online,High,Returned,2024-Q1,India,,Sales Rep B
+2302,03-01-2024,Kavya Nair,West,Tablet,electronics ,2,20000,5000,Pending,,,,UPI,Medium,Returned,2024-Q1,India,Chennai,
+2306,01-01-2024,,East,Tablet,electronics ,3,12000,36000,Pending,Yes,10,0,Online,Medium,Not Returned,2024-Q2,india ,,Sales Rep A
+2915,05-01-2024,Arjun Singh,East,Monitor,Tech,2,,,Cancelled,No,0,28,UPI,High,,2024-Q3,INDIA,Bangalore,Sales Rep A
+2307,03-01-2024,Rahul Sharma,West,Printer,electronics ,2,12000,10000,,Yes,0,28,Offline,,,2024-Q2,india ,Chennai,Sales Rep B
+2917,03-01-2024,Arjun Singh,South ,Tablet,Tech,2,500,5000,Completed,Yes,5,28,Card,Medium,Not Returned,2024-Q2,india ,Mumbai,
+2308,04-01-2024,Meera Iyer,West,Mobile,electronics ,2,500,5000,Paid,No,5,28,Card,Low,Not Returned,2024-Q1,India,Chennai,Sales Rep B
+2919,03-01-2024,,North,Mouse,Tech,-1,,10000,paid,,10,18,,High,Not Returned,2024-Q1,India,Chennai,
+2315,05-01-2024,Meera Iyer,North,Mobile,electronics ,1,20000,20000,paid,No,,28,UPI,Medium,Returned,2024-Q3,india ,Delhi,Sales Rep B
+2318,05-01-2024,Anita  Verma ,South ,Tablet,electronics ,2,800,1600,Completed,,10,0,Online,High,Returned,2024-Q1,India,Mumbai,Sales Rep B
+2319,05-01-2024,Vikram Rao,West,Mouse,electronics ,1,12000,,,,,28,Online,Low,Returned,2024-Q3,INDIA,Mumbai,Sales Rep A
+2923,01-02-2024,,South ,Mouse,Tech,2,55000,-5000,Pending,No,0,,Online,Medium,Returned,2024-Q1,india ,Bangalore,Sales Rep A
+2924,04-01-2024,,South,Laptop,Tech,1,12000,12000,Paid,,0,28,Card,,Returned,2024-Q2,India,Delhi,Sales Rep B
+2925,01-01-2024,Vikram Rao,North,Printer,Tech,2,500,1000,Completed,,15,18,Online,Low,Not Returned,2024-Q1,INDIA,Delhi,Sales Rep C
+2926,01-02-2024,Arjun Singh,East,Mouse,Tech,5,12000,5000,,Yes,10,28,UPI,Medium,,2024-Q2,india ,Bangalore,
+2321,01-01-2024,Rahul Sharma,South,Keyboard,electronics ,1,15000,15000,paid,Yes,,18,,Medium,,2024-Q3,INDIA,Bangalore,Sales Rep A
+2928,01-02-2024,Kavya Nair,East,Keyboard,Tech,1,20000,20000,Cancelled,Yes,,18,Offline,,Returned,2024-Q2,India,,Sales Rep A
+2325,05-01-2024,Anita  Verma ,North,Laptop,electronics ,-1,800,-800,Pending,Yes,5,28,Card,Medium,Returned,2024-Q2,india ,Mumbai,Sales Rep C
+2930,04-01-2024,Vikram Rao,North,Mobile,Tech,2,800,1600,Cancelled,No,5,18,Online,High,Not Returned,2024-Q1,India,Delhi,Sales Rep B
+2326,03-01-2024,Meera Iyer,West,Mobile,electronics ,-1,15000,-15000,Cancelled,,,0,,Low,Returned,2024-Q3,INDIA,Bangalore,Sales Rep A
+2932,03-01-2024,Vikram Rao,West,Laptop,Tech,5,55000,275000,,No,10,,Card,Medium,Not Returned,2024-Q2,INDIA,,Sales Rep C
+2329,05-01-2024,,East,Laptop,electronics ,5,800,4000,,No,5,18,UPI,Medium,Not Returned,2024-Q2,INDIA,,Sales Rep B
+2330,05-01-2024,Anita  Verma ,South,Laptop,electronics ,-1,800,-800,Completed,No,,0,Online,,Not Returned,2024-Q2,india ,Chennai,
+2331,03-01-2024,Anita  Verma ,East,Keyboard,electronics ,3,800,2400,,Yes,15,0,Offline,Medium,,2024-Q2,India,Mumbai,Sales Rep A
+2936,04-01-2024,Arjun Singh,South ,Monitor,Tech,-1,12000,,Cancelled,,0,28,,High,,2024-Q3,india ,Chennai,Sales Rep C
+2332,05-01-2024,Anita  Verma ,East,Laptop,electronics ,2,55000,,Cancelled,Yes,10,,UPI,High,Not Returned,2024-Q1,INDIA,,Sales Rep B
+2938,03-01-2024,Anita  Verma ,South,Tablet,Tech,5,12000,,,No,5,,Online,High,Returned,2024-Q1,India,,Sales Rep A
+2343,05-01-2024,Vikram Rao,West,Mouse,electronics ,5,,,Completed,,,0,,High,Not Returned,2024-Q2,India,Chennai,Sales Rep C
+2344,04-01-2024,Kavya Nair,North,Mobile,electronics ,2,55000,5000,Completed,No,10,28,UPI,Medium,Not Returned,2024-Q2,INDIA,Mumbai,Sales Rep B
+2941,01-02-2024,Kavya Nair,West,Laptop,Tech,-1,20000,-20000,Paid,Yes,5,18,Card,Medium,,2024-Q3,india ,Mumbai,
+2942,01-01-2024,Kavya Nair,East,Keyboard,Tech,1,800,800,Paid,No,5,28,Offline,,Returned,2024-Q1,INDIA,Bangalore,Sales Rep C
+2351,01-01-2024,Rahul Sharma,East,Tablet,electronics ,5,500,2500,Completed,Yes,15,0,Card,,Returned,2024-Q1,INDIA,Delhi,
+2356,05-01-2024,Arjun Singh,West,Printer,electronics ,5,15000,75000,Cancelled,Yes,,28,,Low,,2024-Q3,India,Chennai,
+2945,01-02-2024,,South ,Printer,Tech,-1,,,Completed,,5,18,,Low,Not Returned,2024-Q1,india ,,Sales Rep A
+2358,04-01-2024,Rahul Sharma,West,Mobile,electronics ,2,55000,10000,Completed,No,5,28,Offline,High,Not Returned,2024-Q1,India,Mumbai,Sales Rep C
+2947,05-01-2024,Vikram Rao,South ,Mouse,Tech,5,,5000,,,,18,UPI,Low,Returned,2024-Q3,india ,Delhi,Sales Rep A
+2948,03-01-2024,  Meera Iyer,East,Keyboard,Tech,3,500,1500,paid,No,10,18,,Medium,Not Returned,2024-Q2,India,Delhi,Sales Rep C
+2359,05-01-2024,Anita  Verma ,South,Tablet,electronics ,-1,55000,-55000,Cancelled,,10,28,Offline,High,,2024-Q3,India,Chennai,Sales Rep A
+2950,03-01-2024,Vikram Rao,South,Mobile,Tech,1,500,500,Cancelled,No,5,,Card,Medium,Not Returned,2024-Q2,INDIA,Delhi,Sales Rep C
+2951,01-01-2024,Arjun Singh,North,Monitor,Tech,-1,20000,-5000,Completed,Yes,0,18,Card,,Not Returned,2024-Q3,INDIA,Delhi,Sales Rep C
+2361,01-02-2024,Arjun Singh,South,Mobile,electronics ,-1,,10000,Pending,,10,,Online,Low,Returned,2024-Q1,india ,Mumbai,Sales Rep A
+2953,01-02-2024,  Meera Iyer,North,Mouse,Tech,1,800,800,Completed,Yes,0,0,Online,High,Not Returned,2024-Q3,INDIA,Delhi,
+2362,01-02-2024,Kavya Nair,East,Keyboard,electronics ,-1,800,-800,Pending,Yes,10,18,Offline,High,Not Returned,2024-Q3,india ,,Sales Rep C
+2365,03-01-2024,Meera Iyer,East,Monitor,electronics ,3,12000,-5000,Paid,Yes,15,0,Card,,Not Returned,2024-Q1,india ,Delhi,Sales Rep B
+2367,05-01-2024,,West,Keyboard,electronics ,5,12000,,,,5,18,Online,,Returned,2024-Q3,INDIA,Bangalore,
+2957,01-01-2024,Kavya Nair,East,Mobile,Tech,5,800,10000,Completed,No,,28,Card,High,Not Returned,2024-Q3,INDIA,Bangalore,Sales Rep C
+2372,01-02-2024,Anita  Verma ,South ,Monitor,electronics ,2,15000,10000,Completed,Yes,10,18,Offline,High,Returned,2024-Q3,India,Chennai,Sales Rep C
+2959,05-01-2024,Anita  Verma ,North,Monitor,Tech,-1,12000,-12000,Paid,No,,28,Card,,Returned,2024-Q2,india ,Bangalore,Sales Rep C
+2373,01-01-2024,Anita  Verma ,West,Printer,electronics ,2,12000,,Cancelled,,15,18,UPI,,,2024-Q2,india ,Delhi,Sales Rep B
+2375,01-01-2024,Anita  Verma ,South ,Printer,electronics ,-1,12000,-12000,Completed,,0,0,Offline,,,2024-Q3,INDIA,Mumbai,
+2962,01-01-2024,Kavya Nair,North,Keyboard,Tech,-1,55000,-55000,Cancelled,Yes,10,,UPI,Medium,Returned,2024-Q1,India,,Sales Rep A
+2376,05-01-2024,Meera Iyer,North,Monitor,electronics ,-1,55000,-55000,,No,,28,UPI,Low,Not Returned,2024-Q2,India,Mumbai,
+2380,01-01-2024,Rahul Sharma,South,Monitor,electronics ,1,500,500,Completed,No,15,18,UPI,,Not Returned,2024-Q2,India,,Sales Rep C
+2383,04-01-2024,Arjun Singh,South,Mouse,electronics ,1,12000,,Pending,Yes,0,0,,High,Returned,2024-Q3,INDIA,Chennai,Sales Rep A
+2966,05-01-2024,Arjun Singh,South ,Keyboard,Tech,-1,12000,-12000,Cancelled,No,10,,Offline,,Returned,2024-Q1,India,Mumbai,
+2388,01-01-2024,Kavya Nair,South,Laptop,electronics ,5,,5000,Cancelled,No,0,28,Card,Low,Not Returned,2024-Q1,INDIA,Mumbai,
+2389,01-01-2024,Meera Iyer,West,Printer,electronics ,-1,,10000,Cancelled,Yes,5,0,UPI,Medium,Not Returned,2024-Q3,india ,Mumbai,
+2391,01-01-2024,Rahul Sharma,East,Laptop,electronics ,-1,,10000,Cancelled,Yes,15,0,Offline,,,2024-Q3,India,,Sales Rep B
+2395,05-01-2024,,South,Laptop,electronics ,2,55000,110000,Paid,Yes,0,18,Online,Low,Not Returned,2024-Q3,india ,Chennai,Sales Rep B
+2404,01-01-2024,,South ,Monitor,electronics ,5,500,2500,Cancelled,Yes,15,,Offline,High,,2024-Q1,INDIA,Bangalore,Sales Rep B
+2972,03-01-2024,Vikram Rao,West,Mouse,Tech,2,,10000,Cancelled,No,5,18,Offline,High,,2024-Q2,india ,Bangalore,Sales Rep B
+2405,01-01-2024,Rahul Sharma,West,Mouse,electronics ,2,20000,40000,paid,,15,0,UPI,,Returned,2024-Q3,india ,Chennai,
+2408,01-01-2024,Kavya Nair,South,Mobile,electronics ,2,800,5000,paid,,0,,,Medium,,2024-Q1,india ,Delhi,
+2975,05-01-2024,Kavya Nair,East,Printer,Tech,-1,15000,-15000,paid,Yes,0,,UPI,Low,Not Returned,2024-Q3,india ,Bangalore,Sales Rep C
+2409,01-01-2024,Rahul Sharma,East,Tablet,electronics ,-1,500,-500,Completed,,,0,UPI,Low,Not Returned,2024-Q3,india ,Mumbai,Sales Rep B
+2410,03-01-2024,Rahul Sharma,North,Mobile,electronics ,5,55000,,Paid,,5,,Offline,Medium,,2024-Q3,India,Delhi,Sales Rep C
+2413,01-01-2024,Anita  Verma ,East,Tablet,electronics ,3,20000,60000,paid,,5,28,Offline,Medium,,2024-Q3,INDIA,Chennai,Sales Rep B
+2979,01-01-2024,Rahul Sharma,North,Mobile,Tech,5,55000,,Completed,No,0,18,Online,High,Not Returned,2024-Q1,India,Chennai,
+2414,05-01-2024,Anita  Verma ,West,Tablet,electronics ,2,55000,9999,paid,Yes,,0,Card,Low,Returned,2024-Q2,india ,,Sales Rep B
+2981,01-01-2024,Arjun Singh,South ,Tablet,Tech,5,,10000,,Yes,,28,Offline,High,Not Returned,2024-Q3,india ,Chennai,Sales Rep A
+2415,04-01-2024,,South,Monitor,electronics ,-1,20000,,paid,Yes,,28,Card,,Not Returned,2024-Q3,INDIA,Chennai,Sales Rep C
+2416,01-01-2024,Anita  Verma ,South ,Laptop,electronics ,3,500,9999,Paid,No,,18,UPI,Low,Returned,2024-Q2,India,,Sales Rep B
+2418,01-02-2024,Vikram Rao,West,Tablet,electronics ,2,20000,10000,Pending,Yes,10,28,Card,Low,Not Returned,2024-Q3,India,Chennai,Sales Rep C
+2419,03-01-2024,Anita  Verma ,West,Mouse,electronics ,2,12000,10000,paid,,,0,Offline,Medium,Not Returned,2024-Q2,INDIA,Delhi,Sales Rep A
+2420,01-01-2024,Rahul Sharma,West,Mouse,electronics ,-1,,10000,Completed,Yes,,,,Medium,Returned,2024-Q1,india ,Delhi,Sales Rep C
+2424,04-01-2024,Vikram Rao,East,Laptop,electronics ,2,55000,110000,Pending,,0,18,Offline,High,,2024-Q1,INDIA,Delhi,
+2988,05-01-2024,Arjun Singh,South ,Monitor,Tech,2,500,5000,,,,18,UPI,High,Not Returned,2024-Q3,INDIA,,
+2431,04-01-2024,Arjun Singh,South ,Mobile,electronics ,-1,,5000,Cancelled,Yes,5,28,UPI,,Returned,2024-Q3,India,Bangalore,Sales Rep A
+2990,01-01-2024,  Meera Iyer,South,Mouse,Tech,5,20000,100000,Pending,No,10,0,,Medium,Returned,2024-Q1,india ,Chennai,Sales Rep C
+2432,04-01-2024,Rahul Sharma,South ,Mobile,electronics ,5,20000,,Pending,,10,0,Online,Low,Not Returned,2024-Q1,india ,Delhi,Sales Rep C
+2992,05-01-2024,Vikram Rao,East,Mobile,Tech,5,15000,10000,Cancelled,Yes,0,,Online,Low,,2024-Q1,india ,Mumbai,Sales Rep A
+2433,04-01-2024,Anita  Verma ,South ,Monitor,electronics ,-1,500,-500,Completed,Yes,0,,Card,Medium,Returned,2024-Q3,india ,Mumbai,Sales Rep C
+2434,01-01-2024,Rahul Sharma,South,Monitor,electronics ,5,800,4000,Cancelled,,0,18,Online,Low,Returned,2024-Q2,India,,Sales Rep C
+2435,04-01-2024,Arjun Singh,South ,Keyboard,electronics ,1,15000,15000,Cancelled,No,10,,,,Not Returned,2024-Q3,india ,Chennai,Sales Rep C
+2437,01-01-2024,Vikram Rao,South ,Printer,electronics ,3,800,2400,Completed,Yes,10,,UPI,Low,,2024-Q2,INDIA,,Sales Rep A
+2438,01-01-2024,,West,Tablet,electronics ,5,55000,10000,Completed,No,0,0,Offline,Low,,2024-Q1,india ,Bangalore,Sales Rep B
+2443,01-01-2024,Vikram Rao,South,Tablet,electronics ,-1,55000,-55000,,,10,18,,Low,Not Returned,2024-Q2,India,Bangalore,Sales Rep A
+2444,01-02-2024,Arjun Singh,East,Laptop,electronics ,5,,5000,,No,5,0,,High,,2024-Q2,india ,Mumbai,Sales Rep C
+2445,01-01-2024,Vikram Rao,East,Keyboard,electronics ,5,15000,75000,Completed,,,28,Offline,,Not Returned,2024-Q2,INDIA,,Sales Rep C
+2447,03-01-2024,Meera Iyer,West,Monitor,electronics ,3,12000,,Paid,,5,,Card,Low,,2024-Q1,india ,,Sales Rep B
+3002,05-01-2024,  Meera Iyer,North,Printer,Tech,3,,5000,,,,28,,Low,Returned,2024-Q2,India,Delhi,Sales Rep C
+3003,01-01-2024,Anita  Verma ,North,Laptop,Tech,1,500,500,Paid,Yes,15,0,UPI,Low,Not Returned,2024-Q3,India,Delhi,Sales Rep B
+2448,01-01-2024,Anita  Verma ,East,Monitor,electronics ,5,15000,,,No,15,0,Offline,Medium,Not Returned,2024-Q1,India,Delhi,
+3005,03-01-2024,Kavya Nair,South,Monitor,Tech,5,55000,275000,paid,Yes,15,18,,,Returned,2024-Q3,india ,Delhi,Sales Rep B
+3006,05-01-2024,Arjun Singh,East,Mobile,Tech,5,800,4000,Paid,,15,28,,,Returned,2024-Q1,india ,,Sales Rep B
+3007,01-02-2024,Kavya Nair,South,Printer,Tech,2,20000,5000,,Yes,5,18,Online,Medium,Returned,2024-Q3,India,Mumbai,Sales Rep C
+2452,01-01-2024,Arjun Singh,South ,Monitor,electronics ,-1,20000,-20000,Cancelled,Yes,10,18,Card,,,2024-Q2,india ,Mumbai,Sales Rep A
+2456,01-01-2024,,South,Mouse,electronics ,5,500,,Pending,,0,0,Offline,Medium,,2024-Q3,INDIA,Chennai,Sales Rep C
+2462,01-01-2024,Arjun Singh,South,Monitor,electronics ,1,55000,55000,,,,0,Online,Low,,2024-Q3,india ,Delhi,Sales Rep C
+3011,04-01-2024,  Meera Iyer,South ,Laptop,Tech,2,12000,24000,Completed,No,10,18,UPI,Medium,,2024-Q2,india ,Bangalore,
+2463,05-01-2024,Rahul Sharma,South ,Mobile,electronics ,2,20000,,paid,,15,28,UPI,Medium,Returned,2024-Q2,INDIA,,Sales Rep C
+2464,01-02-2024,,East,Mouse,electronics ,2,20000,,Completed,No,10,28,,Low,Not Returned,2024-Q1,india ,Bangalore,Sales Rep B
+3014,01-01-2024,Anita  Verma ,North,Tablet,Tech,2,12000,5000,,No,,28,Online,,Returned,2024-Q1,India,Delhi,Sales Rep C
+3015,05-01-2024,Anita  Verma ,West,Mouse,Tech,3,500,1500,,,10,0,UPI,,,2024-Q1,India,Delhi,Sales Rep A
+2470,01-01-2024,Rahul Sharma,South,Mobile,electronics ,5,,10000,Completed,No,5,0,Card,,Not Returned,2024-Q3,india ,,Sales Rep B
+3017,01-01-2024,Rahul Sharma,South ,Monitor,Tech,2,12000,24000,paid,Yes,5,18,Card,High,Returned,2024-Q2,India,,Sales Rep C
+2471,05-01-2024,Anita  Verma ,West,Monitor,electronics ,3,500,9999,Completed,No,,,Online,,Not Returned,2024-Q3,India,Bangalore,Sales Rep C
+2484,01-01-2024,Kavya Nair,South,Monitor,electronics ,5,55000,275000,Pending,No,0,28,Offline,High,,2024-Q1,india ,Bangalore,Sales Rep A
+3020,05-01-2024,Vikram Rao,South,Laptop,Tech,3,,10000,Paid,,,0,Card,Medium,Returned,2024-Q1,India,Mumbai,Sales Rep B
+2488,05-01-2024,Rahul Sharma,North,Tablet,electronics ,5,15000,75000,Completed,Yes,15,0,UPI,High,,2024-Q3,India,,Sales Rep A
+2490,05-01-2024,Kavya Nair,South ,Mouse,electronics ,5,500,2500,Cancelled,No,15,18,Card,High,Returned,2024-Q3,india ,Bangalore,Sales Rep B
+2493,05-01-2024,Vikram Rao,South,Mouse,electronics ,3,20000,60000,,,5,0,Card,Medium,Not Returned,2024-Q2,India,Chennai,Sales Rep C
+2494,01-01-2024,Rahul Sharma,West,Mobile,electronics ,5,12000,,paid,No,0,28,,,,2024-Q3,INDIA,Bangalore,
+2495,04-01-2024,Vikram Rao,West,Mouse,electronics ,-1,12000,-12000,paid,Yes,,18,UPI,,Returned,2024-Q3,INDIA,,Sales Rep A
+3026,05-01-2024,Rahul Sharma,South,Keyboard,Tech,-1,,5000,Paid,No,,0,Card,Low,Not Returned,2024-Q3,India,Chennai,Sales Rep A
+3027,01-02-2024,Anita  Verma ,South,Mouse,Tech,5,12000,60000,Paid,,5,,Online,,,2024-Q3,INDIA,Mumbai,
+2496,04-01-2024,Rahul Sharma,South,Keyboard,electronics ,2,15000,10000,Paid,,15,0,Online,Low,,2024-Q2,India,,Sales Rep B
+2498,01-01-2024,,West,Keyboard,electronics ,1,800,800,,No,10,,UPI,Medium,Returned,2024-Q3,INDIA,Bangalore,Sales Rep C
+2506,05-01-2024,Anita  Verma ,South,Keyboard,electronics ,5,15000,10000,,No,0,0,UPI,Low,,2024-Q1,India,Mumbai,Sales Rep C
+3031,03-01-2024,,West,Laptop,Tech,-1,800,-800,Completed,No,0,0,,High,Returned,2024-Q3,india ,Chennai,Sales Rep C
+3032,03-01-2024,Vikram Rao,South ,Tablet,Tech,3,500,1500,paid,No,15,0,Offline,,Returned,2024-Q2,INDIA,Chennai,
+3033,01-02-2024,  Meera Iyer,South ,Monitor,Tech,3,500,9999,Paid,,0,,Online,,Returned,2024-Q1,india ,,Sales Rep C
+3034,01-01-2024,  Meera Iyer,South ,Printer,Tech,-1,20000,-20000,,Yes,5,0,Online,Low,Returned,2024-Q1,india ,Delhi,Sales Rep A
+3035,03-01-2024,Vikram Rao,East,Printer,Tech,-1,800,-800,paid,,15,,Offline,Medium,Not Returned,2024-Q3,India,,Sales Rep A
+3036,01-01-2024,Anita  Verma ,West,Keyboard,Tech,5,20000,100000,Pending,,5,28,UPI,Low,Returned,2024-Q1,India,Bangalore,Sales Rep B
+2508,03-01-2024,Vikram Rao,East,Mouse,electronics ,5,15000,75000,Cancelled,No,10,18,Card,Low,Returned,2024-Q2,INDIA,Delhi,Sales Rep A
+3038,01-02-2024,,South,Mouse,Tech,5,20000,,Pending,No,,18,Card,Medium,,2024-Q1,INDIA,Mumbai,Sales Rep C
+3039,03-01-2024,  Meera Iyer,East,Keyboard,Tech,5,20000,100000,,,0,18,Online,Low,Returned,2024-Q3,INDIA,,Sales Rep B
+3040,01-02-2024,,South ,Printer,Tech,5,20000,10000,Paid,,10,0,Card,High,Not Returned,2024-Q1,India,Chennai,Sales Rep B
+3041,01-02-2024,  Meera Iyer,South ,Tablet,Tech,5,,10000,Pending,,0,,Offline,Medium,Returned,2024-Q1,India,,Sales Rep C
+2510,04-01-2024,Vikram Rao,North,Tablet,electronics ,5,,5000,,No,15,18,Online,High,Not Returned,2024-Q2,India,Bangalore,Sales Rep A
+3043,01-01-2024,Rahul Sharma,South ,Printer,Tech,1,12000,12000,Completed,No,15,0,UPI,,,2024-Q3,INDIA,Mumbai,Sales Rep A
+2514,03-01-2024,Rahul Sharma,South ,Monitor,electronics ,5,,10000,Pending,,0,18,Online,Low,Not Returned,2024-Q3,india ,Delhi,Sales Rep A
+3045,01-01-2024,Vikram Rao,West,Laptop,Tech,2,20000,5000,Cancelled,Yes,15,28,,Low,Returned,2024-Q1,India,Delhi,Sales Rep A
+2516,05-01-2024,Meera Iyer,East,Printer,electronics ,5,12000,60000,paid,Yes,15,18,Card,High,Not Returned,2024-Q3,India,Mumbai,Sales Rep C
+2518,05-01-2024,Rahul Sharma,East,Printer,electronics ,1,55000,55000,Completed,Yes,,,Offline,High,Not Returned,2024-Q2,india ,Bangalore,Sales Rep A
+2528,04-01-2024,Anita  Verma ,North,Printer,electronics ,5,800,5000,Cancelled,,0,18,,,,2024-Q3,india ,Bangalore,Sales Rep C
+2529,05-01-2024,Vikram Rao,West,Mouse,electronics ,2,20000,40000,Completed,No,,,,High,Returned,2024-Q1,India,Bangalore,Sales Rep B
+2530,04-01-2024,Kavya Nair,South,Printer,electronics ,5,15000,75000,Pending,,0,18,Online,Low,Not Returned,2024-Q3,india ,Chennai,Sales Rep A
+2531,04-01-2024,,West,Monitor,electronics ,5,800,4000,Pending,No,10,28,UPI,High,Returned,2024-Q2,India,Delhi,Sales Rep A
+2536,04-01-2024,Meera Iyer,South ,Tablet,electronics ,5,12000,60000,,Yes,,0,Offline,Medium,Not Returned,2024-Q3,INDIA,,Sales Rep C
+2537,01-01-2024,Kavya Nair,West,Mobile,electronics ,5,15000,75000,Paid,No,,,Card,High,Returned,2024-Q1,INDIA,,Sales Rep B
+3054,04-01-2024,  Meera Iyer,South ,Mouse,Tech,-1,,,,,15,,Card,,Returned,2024-Q3,india ,Chennai,
+3055,05-01-2024,Anita  Verma ,South,Tablet,Tech,-1,12000,-12000,Paid,No,0,28,,Medium,Returned,2024-Q1,India,Chennai,Sales Rep B
+2544,04-01-2024,,East,Mouse,electronics ,1,500,500,paid,No,0,0,Card,High,,2024-Q1,india ,Bangalore,Sales Rep C
+2545,01-02-2024,Vikram Rao,West,Mobile,electronics ,5,55000,-5000,Pending,Yes,5,0,,High,Returned,2024-Q2,India,,Sales Rep C
+2546,01-01-2024,Vikram Rao,East,Mobile,electronics ,2,55000,110000,Pending,Yes,5,0,,Medium,Not Returned,2024-Q3,India,,Sales Rep A
+3059,03-01-2024,Rahul Sharma,South ,Monitor,Tech,-1,500,-5000,Completed,No,15,0,Offline,High,,2024-Q2,india ,Mumbai,Sales Rep B
+2547,01-01-2024,Kavya Nair,North,Laptop,electronics ,5,500,2500,paid,Yes,10,18,Offline,High,Returned,2024-Q2,India,Mumbai,
+2549,01-01-2024,Anita  Verma ,South,Laptop,electronics ,-1,12000,-12000,Pending,Yes,0,,Card,High,Not Returned,2024-Q1,india ,Chennai,Sales Rep A
+2556,04-01-2024,Anita  Verma ,South ,Mobile,electronics ,2,15000,,Pending,,15,18,Card,,Returned,2024-Q2,india ,Bangalore,Sales Rep B
+3063,05-01-2024,Anita  Verma ,South ,Monitor,Tech,5,12000,60000,Completed,,5,0,Card,Medium,,2024-Q2,india ,Mumbai,Sales Rep C
+2559,04-01-2024,Vikram Rao,East,Monitor,electronics ,5,12000,60000,Pending,,,0,UPI,High,Returned,2024-Q2,INDIA,Chennai,Sales Rep B
+3065,04-01-2024,Rahul Sharma,South,Keyboard,Tech,2,500,10000,,Yes,10,0,UPI,Low,Returned,2024-Q1,India,Chennai,Sales Rep C
+2562,05-01-2024,Anita  Verma ,West,Mobile,electronics ,2,800,,Pending,,10,,,Low,,2024-Q2,INDIA,Mumbai,Sales Rep A
+3067,01-02-2024,  Meera Iyer,West,Mobile,Tech,-1,15000,,Cancelled,No,5,,UPI,Low,Not Returned,2024-Q1,India,Chennai,Sales Rep C
+3068,03-01-2024,Arjun Singh,South ,Laptop,Tech,1,500,500,paid,,10,0,Offline,,Not Returned,2024-Q3,India,Mumbai,Sales Rep C
+2563,01-02-2024,Arjun Singh,South,Mouse,electronics ,2,800,10000,Cancelled,No,0,18,UPI,High,Returned,2024-Q1,INDIA,Bangalore,Sales Rep C
+2573,04-01-2024,Vikram Rao,South ,Printer,electronics ,2,500,5000,paid,Yes,10,0,Card,High,Returned,2024-Q1,india ,,Sales Rep B
+2587,04-01-2024,Vikram Rao,South,Monitor,electronics ,1,800,800,Paid,No,15,18,,Medium,Returned,2024-Q3,INDIA,Delhi,Sales Rep B
+3072,04-01-2024,Vikram Rao,North,Monitor,Tech,3,15000,45000,,,15,,Online,,Not Returned,2024-Q3,India,Bangalore,Sales Rep C
+2589,01-01-2024,Arjun Singh,North,Tablet,electronics ,2,800,10000,Pending,Yes,5,28,Online,High,Not Returned,2024-Q1,india ,Mumbai,Sales Rep A
+2593,01-02-2024,Arjun Singh,North,Tablet,electronics ,5,800,4000,Pending,Yes,0,0,Offline,High,Returned,2024-Q3,India,Mumbai,
+3075,04-01-2024,,South ,Laptop,Tech,-1,15000,-15000,,,10,18,UPI,Low,,2024-Q1,India,Chennai,Sales Rep A
+3076,05-01-2024,Vikram Rao,South,Mouse,Tech,5,20000,,Completed,,,28,,Low,,2024-Q1,india ,,
+2599,03-01-2024,,South,Keyboard,electronics ,5,12000,60000,Paid,No,15,18,Offline,Low,,2024-Q2,India,Delhi,Sales Rep B
+3078,05-01-2024,  Meera Iyer,South,Laptop,Tech,5,12000,60000,Completed,No,15,0,,High,,2024-Q3,INDIA,Bangalore,Sales Rep C
+2600,01-02-2024,,West,Mouse,electronics ,1,15000,15000,Paid,Yes,5,,Card,High,Not Returned,2024-Q2,INDIA,Bangalore,Sales Rep B
+3080,04-01-2024,Vikram Rao,South,Mouse,Tech,2,800,,paid,No,0,28,Online,Low,Not Returned,2024-Q2,INDIA,,
+2602,03-01-2024,Arjun Singh,West,Laptop,electronics ,-1,500,9999,paid,,5,18,Offline,Low,Returned,2024-Q2,INDIA,Chennai,Sales Rep C
+2604,01-01-2024,Meera Iyer,North,Monitor,electronics ,5,55000,275000,,No,5,18,Card,,Not Returned,2024-Q1,INDIA,Bangalore,Sales Rep A
+2605,03-01-2024,Arjun Singh,West,Mobile,electronics ,3,55000,165000,Paid,Yes,0,0,Online,Low,Returned,2024-Q2,india ,Delhi,Sales Rep A
+3084,03-01-2024,Kavya Nair,South ,Printer,Tech,5,500,,Pending,Yes,5,0,,,Not Returned,2024-Q2,India,Bangalore,
+2611,04-01-2024,Kavya Nair,South ,Tablet,electronics ,-1,500,-5000,paid,No,10,0,Offline,Medium,Returned,2024-Q3,India,Delhi,Sales Rep A
+2623,01-02-2024,Anita  Verma ,West,Tablet,electronics ,2,55000,110000,Completed,No,15,,,Low,Returned,2024-Q3,India,Bangalore,Sales Rep C
+2630,04-01-2024,Arjun Singh,West,Printer,electronics ,5,500,10000,paid,Yes,10,,Offline,Low,Returned,2024-Q1,India,Delhi,
+2632,01-01-2024,Rahul Sharma,East,Laptop,electronics ,-1,,10000,Paid,No,10,,,Medium,Not Returned,2024-Q2,INDIA,Delhi,Sales Rep B
+2637,03-01-2024,Meera Iyer,East,Monitor,electronics ,1,800,800,,,5,,Card,Low,Not Returned,2024-Q1,INDIA,Bangalore,Sales Rep C
+2641,04-01-2024,Rahul Sharma,East,Printer,electronics ,-1,55000,-55000,Completed,Yes,0,18,Online,,Not Returned,2024-Q2,INDIA,Chennai,Sales Rep A
+3091,03-01-2024,Vikram Rao,East,Keyboard,Tech,2,20000,5000,Pending,,,,Card,Low,,2024-Q3,india ,Chennai,Sales Rep B
+2642,01-01-2024,Arjun Singh,West,Printer,electronics ,2,55000,110000,,Yes,10,18,Online,High,Not Returned,2024-Q2,india ,Chennai,Sales Rep B
+2643,05-01-2024,Vikram Rao,South,Mouse,electronics ,3,12000,36000,Pending,,,,Online,Medium,Returned,2024-Q3,INDIA,,Sales Rep B
+3094,03-01-2024,Arjun Singh,South ,Keyboard,Tech,2,55000,10000,Completed,No,,,Offline,,,2024-Q1,india ,Bangalore,Sales Rep C
+2646,05-01-2024,Meera Iyer,North,Mouse,electronics ,1,20000,20000,Cancelled,No,15,,Card,Low,,2024-Q2,INDIA,Delhi,Sales Rep A
+2648,05-01-2024,Kavya Nair,North,Mouse,electronics ,1,12000,12000,,,0,28,UPI,Medium,Returned,2024-Q2,INDIA,Bangalore,Sales Rep A
+2652,03-01-2024,Meera Iyer,South ,Mobile,electronics ,2,800,10000,paid,Yes,0,0,UPI,High,,2024-Q3,India,Mumbai,Sales Rep A
+2654,05-01-2024,Meera Iyer,North,Laptop,electronics ,1,15000,15000,,Yes,0,18,Card,Low,Returned,2024-Q1,India,Bangalore,
+2657,05-01-2024,Kavya Nair,South,Mobile,electronics ,2,800,,Paid,Yes,0,28,Offline,Medium,Returned,2024-Q3,INDIA,Chennai,
+2658,03-01-2024,Vikram Rao,South ,Mouse,electronics ,3,12000,,Completed,,15,,,,Returned,2024-Q2,India,Chennai,
+3101,05-01-2024,Rahul Sharma,East,Mobile,Tech,5,20000,5000,,Yes,5,18,Card,Low,,2024-Q1,INDIA,,Sales Rep B
+3102,03-01-2024,,North,Monitor,Tech,3,800,2400,Cancelled,No,15,18,Offline,,Not Returned,2024-Q1,India,,
+3103,05-01-2024,  Meera Iyer,West,Keyboard,Tech,3,,10000,Cancelled,Yes,5,,,,Returned,2024-Q1,INDIA,Chennai,Sales Rep C
+3104,05-01-2024,,South ,Monitor,Tech,1,15000,,Paid,Yes,15,28,Offline,Medium,Returned,2024-Q1,India,Mumbai,Sales Rep B
+2662,01-02-2024,Kavya Nair,North,Monitor,electronics ,5,800,4000,,Yes,,18,Online,Low,,2024-Q3,INDIA,Mumbai,Sales Rep C
+2665,03-01-2024,Arjun Singh,East,Printer,electronics ,1,12000,9999,Completed,Yes,,28,UPI,High,Not Returned,2024-Q2,INDIA,Bangalore,Sales Rep C
+2668,01-02-2024,Meera Iyer,South ,Printer,electronics ,1,15000,15000,Cancelled,No,0,18,,,,2024-Q2,india ,Delhi,Sales Rep C
+3108,03-01-2024,Anita  Verma ,West,Tablet,Tech,2,55000,,Cancelled,,5,0,,Medium,Returned,2024-Q3,india ,Bangalore,Sales Rep A
+2672,04-01-2024,Vikram Rao,South ,Monitor,electronics ,1,12000,,Pending,Yes,,0,Card,,Returned,2024-Q1,india ,,Sales Rep C
+3110,01-02-2024,Rahul Sharma,North,Keyboard,Tech,5,,5000,Cancelled,Yes,0,0,UPI,,Returned,2024-Q1,India,Mumbai,Sales Rep A
+2673,03-01-2024,Rahul Sharma,North,Mouse,electronics ,-1,20000,9999,Cancelled,No,5,28,Offline,,Returned,2024-Q3,india ,,Sales Rep C
+3112,04-01-2024,Vikram Rao,East,Printer,Tech,2,800,,Paid,Yes,10,18,Online,High,Not Returned,2024-Q1,INDIA,Bangalore,Sales Rep B
+2677,01-02-2024,Vikram Rao,North,Keyboard,electronics ,2,20000,40000,Completed,,0,,Offline,,Returned,2024-Q1,India,,
+3114,01-01-2024,  Meera Iyer,South,Mouse,Tech,5,500,5000,,,10,18,,,Returned,2024-Q1,India,Bangalore,Sales Rep A
+2684,01-02-2024,,South ,Laptop,electronics ,1,500,500,paid,Yes,15,28,Offline,,Not Returned,2024-Q2,India,Delhi,
+2686,04-01-2024,Rahul Sharma,South,Keyboard,electronics ,-1,15000,-15000,Cancelled,No,,28,UPI,Low,Not Returned,2024-Q2,india ,Bangalore,Sales Rep C
+2687,01-01-2024,Meera Iyer,South,Keyboard,electronics ,1,800,9999,paid,,,28,Offline,Low,Returned,2024-Q2,India,Bangalore,Sales Rep A
+2691,04-01-2024,Rahul Sharma,North,Tablet,electronics ,5,800,10000,Completed,Yes,5,28,,,,2024-Q3,India,Bangalore,Sales Rep B
+2693,04-01-2024,Vikram Rao,North,Monitor,electronics ,3,500,1500,Completed,Yes,0,28,UPI,High,,2024-Q2,India,,
+3120,01-01-2024,,South,Monitor,Tech,1,12000,12000,Paid,,0,0,Card,,Returned,2024-Q1,INDIA,Mumbai,Sales Rep A
+2698,01-01-2024,Rahul Sharma,North,Monitor,electronics ,1,55000,55000,,,0,18,Card,High,,2024-Q2,india ,Chennai,Sales Rep B
+2701,01-01-2024,,West,Mouse,electronics ,-1,800,-800,Paid,,0,18,,Low,Returned,2024-Q1,india ,Chennai,Sales Rep A
+3123,05-01-2024,Rahul Sharma,East,Mobile,Tech,5,55000,275000,paid,,15,18,UPI,Low,Not Returned,2024-Q2,india ,Chennai,Sales Rep A
+2702,01-02-2024,Meera Iyer,East,Printer,electronics ,-1,800,-800,Completed,,10,0,Offline,Low,Returned,2024-Q3,INDIA,Chennai,
+3125,01-01-2024,,South ,Monitor,Tech,5,55000,,Completed,Yes,10,0,Online,Low,,2024-Q1,INDIA,,Sales Rep A
+2706,01-01-2024,Kavya Nair,West,Laptop,electronics ,2,500,5000,Completed,,5,,UPI,Medium,Returned,2024-Q2,India,,
+3127,05-01-2024,  Meera Iyer,West,Monitor,Tech,5,800,10000,,No,5,0,Offline,,,2024-Q2,INDIA,Mumbai,Sales Rep C
+2710,01-02-2024,Meera Iyer,South ,Mobile,electronics ,3,55000,165000,Cancelled,,5,0,Card,Medium,Returned,2024-Q1,INDIA,Bangalore,Sales Rep C
+3129,04-01-2024,Anita  Verma ,South,Mouse,Tech,5,15000,10000,,,,28,,High,,2024-Q2,India,Mumbai,
+2711,01-01-2024,Arjun Singh,East,Keyboard,electronics ,1,55000,55000,Pending,Yes,0,28,,,Not Returned,2024-Q1,india ,Bangalore,Sales Rep C
+3131,01-01-2024,Anita  Verma ,East,Mouse,Tech,1,,5000,,,,,Offline,High,Returned,2024-Q2,India,,
+2722,03-01-2024,Anita  Verma ,East,Mobile,electronics ,3,20000,-5000,paid,No,10,0,Offline,,,2024-Q2,india ,Mumbai,
+2723,04-01-2024,Kavya Nair,South,Monitor,electronics ,-1,800,9999,paid,,5,18,UPI,Medium,,2024-Q2,india ,Delhi,
+3134,04-01-2024,Rahul Sharma,North,Mobile,Tech,5,800,-5000,Completed,,,28,Offline,,,2024-Q3,India,Bangalore,Sales Rep C
+2728,05-01-2024,Arjun Singh,North,Mobile,electronics ,5,15000,75000,Completed,No,0,,Card,Low,Not Returned,2024-Q2,India,Chennai,Sales Rep A
+3136,01-02-2024,Anita  Verma ,West,Tablet,Tech,1,12000,12000,Cancelled,,,18,Card,,Not Returned,2024-Q1,india ,,Sales Rep C
+3137,05-01-2024,,East,Printer,Tech,2,20000,40000,Completed,No,,18,Card,,Returned,2024-Q2,india ,,
+2736,03-01-2024,Rahul Sharma,South,Laptop,electronics ,-1,20000,-20000,Completed,No,10,18,UPI,High,Returned,2024-Q2,india ,Mumbai,
+2737,01-02-2024,Meera Iyer,West,Printer,electronics ,2,12000,5000,,No,5,0,Card,Low,,2024-Q1,india ,Mumbai,
+2738,04-01-2024,Meera Iyer,West,Monitor,electronics ,3,500,1500,Pending,Yes,10,,Offline,Low,,2024-Q1,india ,Bangalore,Sales Rep C
+2741,05-01-2024,Rahul Sharma,South ,Monitor,electronics ,1,55000,55000,Paid,Yes,10,28,Online,Medium,,2024-Q3,India,Mumbai,
+2743,01-02-2024,Meera Iyer,South ,Printer,electronics ,2,800,10000,Pending,No,,0,Card,Low,Not Returned,2024-Q1,India,Delhi,Sales Rep C
+3143,04-01-2024,Vikram Rao,North,Printer,Tech,5,,5000,paid,,10,0,,High,Not Returned,2024-Q2,INDIA,Chennai,Sales Rep A
+2744,01-02-2024,,South ,Tablet,electronics ,5,20000,100000,Pending,,,18,UPI,High,Not Returned,2024-Q3,india ,Delhi,Sales Rep A
+3145,05-01-2024,Kavya Nair,West,Tablet,Tech,2,800,10000,Completed,,10,0,Card,Low,,2024-Q2,india ,Mumbai,Sales Rep A
+2745,01-01-2024,,South,Monitor,electronics ,5,15000,75000,Completed,,0,28,Card,Medium,,2024-Q1,India,,Sales Rep B
+2746,05-01-2024,Anita  Verma ,North,Mobile,electronics ,2,,10000,,No,,18,Online,,Not Returned,2024-Q2,india ,Delhi,Sales Rep B
+3148,05-01-2024,Arjun Singh,South,Tablet,Tech,5,55000,-5000,,No,5,0,Card,,Not Returned,2024-Q3,india ,,Sales Rep C
+2752,01-02-2024,Arjun Singh,North,Mobile,electronics ,1,20000,20000,Pending,No,,28,Card,,Not Returned,2024-Q3,INDIA,Chennai,Sales Rep A
+3150,01-02-2024,Anita  Verma ,South ,Printer,Tech,5,20000,10000,Paid,No,5,18,Card,Low,Not Returned,2024-Q2,India,Chennai,Sales Rep C
+3151,01-01-2024,,East,Keyboard,Tech,3,500,1500,Pending,Yes,0,0,UPI,Medium,Returned,2024-Q1,India,Chennai,
+2755,01-01-2024,Anita  Verma ,South ,Monitor,electronics ,3,20000,60000,Completed,,15,28,Card,Low,,2024-Q1,INDIA,Chennai,Sales Rep B
+3153,05-01-2024,  Meera Iyer,East,Keyboard,Tech,1,20000,20000,Cancelled,No,0,0,,High,Returned,2024-Q2,INDIA,,Sales Rep C
+2756,01-02-2024,Meera Iyer,West,Keyboard,electronics ,2,,10000,Completed,,10,0,,,,2024-Q2,India,Mumbai,
+2763,01-02-2024,Vikram Rao,North,Mobile,electronics ,-1,12000,,,,0,18,Online,Medium,,2024-Q2,india ,Mumbai,Sales Rep B
+3156,01-01-2024,,South ,Tablet,Tech,5,,5000,paid,No,10,18,Card,Medium,Returned,2024-Q3,INDIA,Chennai,
+2766,04-01-2024,Arjun Singh,East,Mobile,electronics ,2,800,1600,Cancelled,,,28,Online,Medium,Not Returned,2024-Q1,india ,Delhi,Sales Rep A
+3158,04-01-2024,Arjun Singh,South ,Keyboard,Tech,2,15000,-5000,Cancelled,No,,0,UPI,,Not Returned,2024-Q1,India,Delhi,Sales Rep B
+2768,03-01-2024,Vikram Rao,North,Mobile,electronics ,2,12000,24000,Pending,Yes,15,18,Online,,,2024-Q2,INDIA,,Sales Rep C
+2769,01-02-2024,Arjun Singh,East,Keyboard,electronics ,2,12000,10000,Completed,,15,28,Online,Medium,,2024-Q1,india ,Bangalore,
+3161,04-01-2024,,South ,Tablet,Tech,2,,10000,Paid,No,10,18,Card,Low,Not Returned,2024-Q3,india ,Delhi,
+3162,01-02-2024,  Meera Iyer,South ,Tablet,Tech,5,55000,275000,Paid,No,,18,UPI,High,Returned,2024-Q3,INDIA,Delhi,Sales Rep B
+3163,01-02-2024,Kavya Nair,West,Keyboard,Tech,2,800,,Cancelled,No,,,,,,2024-Q3,INDIA,Chennai,Sales Rep A
+2771,01-02-2024,Anita  Verma ,South,Tablet,electronics ,5,12000,,Paid,Yes,5,18,UPI,High,,2024-Q1,India,,
+3165,03-01-2024,Anita  Verma ,South,Printer,Tech,2,20000,,Cancelled,Yes,,,Offline,Medium,Returned,2024-Q3,India,Chennai,Sales Rep A
+2774,01-01-2024,Vikram Rao,South,Mobile,electronics ,-1,800,-800,paid,Yes,5,28,UPI,High,Not Returned,2024-Q2,INDIA,Chennai,Sales Rep C
+3167,01-01-2024,Rahul Sharma,North,Mouse,Tech,1,15000,15000,Completed,No,15,,Online,High,Returned,2024-Q3,INDIA,,Sales Rep C
+2777,05-01-2024,Meera Iyer,West,Keyboard,electronics ,2,500,,Completed,,10,28,Online,Medium,Not Returned,2024-Q3,india ,Mumbai,Sales Rep B
+2779,03-01-2024,,East,Mouse,electronics ,1,800,800,Paid,,10,18,Card,Low,Not Returned,2024-Q1,india ,Delhi,
+2781,05-01-2024,Anita  Verma ,South ,Keyboard,electronics ,3,20000,60000,Paid,Yes,10,28,Online,Medium,,2024-Q3,INDIA,Mumbai,Sales Rep C
+3171,03-01-2024,Rahul Sharma,North,Laptop,Tech,5,500,2500,Completed,No,10,0,Online,Medium,Not Returned,2024-Q1,india ,,
+2783,03-01-2024,Kavya Nair,West,Mobile,electronics ,2,,,Pending,,5,28,,High,,2024-Q2,India,Delhi,
+2784,04-01-2024,Vikram Rao,South,Tablet,electronics ,1,12000,12000,Completed,,10,0,Offline,Medium,Returned,2024-Q3,india ,Chennai,Sales Rep A
+2785,05-01-2024,Meera Iyer,West,Keyboard,electronics ,-1,20000,-20000,Cancelled,,10,,UPI,High,Not Returned,2024-Q2,india ,Delhi,Sales Rep C
+2787,03-01-2024,Arjun Singh,East,Printer,electronics ,2,500,1000,Completed,,15,0,Offline,Medium,,2024-Q2,INDIA,Bangalore,Sales Rep C
+2788,05-01-2024,Vikram Rao,West,Mobile,electronics ,5,55000,10000,,Yes,15,0,Online,,Returned,2024-Q1,India,,
+2790,04-01-2024,Meera Iyer,West,Tablet,electronics ,2,,10000,paid,Yes,15,28,Online,Low,Not Returned,2024-Q3,India,Mumbai,Sales Rep C
+3178,04-01-2024,Rahul Sharma,East,Mouse,Tech,3,800,2400,Pending,No,5,0,,Low,,2024-Q2,india ,Bangalore,Sales Rep A
+2795,05-01-2024,Vikram Rao,North,Monitor,electronics ,2,,5000,Cancelled,Yes,10,,Online,Low,Not Returned,2024-Q3,INDIA,Bangalore,Sales Rep C
+2798,05-01-2024,Arjun Singh,North,Mobile,electronics ,5,15000,,,No,10,28,Offline,Low,Not Returned,2024-Q3,india ,Delhi,Sales Rep B
+2799,01-02-2024,Anita  Verma ,South ,Tablet,electronics ,2,,5000,Pending,,5,0,Offline,Low,Returned,2024-Q3,India,Delhi,
+2803,05-01-2024,Kavya Nair,South,Mobile,electronics ,5,55000,10000,Cancelled,Yes,5,18,UPI,Medium,Returned,2024-Q3,india ,,
+2806,05-01-2024,Meera Iyer,West,Laptop,electronics ,-1,,5000,Completed,,10,,Offline,Low,,2024-Q2,INDIA,Delhi,
+2811,04-01-2024,Meera Iyer,West,Laptop,electronics ,5,20000,100000,Paid,No,10,18,UPI,Low,Returned,2024-Q3,India,Chennai,
+2812,01-01-2024,Arjun Singh,West,Printer,electronics ,3,,10000,Pending,,,18,Offline,,Not Returned,2024-Q1,India,Chennai,Sales Rep B
+2815,03-01-2024,Kavya Nair,South ,Printer,electronics ,2,20000,40000,Cancelled,Yes,5,0,Card,Low,Not Returned,2024-Q3,India,Chennai,
+3187,01-02-2024,Arjun Singh,South,Monitor,Tech,5,20000,100000,Paid,No,10,,Online,,Not Returned,2024-Q1,INDIA,,Sales Rep B
+2819,04-01-2024,Kavya Nair,West,Laptop,electronics ,2,500,1000,,No,0,,Online,High,Returned,2024-Q2,india ,Chennai,
+2821,01-01-2024,Meera Iyer,South,Keyboard,electronics ,-1,800,-800,Paid,No,10,18,Offline,Medium,Not Returned,2024-Q1,india ,Delhi,Sales Rep B
+2822,01-01-2024,Anita  Verma ,West,Laptop,electronics ,2,,10000,Paid,No,5,,Online,,Not Returned,2024-Q2,India,Chennai,Sales Rep C
+2833,05-01-2024,,West,Mobile,electronics ,5,20000,,,No,,,Online,Low,,2024-Q3,india ,Delhi,Sales Rep B
+2835,01-01-2024,Rahul Sharma,South ,Mouse,electronics ,1,15000,15000,paid,No,10,,UPI,High,,2024-Q1,india ,,Sales Rep B
+2839,04-01-2024,Meera Iyer,South,Mouse,electronics ,5,15000,,Completed,,5,18,Card,High,Returned,2024-Q2,India,Bangalore,Sales Rep A
+2843,03-01-2024,Arjun Singh,South ,Tablet,electronics ,5,,10000,Cancelled,No,10,0,Online,High,,2024-Q2,India,,Sales Rep C
+3195,05-01-2024,Anita  Verma ,East,Printer,Tech,1,12000,12000,Paid,Yes,,0,Online,Low,Not Returned,2024-Q1,India,Chennai,Sales Rep C
+2845,03-01-2024,Kavya Nair,South ,Monitor,electronics ,1,,,Cancelled,,0,28,UPI,,,2024-Q3,India,Bangalore,Sales Rep C
+2846,05-01-2024,Anita  Verma ,North,Mouse,electronics ,2,55000,,Paid,No,15,0,UPI,Low,Not Returned,2024-Q3,india ,Delhi,Sales Rep B
+2851,03-01-2024,Kavya Nair,South ,Laptop,electronics ,2,12000,-5000,paid,No,0,18,,Medium,,2024-Q2,India,Bangalore,Sales Rep B
+2855,01-01-2024,,South ,Monitor,electronics ,5,20000,100000,,No,0,18,Online,,,2024-Q3,India,Delhi,Sales Rep C
+2859,05-01-2024,Vikram Rao,West,Printer,electronics ,1,55000,55000,Completed,,15,18,Card,Medium,Returned,2024-Q2,india ,Chennai,Sales Rep C
+2862,03-01-2024,Rahul Sharma,South,Keyboard,electronics ,2,800,1600,,Yes,15,18,,Medium,Not Returned,2024-Q1,INDIA,Mumbai,Sales Rep A
+2864,05-01-2024,Rahul Sharma,East,Mobile,electronics ,5,12000,,paid,Yes,15,18,UPI,High,Not Returned,2024-Q1,india ,,Sales Rep A
+3203,04-01-2024,Arjun Singh,South ,Keyboard,Tech,3,500,1500,Completed,No,,18,Online,Medium,,2024-Q3,INDIA,Bangalore,
+2866,04-01-2024,Rahul Sharma,West,Laptop,electronics ,5,12000,60000,,No,,,Card,,Not Returned,2024-Q3,INDIA,Mumbai,Sales Rep A
+2874,01-01-2024,Anita  Verma ,West,Keyboard,electronics ,2,55000,110000,Completed,,5,,,High,,2024-Q3,India,Chennai,
+3206,05-01-2024,  Meera Iyer,North,Keyboard,Tech,1,20000,20000,Completed,,0,28,,High,Not Returned,2024-Q1,India,,Sales Rep C
+3207,05-01-2024,Kavya Nair,North,Mouse,Tech,2,800,1600,Pending,,15,,Offline,High,Not Returned,2024-Q3,INDIA,Mumbai,Sales Rep A
+3208,01-02-2024,,South ,Printer,Tech,5,,10000,,Yes,0,,,Medium,,2024-Q3,india ,Chennai,
+3209,01-01-2024,Kavya Nair,South,Mobile,Tech,3,20000,60000,Completed,Yes,0,0,Offline,Medium,,2024-Q2,INDIA,Chennai,Sales Rep B
+2875,03-01-2024,Meera Iyer,East,Mobile,electronics ,1,800,,Completed,Yes,0,,UPI,Medium,Not Returned,2024-Q3,India,Chennai,Sales Rep B
+2888,01-01-2024,Anita  Verma ,South,Keyboard,electronics ,3,55000,165000,Cancelled,No,5,0,Offline,Low,Not Returned,2024-Q3,India,Delhi,Sales Rep C
+2889,04-01-2024,Anita  Verma ,East,Printer,electronics ,1,800,800,paid,,10,0,UPI,Low,Returned,2024-Q1,INDIA,Chennai,
+2897,03-01-2024,Anita  Verma ,West,Tablet,electronics ,-1,12000,-12000,Cancelled,Yes,,0,Card,Low,Returned,2024-Q1,India,Mumbai,Sales Rep C
+3214,01-02-2024,Kavya Nair,North,Monitor,Tech,2,55000,5000,Cancelled,,0,,Card,,,2024-Q1,India,,Sales Rep B
+2899,03-01-2024,,East,Printer,electronics ,3,500,1500,Pending,,5,18,,Medium,Returned,2024-Q3,india ,Bangalore,Sales Rep C
+2902,05-01-2024,Arjun Singh,South,Mobile,electronics ,2,20000,40000,,,15,,UPI,Medium,Not Returned,2024-Q3,India,Delhi,Sales Rep A
+3217,03-01-2024,  Meera Iyer,East,Tablet,Tech,3,20000,-5000,Paid,No,15,,Offline,Low,,2024-Q1,INDIA,Chennai,Sales Rep C
+2904,05-01-2024,Arjun Singh,East,Mouse,electronics ,-1,55000,-55000,Cancelled,Yes,10,,Online,High,Not Returned,2024-Q2,india ,Chennai,Sales Rep B
+3219,01-02-2024,  Meera Iyer,East,Mouse,Tech,5,12000,5000,Cancelled,No,10,18,Online,High,,2024-Q3,india ,,Sales Rep A
+2905,03-01-2024,Vikram Rao,West,Printer,electronics ,3,500,1500,,No,,28,Offline,Medium,Not Returned,2024-Q3,INDIA,Chennai,Sales Rep B
+3221,01-02-2024,Arjun Singh,North,Tablet,Tech,2,20000,10000,paid,Yes,5,28,Offline,High,,2024-Q1,India,Mumbai,
+3222,04-01-2024,,North,Tablet,Tech,5,500,5000,Pending,No,15,,,Low,Not Returned,2024-Q2,india ,Bangalore,
+2906,04-01-2024,Kavya Nair,West,Laptop,electronics ,5,,,,Yes,15,18,,Low,Returned,2024-Q3,india ,Bangalore,
+2909,04-01-2024,Vikram Rao,North,Tablet,electronics ,2,,10000,paid,Yes,10,0,Online,,Returned,2024-Q2,india ,Chennai,Sales Rep C
+2910,01-02-2024,Kavya Nair,West,Printer,electronics ,2,12000,5000,Paid,No,15,28,Offline,,Not Returned,2024-Q1,INDIA,Chennai,
+2911,05-01-2024,,East,Mobile,electronics ,1,55000,9999,Cancelled,No,,0,UPI,Low,Not Returned,2024-Q1,india ,,Sales Rep A
+3227,01-02-2024,Vikram Rao,North,Monitor,Tech,5,20000,10000,Completed,Yes,15,18,Online,High,Returned,2024-Q3,INDIA,Mumbai,Sales Rep C
+2913,03-01-2024,Arjun Singh,East,Laptop,electronics ,2,15000,,Pending,Yes,15,,,High,,2024-Q2,INDIA,Bangalore,Sales Rep B
+2914,01-02-2024,,South,Laptop,electronics ,-1,,,paid,Yes,0,0,Online,Medium,Not Returned,2024-Q1,India,Chennai,Sales Rep B
+2920,04-01-2024,Vikram Rao,East,Monitor,electronics ,2,12000,24000,,Yes,15,,,Low,,2024-Q1,India,,Sales Rep A
+2927,04-01-2024,Vikram Rao,South ,Monitor,electronics ,5,20000,,Completed,Yes,,28,Offline,Low,Not Returned,2024-Q3,india ,Bangalore,Sales Rep B
+2933,01-01-2024,Vikram Rao,West,Laptop,electronics ,2,800,5000,Pending,No,0,28,UPI,,,2024-Q1,india ,,
+2935,05-01-2024,,North,Tablet,electronics ,5,500,2500,,,15,18,,,Returned,2024-Q1,INDIA,Chennai,Sales Rep A
+2937,01-01-2024,Arjun Singh,South ,Tablet,electronics ,3,,,Paid,,5,0,Offline,,Not Returned,2024-Q1,India,Bangalore,Sales Rep B
+2939,04-01-2024,Rahul Sharma,South ,Mouse,electronics ,5,12000,60000,Cancelled,,0,,UPI,High,Not Returned,2024-Q2,INDIA,Bangalore,Sales Rep A
+3236,04-01-2024,,North,Laptop,Tech,-1,20000,-20000,Completed,Yes,,18,UPI,,Returned,2024-Q3,India,Chennai,Sales Rep C
+3237,01-02-2024,,North,Tablet,Tech,1,55000,,,Yes,,18,Online,,,2024-Q3,india ,Delhi,
+2946,01-02-2024,Meera Iyer,North,Tablet,electronics ,5,55000,275000,Completed,No,15,28,Card,Low,Not Returned,2024-Q2,INDIA,Bangalore,Sales Rep C
+3239,03-01-2024,Anita  Verma ,East,Keyboard,Tech,5,800,10000,Cancelled,,5,18,Offline,Low,Not Returned,2024-Q1,india ,Chennai,
+2952,04-01-2024,Kavya Nair,North,Monitor,electronics ,2,20000,9999,Completed,No,0,18,Offline,High,Not Returned,2024-Q1,India,Mumbai,
+2954,05-01-2024,Kavya Nair,South ,Printer,electronics ,5,15000,75000,,No,5,18,Online,Low,Returned,2024-Q1,india ,Chennai,Sales Rep A
+3242,04-01-2024,Anita  Verma ,South ,Printer,Tech,-1,,10000,Completed,,10,,Online,Low,,2024-Q2,india ,Mumbai,
+2956,05-01-2024,Meera Iyer,South ,Printer,electronics ,2,500,1000,Completed,Yes,5,0,Online,,,2024-Q2,india ,Chennai,Sales Rep C
+3244,01-02-2024,Kavya Nair,East,Monitor,Tech,-1,500,-500,Completed,No,5,0,UPI,High,Returned,2024-Q1,india ,Chennai,Sales Rep C
+3245,04-01-2024,Rahul Sharma,South,Mouse,Tech,2,500,-5000,Paid,Yes,10,0,Offline,Medium,,2024-Q2,INDIA,Bangalore,Sales Rep C
+2958,01-01-2024,Kavya Nair,West,Mobile,electronics ,-1,15000,-15000,paid,Yes,10,28,UPI,Low,Returned,2024-Q3,india ,Chennai,Sales Rep C
+3247,01-01-2024,,East,Mouse,Tech,5,500,2500,,,,,,,Not Returned,2024-Q1,INDIA,Chennai,
+2960,01-02-2024,Arjun Singh,East,Tablet,electronics ,1,12000,12000,paid,Yes,5,18,Online,,Not Returned,2024-Q1,India,Mumbai,Sales Rep B
+2961,01-01-2024,Arjun Singh,North,Keyboard,electronics ,1,800,800,Completed,Yes,10,18,UPI,Low,Returned,2024-Q1,india ,Delhi,Sales Rep B
+2967,05-01-2024,,West,Monitor,electronics ,5,20000,,Pending,Yes,10,,Offline,High,Returned,2024-Q2,INDIA,Chennai,Sales Rep C
+2969,01-02-2024,Anita  Verma ,North,Tablet,electronics ,2,12000,,Paid,No,15,,UPI,High,,2024-Q2,india ,,Sales Rep C
+3252,04-01-2024,,North,Laptop,Tech,-1,12000,-12000,,,10,18,,,Returned,2024-Q2,India,Mumbai,
+2970,01-01-2024,Arjun Singh,East,Mobile,electronics ,1,,10000,,Yes,0,0,Offline,Low,Returned,2024-Q1,INDIA,Chennai,
+2971,05-01-2024,,East,Keyboard,electronics ,1,12000,12000,Pending,No,0,0,UPI,,Not Returned,2024-Q3,India,,Sales Rep A
+3255,03-01-2024,Kavya Nair,North,Monitor,Tech,2,20000,,,,5,18,Card,Low,,2024-Q2,india ,Chennai,
+2977,05-01-2024,,North,Printer,electronics ,3,55000,165000,Paid,No,15,,Offline,,Not Returned,2024-Q1,india ,Delhi,Sales Rep A
+3257,05-01-2024,,South,Laptop,Tech,1,15000,,paid,Yes,15,0,UPI,Low,Not Returned,2024-Q3,india ,Chennai,
+3258,03-01-2024,Arjun Singh,West,Printer,Tech,2,500,10000,paid,Yes,0,18,Online,High,Not Returned,2024-Q2,INDIA,Bangalore,
+2978,04-01-2024,,South ,Mobile,electronics ,3,15000,45000,Completed,Yes,10,18,,Medium,Not Returned,2024-Q1,INDIA,Delhi,Sales Rep C
+3260,05-01-2024,,South,Tablet,Tech,5,20000,5000,Pending,,15,0,,,Returned,2024-Q3,INDIA,Chennai,Sales Rep A
+2982,03-01-2024,Rahul Sharma,West,Printer,electronics ,5,800,4000,Cancelled,Yes,15,,Card,Low,Not Returned,2024-Q3,INDIA,Bangalore,Sales Rep C
+2986,01-02-2024,Rahul Sharma,South,Tablet,electronics ,5,800,5000,Paid,No,10,18,Online,Medium,Returned,2024-Q3,INDIA,Bangalore,
+3263,05-01-2024,,South ,Mouse,Tech,3,15000,45000,Cancelled,,15,0,Online,Low,,2024-Q3,India,,
+3264,01-01-2024,Anita  Verma ,North,Mouse,Tech,5,,5000,Completed,No,10,0,UPI,Low,Returned,2024-Q1,india ,Chennai,
+3265,03-01-2024,Rahul Sharma,South,Mobile,Tech,1,15000,15000,,No,15,,Card,Medium,Not Returned,2024-Q2,INDIA,Chennai,Sales Rep B
+2987,01-01-2024,Vikram Rao,East,Mouse,electronics ,2,500,,,No,10,0,Online,,,2024-Q1,India,Chennai,
+3267,04-01-2024,,North,Mouse,Tech,2,15000,30000,Paid,,15,,Card,High,Not Returned,2024-Q2,India,Bangalore,
+2989,01-01-2024,Arjun Singh,East,Laptop,electronics ,-1,,10000,,,0,,UPI,,,2024-Q3,India,Delhi,Sales Rep B
+3269,01-02-2024,Rahul Sharma,South,Tablet,Tech,5,12000,,paid,Yes,5,28,UPI,High,,2024-Q3,India,Mumbai,Sales Rep C
+2993,01-02-2024,Vikram Rao,East,Mouse,electronics ,2,500,1000,Completed,Yes,15,18,Offline,Low,Returned,2024-Q2,india ,,Sales Rep A
+2994,01-01-2024,Anita  Verma ,North,Printer,electronics ,1,15000,15000,paid,Yes,15,28,Online,,,2024-Q1,india ,,
+3272,01-01-2024,Anita  Verma ,South,Tablet,Tech,3,800,2400,Paid,,10,,UPI,Low,,2024-Q2,INDIA,Chennai,Sales Rep B
+2996,03-01-2024,Rahul Sharma,East,Printer,electronics ,5,,5000,Completed,Yes,,,Offline,Medium,Returned,2024-Q3,INDIA,Bangalore,Sales Rep A
+3274,05-01-2024,,South ,Laptop,Tech,2,20000,5000,Paid,No,0,,Card,High,,2024-Q1,INDIA,Chennai,
+3275,05-01-2024,Arjun Singh,East,Mobile,Tech,1,800,800,Pending,,0,,Online,Medium,Returned,2024-Q1,india ,Bangalore,
+2997,04-01-2024,Kavya Nair,West,Monitor,electronics ,2,15000,5000,Cancelled,No,5,0,Online,,Returned,2024-Q1,INDIA,Delhi,Sales Rep A
+2998,03-01-2024,,North,Tablet,electronics ,2,20000,5000,Paid,Yes,0,0,,Medium,Not Returned,2024-Q2,INDIA,,
+3278,01-02-2024,Rahul Sharma,East,Keyboard,Tech,1,20000,20000,Completed,,10,0,,Low,Returned,2024-Q3,india ,Bangalore,
+3279,04-01-2024,,South,Mobile,Tech,-1,500,-500,Cancelled,No,15,18,Card,Medium,Not Returned,2024-Q2,india ,Delhi,Sales Rep B
+2999,03-01-2024,Anita  Verma ,East,Keyboard,electronics ,1,800,800,Pending,Yes,0,0,Card,Medium,,2024-Q2,india ,Chennai,
+3281,04-01-2024,Anita  Verma ,North,Mobile,Tech,1,55000,55000,Pending,No,,,Offline,,Returned,2024-Q2,INDIA,Chennai,Sales Rep C
+3000,01-01-2024,Kavya Nair,East,Laptop,electronics ,3,,10000,Pending,,10,,Online,High,Not Returned,2024-Q2,India,Mumbai,Sales Rep B
+3001,01-01-2024,Arjun Singh,North,Laptop,electronics ,-1,800,-800,Pending,No,0,18,,Medium,,2024-Q1,India,Mumbai,
+3284,03-01-2024,Vikram Rao,East,Keyboard,Tech,5,15000,,Paid,,10,18,UPI,,,2024-Q2,india ,Delhi,Sales Rep A
+3285,01-01-2024,Kavya Nair,East,Tablet,Tech,1,,5000,,Yes,15,28,Card,Medium,,2024-Q1,India,Bangalore,Sales Rep B
+3009,04-01-2024,,South ,Mouse,electronics ,5,20000,10000,Completed,,5,18,Offline,,Not Returned,2024-Q1,INDIA,Chennai,Sales Rep C
+3287,03-01-2024,Vikram Rao,South,Laptop,Tech,2,15000,,paid,,15,18,Offline,High,Returned,2024-Q1,India,Delhi,Sales Rep A
+3288,05-01-2024,Anita  Verma ,North,Tablet,Tech,1,20000,9999,Completed,,,0,Online,,,2024-Q2,India,Bangalore,
+3289,01-02-2024,Kavya Nair,South,Laptop,Tech,-1,500,-500,,Yes,0,18,UPI,,Not Returned,2024-Q1,INDIA,Chennai,Sales Rep A
+3012,01-02-2024,Rahul Sharma,South,Mouse,electronics ,2,12000,24000,Completed,Yes,,18,Online,Low,,2024-Q2,INDIA,Delhi,Sales Rep A
+3291,01-02-2024,Kavya Nair,North,Tablet,Tech,3,15000,45000,Cancelled,Yes,15,18,,High,Returned,2024-Q2,india ,,Sales Rep C
+3292,04-01-2024,Anita  Verma ,South,Mobile,Tech,2,,10000,paid,,,,Offline,Medium,Not Returned,2024-Q2,INDIA,Mumbai,
+3013,05-01-2024,Meera Iyer,East,Mouse,electronics ,3,,5000,Paid,Yes,,0,Offline,Low,Not Returned,2024-Q1,INDIA,,Sales Rep B
+3016,04-01-2024,Meera Iyer,South,Keyboard,electronics ,5,20000,10000,Completed,Yes,15,0,Online,High,,2024-Q1,India,Bangalore,Sales Rep A
+3029,04-01-2024,Meera Iyer,South ,Mouse,electronics ,1,500,,Paid,,,0,Offline,Low,Not Returned,2024-Q2,INDIA,Mumbai,
+3037,05-01-2024,,South,Laptop,electronics ,3,500,1500,Pending,Yes,15,0,UPI,Low,,2024-Q2,India,Delhi,
+3297,01-02-2024,Kavya Nair,East,Tablet,Tech,-1,,5000,Completed,Yes,0,18,UPI,,Not Returned,2024-Q3,india ,,Sales Rep C
+3044,01-01-2024,Kavya Nair,North,Tablet,electronics ,2,15000,30000,Paid,,5,0,Offline,,Not Returned,2024-Q2,INDIA,Bangalore,
+3299,03-01-2024,Anita  Verma ,South ,Printer,Tech,5,12000,5000,Paid,No,10,,Offline,,Not Returned,2024-Q3,india ,Mumbai,Sales Rep C
+3300,01-01-2024,Kavya Nair,North,Keyboard,Tech,-1,800,-800,Completed,No,15,28,,Low,,2024-Q3,INDIA,Delhi,Sales Rep C
+3301,01-02-2024,  Meera Iyer,South ,Printer,Tech,3,55000,165000,Pending,Yes,15,,Offline,Low,Not Returned,2024-Q3,INDIA,Delhi,Sales Rep B
+3302,05-01-2024,Rahul Sharma,West,Tablet,Tech,5,500,2500,,Yes,10,28,Card,High,,2024-Q1,INDIA,,Sales Rep C
+3046,05-01-2024,Arjun Singh,North,Keyboard,electronics ,5,55000,5000,paid,Yes,15,,Card,High,,2024-Q1,india ,Chennai,Sales Rep B
+3048,03-01-2024,Anita  Verma ,South ,Keyboard,electronics ,2,500,5000,Cancelled,Yes,10,0,Card,Medium,Not Returned,2024-Q2,india ,Bangalore,Sales Rep A
+3052,01-02-2024,Arjun Singh,East,Mobile,electronics ,5,800,10000,Cancelled,,,18,UPI,High,Returned,2024-Q1,INDIA,Delhi,Sales Rep A
+3306,04-01-2024,  Meera Iyer,West,Laptop,Tech,2,20000,5000,,No,5,0,Card,,Not Returned,2024-Q1,INDIA,Delhi,Sales Rep B
+3064,04-01-2024,Anita  Verma ,North,Mouse,electronics ,5,12000,60000,paid,,15,,Offline,Medium,Not Returned,2024-Q1,INDIA,Mumbai,Sales Rep C
+3066,03-01-2024,Arjun Singh,South,Mobile,electronics ,2,55000,110000,Completed,Yes,15,0,UPI,High,Returned,2024-Q1,INDIA,Mumbai,Sales Rep A
+3069,01-02-2024,,South,Mouse,electronics ,3,20000,60000,Paid,No,15,0,Offline,,,2024-Q2,INDIA,,Sales Rep B
+3071,05-01-2024,,South,Printer,electronics ,5,500,5000,paid,,5,0,,Medium,,2024-Q3,india ,Bangalore,Sales Rep A
+3311,03-01-2024,Arjun Singh,South ,Mobile,Tech,-1,20000,-20000,Completed,No,5,0,Offline,Medium,Not Returned,2024-Q1,india ,Mumbai,Sales Rep B
+3312,01-02-2024,Rahul Sharma,South,Mouse,Tech,3,20000,60000,Paid,Yes,5,,Offline,Medium,Returned,2024-Q1,INDIA,Bangalore,Sales Rep B
+3074,03-01-2024,Rahul Sharma,East,Keyboard,electronics ,1,12000,12000,Paid,,10,,,Medium,,2024-Q1,INDIA,Chennai,Sales Rep A
+3314,03-01-2024,Anita  Verma ,East,Mobile,Tech,2,15000,30000,Pending,Yes,15,0,,Low,Not Returned,2024-Q2,INDIA,Mumbai,Sales Rep C
+3079,05-01-2024,Anita  Verma ,South ,Keyboard,electronics ,-1,800,-800,,No,5,18,Card,Medium,Not Returned,2024-Q3,India,,
+3316,03-01-2024,,South ,Mouse,Tech,3,,,Cancelled,No,0,,Online,Low,,2024-Q2,INDIA,,Sales Rep C
+3081,01-01-2024,Rahul Sharma,North,Mobile,electronics ,2,12000,5000,,Yes,10,28,Card,Low,Returned,2024-Q3,india ,Bangalore,Sales Rep C
+3083,03-01-2024,Anita  Verma ,South ,Printer,electronics ,5,15000,75000,Cancelled,No,5,28,UPI,Medium,,2024-Q1,india ,,Sales Rep B
+3319,05-01-2024,,South,Tablet,Tech,-1,12000,9999,Paid,No,5,0,UPI,Low,Not Returned,2024-Q2,INDIA,Chennai,
+3320,05-01-2024,Rahul Sharma,North,Keyboard,Tech,2,15000,10000,Paid,No,15,,Offline,Low,Not Returned,2024-Q2,india ,Mumbai,Sales Rep C
+3085,03-01-2024,Rahul Sharma,South ,Tablet,electronics ,5,,5000,Cancelled,No,10,18,Online,Medium,Not Returned,2024-Q3,INDIA,Mumbai,Sales Rep A
+3089,01-01-2024,Vikram Rao,South ,Keyboard,electronics ,-1,800,-800,,Yes,,18,UPI,High,Not Returned,2024-Q2,India,Chennai,
+3323,05-01-2024,Kavya Nair,West,Mouse,Tech,2,55000,110000,Pending,No,5,28,UPI,Low,,2024-Q3,INDIA,Delhi,Sales Rep C
+3324,05-01-2024,Arjun Singh,West,Tablet,Tech,-1,20000,-20000,Cancelled,,10,18,,High,,2024-Q1,India,Chennai,Sales Rep A
+3095,04-01-2024,Anita  Verma ,North,Mobile,electronics ,2,20000,5000,,,5,28,Card,Medium,Returned,2024-Q3,India,Chennai,Sales Rep A
+3097,01-02-2024,Vikram Rao,South ,Monitor,electronics ,5,20000,100000,Paid,,5,,UPI,High,,2024-Q2,India,Chennai,
+3109,01-01-2024,Kavya Nair,North,Mobile,electronics ,2,500,1000,Paid,,5,18,Online,Medium,Returned,2024-Q1,INDIA,Bangalore,Sales Rep C
+3111,03-01-2024,Vikram Rao,South ,Printer,electronics ,-1,500,,paid,Yes,,18,Online,Low,,2024-Q1,india ,Bangalore,
+3329,01-01-2024,Vikram Rao,East,Mouse,Tech,2,,10000,,Yes,15,0,Card,Medium,Returned,2024-Q3,india ,Mumbai,Sales Rep A
+3330,05-01-2024,Rahul Sharma,North,Mobile,Tech,1,800,800,paid,,15,28,Offline,Low,Not Returned,2024-Q1,India,Bangalore,Sales Rep A
+3115,05-01-2024,Arjun Singh,South ,Tablet,electronics ,2,20000,9999,Pending,Yes,5,0,Card,High,,2024-Q1,India,Chennai,Sales Rep C
+3116,01-02-2024,,South,Keyboard,electronics ,1,12000,-5000,Pending,Yes,5,0,UPI,High,Not Returned,2024-Q2,INDIA,Mumbai,Sales Rep C
+3117,05-01-2024,Vikram Rao,North,Tablet,electronics ,2,15000,9999,Pending,Yes,0,18,Card,High,Returned,2024-Q1,India,Mumbai,
+3118,04-01-2024,Arjun Singh,West,Printer,electronics ,5,12000,60000,,Yes,10,,,Low,Not Returned,2024-Q2,india ,Chennai,Sales Rep B
+3335,01-02-2024,Kavya Nair,South ,Monitor,Tech,5,15000,75000,Completed,No,0,28,Offline,Low,Returned,2024-Q3,India,Bangalore,
+3336,04-01-2024,Rahul Sharma,North,Laptop,Tech,3,55000,165000,Cancelled,No,10,18,Card,Low,Not Returned,2024-Q2,India,Delhi,Sales Rep A
+3119,01-02-2024,Meera Iyer,East,Monitor,electronics ,3,12000,36000,Paid,Yes,0,0,Online,High,Returned,2024-Q1,India,Bangalore,Sales Rep B
+3338,03-01-2024,,North,Keyboard,Tech,2,20000,5000,paid,,10,18,Online,,,2024-Q1,india ,Bangalore,Sales Rep C
+3121,01-02-2024,Kavya Nair,North,Monitor,electronics ,3,500,,Paid,Yes,0,,Offline,Low,Returned,2024-Q1,india ,Delhi,
+3132,01-01-2024,Kavya Nair,West,Tablet,electronics ,2,800,,,Yes,5,0,UPI,Low,,2024-Q3,INDIA,Chennai,Sales Rep C
+3341,01-01-2024,Anita  Verma ,East,Mobile,Tech,5,,10000,,,0,,Offline,,Not Returned,2024-Q3,INDIA,Delhi,Sales Rep B
+3138,01-02-2024,Kavya Nair,East,Laptop,electronics ,2,55000,110000,paid,Yes,10,18,UPI,Low,,2024-Q3,India,Mumbai,Sales Rep B
+3139,05-01-2024,Anita  Verma ,South ,Laptop,electronics ,3,800,2400,paid,No,15,,Offline,,,2024-Q3,India,Bangalore,Sales Rep A
+3344,01-01-2024,Rahul Sharma,North,Mouse,Tech,5,15000,9999,Completed,,,28,Online,Medium,Returned,2024-Q2,india ,Chennai,Sales Rep A
+3147,05-01-2024,Meera Iyer,West,Mobile,electronics ,5,800,5000,Pending,Yes,15,18,Online,Low,Not Returned,2024-Q2,INDIA,Mumbai,Sales Rep C
+3152,04-01-2024,,West,Tablet,electronics ,2,,10000,paid,No,,0,UPI,High,Returned,2024-Q1,India,Delhi,Sales Rep A
+3157,03-01-2024,Rahul Sharma,North,Mouse,electronics ,3,20000,60000,Pending,No,10,28,UPI,Low,,2024-Q1,India,Mumbai,Sales Rep A
+3164,01-02-2024,Meera Iyer,West,Laptop,electronics ,3,20000,60000,Completed,,5,28,UPI,Medium,Returned,2024-Q1,INDIA,,Sales Rep C
+3168,01-01-2024,Kavya Nair,North,Printer,electronics ,2,12000,,paid,No,15,0,Card,High,,2024-Q1,INDIA,Delhi,
+3174,04-01-2024,Meera Iyer,South ,Laptop,electronics ,5,800,4000,Paid,No,,,Offline,Low,Not Returned,2024-Q1,INDIA,Bangalore,Sales Rep C
+3175,01-02-2024,Rahul Sharma,North,Mobile,electronics ,1,500,500,Cancelled,No,15,18,UPI,High,Not Returned,2024-Q1,INDIA,Mumbai,
+3177,05-01-2024,Vikram Rao,South ,Mobile,electronics ,5,55000,,Paid,,,,Offline,,Not Returned,2024-Q1,India,Chennai,Sales Rep C
+3353,01-01-2024,Kavya Nair,East,Tablet,Tech,5,55000,,Completed,No,5,,,High,Returned,2024-Q3,India,Bangalore,
+3354,01-02-2024,,West,Laptop,Tech,3,55000,165000,Completed,,10,0,Offline,Low,Not Returned,2024-Q3,india ,,
+3355,01-01-2024,Kavya Nair,North,Tablet,Tech,1,12000,,,Yes,5,,,,,2024-Q2,INDIA,,Sales Rep C
+3180,01-02-2024,Meera Iyer,South,Tablet,electronics ,3,55000,165000,paid,,5,28,Card,High,Returned,2024-Q1,india ,,Sales Rep B
+3357,05-01-2024,Rahul Sharma,South ,Laptop,Tech,5,,5000,Paid,No,10,18,Online,,Not Returned,2024-Q1,India,Bangalore,Sales Rep B
+3181,04-01-2024,Anita  Verma ,North,Mobile,electronics ,2,500,1000,Paid,No,,28,Online,,Returned,2024-Q1,india ,,Sales Rep A
+3182,01-01-2024,Kavya Nair,South,Printer,electronics ,1,55000,55000,Paid,,0,28,Offline,,Returned,2024-Q3,India,Delhi,Sales Rep B
+3184,01-01-2024,Kavya Nair,South ,Printer,electronics ,2,,5000,,,10,28,Offline,Medium,,2024-Q3,india ,Bangalore,Sales Rep B
+3361,01-01-2024,Kavya Nair,South ,Keyboard,Tech,2,800,,Paid,Yes,10,0,UPI,High,Returned,2024-Q3,India,Bangalore,Sales Rep B
+3362,04-01-2024,Anita  Verma ,West,Mouse,Tech,5,15000,,Cancelled,,,,,High,Not Returned,2024-Q1,INDIA,Delhi,
+3185,03-01-2024,Anita  Verma ,South ,Tablet,electronics ,5,,10000,Completed,Yes,15,0,,Medium,Not Returned,2024-Q1,india ,,Sales Rep A
+3188,05-01-2024,Kavya Nair,South,Keyboard,electronics ,2,20000,10000,paid,No,5,,Card,,Returned,2024-Q3,India,Delhi,
+3189,03-01-2024,Vikram Rao,North,Monitor,electronics ,1,12000,12000,Completed,,10,28,Online,Low,Not Returned,2024-Q1,India,,Sales Rep B
+3190,05-01-2024,Rahul Sharma,South ,Tablet,electronics ,2,,,Paid,Yes,15,28,Online,High,Returned,2024-Q1,India,Mumbai,Sales Rep C
+3191,01-01-2024,Kavya Nair,North,Mobile,electronics ,5,800,10000,Pending,,15,,Online,Medium,Returned,2024-Q3,India,Bangalore,
+3193,01-01-2024,Rahul Sharma,East,Laptop,electronics ,5,12000,5000,paid,,5,28,,Low,Not Returned,2024-Q3,INDIA,Delhi,Sales Rep A
+3369,01-02-2024,Kavya Nair,North,Printer,Tech,1,55000,55000,paid,,10,0,,High,,2024-Q2,India,Chennai,
+3196,03-01-2024,Rahul Sharma,North,Keyboard,electronics ,1,800,800,Cancelled,,0,18,Card,Medium,,2024-Q2,india ,Chennai,
+3371,04-01-2024,Rahul Sharma,North,Laptop,Tech,-1,15000,-15000,Cancelled,Yes,5,18,,,Returned,2024-Q2,India,Chennai,Sales Rep A
+3198,01-01-2024,Kavya Nair,West,Mouse,electronics ,5,800,,Completed,No,0,18,UPI,Low,,2024-Q3,India,Chennai,Sales Rep B
+3373,03-01-2024,,North,Laptop,Tech,5,12000,60000,Paid,No,5,0,Card,,,2024-Q3,INDIA,Chennai,
+3200,01-01-2024,Rahul Sharma,West,Mobile,electronics ,2,500,1000,Pending,No,5,,Offline,Low,Returned,2024-Q2,INDIA,Delhi,Sales Rep B
+3205,01-01-2024,,North,Laptop,electronics ,2,800,,paid,Yes,,0,Offline,Medium,Not Returned,2024-Q3,India,Mumbai,Sales Rep B
+3376,05-01-2024,  Meera Iyer,East,Printer,Tech,5,800,10000,Pending,No,15,0,Offline,High,,2024-Q1,india ,Mumbai,Sales Rep A
+3210,01-01-2024,Arjun Singh,North,Tablet,electronics ,2,500,1000,Completed,No,5,18,,High,Returned,2024-Q2,india ,,Sales Rep B
+3378,01-02-2024,Rahul Sharma,East,Printer,Tech,-1,15000,-15000,Completed,No,,28,Offline,Low,Not Returned,2024-Q3,India,Mumbai,Sales Rep C
+3213,01-01-2024,Arjun Singh,South ,Mobile,electronics ,1,500,500,Completed,No,10,,,High,,2024-Q3,India,Chennai,Sales Rep A
+3380,01-02-2024,Arjun Singh,South,Tablet,Tech,5,500,10000,,No,,18,Online,Low,,2024-Q2,INDIA,Mumbai,Sales Rep C
+3215,03-01-2024,Anita  Verma ,South ,Printer,electronics ,1,,,Paid,,15,,Offline,Medium,,2024-Q1,India,Mumbai,Sales Rep C
+3382,01-02-2024,  Meera Iyer,North,Laptop,Tech,5,500,,Completed,Yes,10,,Online,Medium,Not Returned,2024-Q1,India,,Sales Rep C
+3383,01-01-2024,Vikram Rao,South,Laptop,Tech,1,55000,55000,Completed,,,0,Online,High,Not Returned,2024-Q1,India,Chennai,
+3216,03-01-2024,,South ,Tablet,electronics ,5,55000,275000,Completed,No,0,,Offline,,Returned,2024-Q1,INDIA,,Sales Rep C
+3385,01-01-2024,Kavya Nair,East,Printer,Tech,2,800,10000,Completed,,10,28,Online,High,Returned,2024-Q1,india ,Delhi,Sales Rep B
+3386,01-01-2024,,South,Keyboard,Tech,3,800,,Cancelled,No,,0,UPI,Medium,Not Returned,2024-Q3,India,Chennai,Sales Rep C
+3387,05-01-2024,Vikram Rao,South ,Laptop,Tech,1,12000,,Completed,Yes,5,18,,,Not Returned,2024-Q2,india ,Mumbai,Sales Rep B
+3220,01-02-2024,Vikram Rao,South,Mouse,electronics ,2,800,10000,Cancelled,Yes,,,Card,Medium,Returned,2024-Q3,india ,Chennai,Sales Rep B
+3223,03-01-2024,Anita  Verma ,East,Mobile,electronics ,2,,5000,Pending,,15,28,UPI,,,2024-Q3,INDIA,Bangalore,Sales Rep A
+3224,01-02-2024,Rahul Sharma,South,Tablet,electronics ,5,15000,75000,Pending,Yes,,0,,Low,,2024-Q2,INDIA,Mumbai,
+3225,05-01-2024,Anita  Verma ,East,Printer,electronics ,2,,10000,,No,15,28,UPI,Medium,Returned,2024-Q1,India,Bangalore,
+3226,05-01-2024,Rahul Sharma,East,Mobile,electronics ,2,15000,30000,Paid,No,0,28,,Medium,Returned,2024-Q1,india ,Mumbai,
+3228,01-02-2024,Anita  Verma ,North,Laptop,electronics ,-1,,10000,Cancelled,,15,0,,Low,Not Returned,2024-Q1,India,Delhi,
+3229,05-01-2024,Meera Iyer,West,Tablet,electronics ,2,15000,10000,Cancelled,,15,0,Online,,Returned,2024-Q3,India,Mumbai,Sales Rep C
+3395,01-02-2024,,South ,Printer,Tech,5,20000,100000,Completed,Yes,10,,Offline,Low,Not Returned,2024-Q3,India,Chennai,Sales Rep A
+3230,01-02-2024,Anita  Verma ,West,Monitor,electronics ,5,20000,5000,paid,,15,,Card,,Returned,2024-Q1,india ,Mumbai,Sales Rep A
+3232,01-02-2024,Vikram Rao,South,Laptop,electronics ,1,15000,15000,paid,No,15,18,Online,,Returned,2024-Q3,india ,Chennai,Sales Rep A
+3238,01-02-2024,Arjun Singh,West,Printer,electronics ,5,12000,10000,paid,Yes,5,18,Offline,Medium,Returned,2024-Q3,INDIA,Mumbai,Sales Rep A
+3246,04-01-2024,Rahul Sharma,South ,Keyboard,electronics ,-1,800,-800,paid,Yes,5,,UPI,,Returned,2024-Q1,INDIA,Chennai,Sales Rep B
+3400,03-01-2024,Arjun Singh,West,Mouse,Tech,1,15000,15000,Completed,Yes,15,18,,Low,Returned,2024-Q2,india ,Bangalore,
+3249,01-01-2024,Meera Iyer,East,Monitor,electronics ,-1,55000,-55000,Pending,No,,,Card,,Returned,2024-Q3,India,Mumbai,Sales Rep B
+3250,03-01-2024,Arjun Singh,South ,Mouse,electronics ,5,800,4000,Completed,No,10,,,,Not Returned,2024-Q1,india ,Chennai,Sales Rep C
+3254,05-01-2024,Meera Iyer,East,Keyboard,electronics ,-1,800,-800,Pending,No,15,,Offline,Low,Not Returned,2024-Q2,india ,Chennai,
+3261,03-01-2024,Anita  Verma ,East,Mouse,electronics ,3,500,1500,Completed,No,5,0,Online,Medium,,2024-Q3,india ,Mumbai,Sales Rep B
+3268,01-02-2024,Vikram Rao,North,Mobile,electronics ,5,,10000,Cancelled,No,5,0,Online,Medium,Returned,2024-Q3,INDIA,,
+3276,01-02-2024,Anita  Verma ,North,Tablet,electronics ,2,15000,30000,paid,Yes,0,,Offline,,,2024-Q2,INDIA,Delhi,Sales Rep C
+3280,01-01-2024,,North,Monitor,electronics ,2,20000,40000,,Yes,5,18,Online,Low,,2024-Q3,India,Chennai,
+3408,04-01-2024,Kavya Nair,North,Mobile,Tech,1,20000,,paid,Yes,0,18,UPI,High,Returned,2024-Q2,India,Bangalore,
+3282,03-01-2024,Vikram Rao,South,Laptop,electronics ,2,,5000,Completed,Yes,10,28,,High,,2024-Q3,INDIA,Delhi,Sales Rep A
+3290,01-02-2024,Vikram Rao,South,Keyboard,electronics ,1,55000,55000,paid,,15,18,Online,High,Not Returned,2024-Q3,India,Delhi,Sales Rep B
+3293,05-01-2024,Meera Iyer,West,Mobile,electronics ,2,55000,5000,Completed,Yes,5,,,Low,Returned,2024-Q1,India,Chennai,Sales Rep B
+3412,05-01-2024,Anita  Verma ,South,Monitor,Tech,1,500,500,paid,No,5,0,Offline,High,Not Returned,2024-Q1,india ,Mumbai,
+3295,01-01-2024,,West,Monitor,electronics ,3,500,1500,Paid,,0,,Card,Medium,Returned,2024-Q3,INDIA,,Sales Rep A
+3414,05-01-2024,Arjun Singh,North,Monitor,Tech,-1,12000,-12000,Paid,,,,Card,High,Not Returned,2024-Q3,india ,Delhi,Sales Rep C
+3415,01-02-2024,Rahul Sharma,South ,Laptop,Tech,5,,,Cancelled,Yes,,18,,High,Returned,2024-Q1,India,Delhi,
+3416,01-01-2024,Arjun Singh,East,Keyboard,Tech,5,15000,5000,Paid,,5,18,Offline,Low,Returned,2024-Q1,India,Chennai,Sales Rep A
+3298,03-01-2024,Kavya Nair,North,Mobile,electronics ,5,15000,5000,Completed,Yes,10,18,Card,Low,Returned,2024-Q3,india ,Bangalore,Sales Rep A
+3418,05-01-2024,  Meera Iyer,South ,Printer,Tech,5,12000,5000,Pending,,5,18,Offline,Medium,Returned,2024-Q2,India,Bangalore,Sales Rep B
+3419,01-01-2024,Arjun Singh,South ,Mouse,Tech,-1,12000,-5000,,,5,0,Offline,Low,Not Returned,2024-Q1,India,,Sales Rep A
+3420,05-01-2024,,East,Printer,Tech,5,,10000,,,5,0,Online,Medium,Returned,2024-Q2,india ,Chennai,Sales Rep A
+3303,01-01-2024,Meera Iyer,North,Mobile,electronics ,1,20000,20000,paid,No,0,,UPI,Low,,2024-Q3,India,Mumbai,Sales Rep B
+3305,03-01-2024,Meera Iyer,North,Keyboard,electronics ,-1,800,-800,Completed,Yes,0,18,UPI,Low,Returned,2024-Q1,India,Chennai,Sales Rep A
+3309,03-01-2024,Anita  Verma ,East,Laptop,electronics ,-1,12000,-12000,paid,Yes,0,28,Card,,Not Returned,2024-Q1,india ,Bangalore,Sales Rep B
+3313,04-01-2024,,South,Monitor,electronics ,5,500,,,,,18,,Low,,2024-Q2,INDIA,Delhi,
+3425,05-01-2024,  Meera Iyer,West,Monitor,Tech,2,,,Completed,,5,28,UPI,Medium,Not Returned,2024-Q3,INDIA,Delhi,Sales Rep B
+3426,01-02-2024,Vikram Rao,East,Mouse,Tech,2,55000,110000,Pending,,,0,,Medium,,2024-Q1,india ,,Sales Rep C
+3315,01-01-2024,Kavya Nair,North,Tablet,electronics ,1,55000,55000,,Yes,10,,UPI,Low,Not Returned,2024-Q2,India,Delhi,Sales Rep B
+3428,03-01-2024,,East,Laptop,Tech,5,500,2500,Pending,,,28,,Medium,,2024-Q3,India,Delhi,Sales Rep C
+3429,01-02-2024,,South,Laptop,Tech,2,,10000,,No,15,,Offline,Medium,Not Returned,2024-Q2,India,Delhi,
+3326,03-01-2024,Meera Iyer,South,Monitor,electronics ,3,20000,60000,paid,,15,0,Online,Medium,,2024-Q1,INDIA,Mumbai,Sales Rep B
+3431,01-02-2024,Kavya Nair,West,Mobile,Tech,5,20000,10000,Pending,Yes,0,0,Offline,Medium,Returned,2024-Q2,India,Delhi,Sales Rep B
+3332,05-01-2024,,South,Monitor,electronics ,2,12000,9999,paid,No,0,18,Card,,,2024-Q1,India,Delhi,Sales Rep B
+3433,03-01-2024,Vikram Rao,North,Laptop,Tech,5,15000,9999,paid,,0,0,Online,Medium,Returned,2024-Q2,India,,Sales Rep B
+3333,01-01-2024,Vikram Rao,East,Keyboard,electronics ,5,800,,Completed,Yes,10,28,UPI,Medium,Returned,2024-Q3,india ,Bangalore,Sales Rep C
+3340,05-01-2024,Vikram Rao,West,Mobile,electronics ,5,,10000,Paid,No,10,18,Online,,,2024-Q3,India,Mumbai,Sales Rep C
+3347,05-01-2024,,North,Mouse,electronics ,1,15000,15000,paid,Yes,15,0,Offline,,Not Returned,2024-Q3,INDIA,Chennai,Sales Rep A
+3351,03-01-2024,Arjun Singh,East,Mouse,electronics ,5,15000,,Paid,No,0,18,,High,Not Returned,2024-Q1,india ,Delhi,
+3438,04-01-2024,  Meera Iyer,North,Monitor,Tech,-1,20000,-20000,paid,No,,28,Offline,High,Not Returned,2024-Q2,India,Bangalore,
+3358,01-02-2024,Meera Iyer,South,Printer,electronics ,5,800,4000,paid,No,,28,,,Not Returned,2024-Q2,India,,Sales Rep B
+3359,05-01-2024,,East,Tablet,electronics ,1,15000,15000,paid,Yes,0,18,Online,Medium,Returned,2024-Q3,INDIA,Bangalore,Sales Rep B
+3363,05-01-2024,,West,Tablet,electronics ,-1,,,paid,Yes,0,0,,Low,,2024-Q1,India,Bangalore,Sales Rep A
+3442,03-01-2024,Rahul Sharma,North,Laptop,Tech,2,15000,30000,Pending,Yes,,28,Card,,,2024-Q2,India,Mumbai,Sales Rep C
+3365,01-01-2024,Rahul Sharma,East,Mobile,electronics ,1,15000,15000,paid,No,15,,Online,,Not Returned,2024-Q2,INDIA,,
+3366,03-01-2024,Meera Iyer,West,Monitor,electronics ,3,800,2400,paid,,0,0,Online,Medium,Not Returned,2024-Q3,INDIA,Mumbai,Sales Rep B
+3368,01-01-2024,,East,Mouse,electronics ,-1,20000,-20000,paid,No,5,28,Offline,,Not Returned,2024-Q1,India,Delhi,Sales Rep C
+3370,04-01-2024,Rahul Sharma,North,Laptop,electronics ,3,800,-5000,,Yes,5,0,Card,,Not Returned,2024-Q1,India,Mumbai,Sales Rep B
+3372,03-01-2024,Rahul Sharma,West,Mouse,electronics ,2,20000,5000,Completed,No,5,28,Card,,,2024-Q1,india ,Chennai,Sales Rep B
+3448,01-02-2024,Rahul Sharma,West,Monitor,Tech,5,12000,60000,Paid,,5,18,Offline,,Not Returned,2024-Q2,INDIA,Delhi,Sales Rep A
+3374,03-01-2024,Anita  Verma ,East,Keyboard,electronics ,5,,,Paid,No,15,18,Offline,Low,Returned,2024-Q3,INDIA,Chennai,Sales Rep C
+3450,05-01-2024,Vikram Rao,South ,Printer,Tech,2,,,Completed,No,0,28,Card,High,,2024-Q3,india ,,Sales Rep B
+3451,04-01-2024,Rahul Sharma,East,Mouse,Tech,2,,,Completed,,0,,UPI,High,Not Returned,2024-Q2,India,Chennai,Sales Rep A
+3375,04-01-2024,Rahul Sharma,South ,Monitor,electronics ,2,15000,10000,Cancelled,No,10,,Offline,Medium,Not Returned,2024-Q1,INDIA,Bangalore,Sales Rep C
+3453,01-02-2024,,North,Monitor,Tech,2,20000,,Paid,,15,28,,Low,Returned,2024-Q2,INDIA,Delhi,Sales Rep B
+3454,05-01-2024,Kavya Nair,South,Laptop,Tech,1,15000,15000,paid,No,10,0,Online,Low,Not Returned,2024-Q3,INDIA,Bangalore,Sales Rep C
+3455,01-01-2024,Kavya Nair,East,Printer,Tech,1,12000,12000,Completed,Yes,0,28,Card,Medium,Not Returned,2024-Q1,INDIA,,
+3456,01-01-2024,Vikram Rao,South,Printer,Tech,2,,,Cancelled,,0,,,High,Not Returned,2024-Q2,INDIA,Mumbai,Sales Rep C
+3377,03-01-2024,Kavya Nair,South ,Monitor,electronics ,5,55000,275000,paid,Yes,5,28,Card,Medium,Not Returned,2024-Q1,india ,Bangalore,Sales Rep C
+3458,01-01-2024,Rahul Sharma,West,Laptop,Tech,3,55000,9999,paid,No,10,0,UPI,High,Returned,2024-Q1,INDIA,,Sales Rep A
+3389,03-01-2024,Anita  Verma ,South,Mobile,electronics ,2,500,1000,paid,Yes,0,,,High,Not Returned,2024-Q3,INDIA,Bangalore,
+3460,01-01-2024,,South,Keyboard,Tech,5,55000,5000,Cancelled,,10,18,UPI,Low,Returned,2024-Q1,india ,,Sales Rep A
+3390,04-01-2024,Vikram Rao,West,Laptop,electronics ,5,12000,10000,Completed,,10,0,UPI,High,Returned,2024-Q3,india ,Chennai,Sales Rep A
+3394,01-02-2024,Anita  Verma ,South ,Printer,electronics ,2,20000,10000,paid,No,,0,Online,High,Not Returned,2024-Q1,India,Delhi,Sales Rep C
+3396,01-01-2024,Anita  Verma ,South,Keyboard,electronics ,5,12000,60000,,No,,0,Card,Low,Not Returned,2024-Q1,india ,Mumbai,Sales Rep C
+3397,01-01-2024,Anita  Verma ,East,Printer,electronics ,2,15000,30000,Completed,,10,28,UPI,,Not Returned,2024-Q1,India,Delhi,Sales Rep A
+3401,04-01-2024,Vikram Rao,South,Mobile,electronics ,2,55000,110000,Paid,,5,28,Offline,,Not Returned,2024-Q2,INDIA,Chennai,
+3402,05-01-2024,,South ,Printer,electronics ,-1,15000,-15000,,Yes,15,0,Card,,,2024-Q3,India,Chennai,Sales Rep A
+3407,01-01-2024,,South,Laptop,electronics ,5,800,9999,paid,,,28,Online,Low,Not Returned,2024-Q3,india ,,Sales Rep B
+3468,03-01-2024,Kavya Nair,West,Printer,Tech,-1,55000,-5000,paid,Yes,0,28,Offline,,Returned,2024-Q1,india ,,Sales Rep B
+3410,01-02-2024,Anita  Verma ,West,Printer,electronics ,1,20000,20000,paid,No,10,,,Medium,Returned,2024-Q2,India,,
+3470,04-01-2024,  Meera Iyer,West,Keyboard,Tech,2,20000,40000,Completed,,15,,,Medium,Not Returned,2024-Q2,India,Delhi,Sales Rep A
+3413,01-01-2024,Anita  Verma ,West,Mouse,electronics ,5,800,10000,Completed,No,10,18,UPI,Medium,,2024-Q3,india ,Delhi,Sales Rep B
+3417,01-01-2024,Anita  Verma ,East,Mouse,electronics ,2,15000,30000,Pending,Yes,0,18,Card,Low,Not Returned,2024-Q3,INDIA,Mumbai,Sales Rep B
+3473,05-01-2024,,East,Mobile,Tech,3,55000,-5000,,No,5,0,,,,2024-Q2,INDIA,Bangalore,
+3474,01-02-2024,Arjun Singh,North,Tablet,Tech,2,500,1000,Cancelled,,5,0,,Medium,Returned,2024-Q2,India,Mumbai,Sales Rep C
+3475,01-01-2024,Kavya Nair,East,Keyboard,Tech,5,12000,60000,Completed,Yes,,0,Card,,,2024-Q1,India,Mumbai,Sales Rep C
+3423,01-01-2024,Kavya Nair,West,Laptop,electronics ,3,12000,,paid,Yes,0,18,,Low,Not Returned,2024-Q1,india ,Mumbai,Sales Rep B
+3477,03-01-2024,,East,Laptop,Tech,3,15000,45000,paid,No,5,0,Offline,,,2024-Q3,india ,Bangalore,Sales Rep A
+3435,04-01-2024,Meera Iyer,North,Monitor,electronics ,5,20000,100000,paid,No,10,18,,Low,Returned,2024-Q1,INDIA,Delhi,Sales Rep B
+3440,03-01-2024,Meera Iyer,East,Laptop,electronics ,-1,15000,-15000,paid,Yes,10,28,UPI,Low,Returned,2024-Q3,india ,,
+3480,04-01-2024,Rahul Sharma,West,Mouse,Tech,5,20000,10000,Completed,Yes,5,28,Online,High,,2024-Q2,india ,Delhi,Sales Rep A
+3441,01-01-2024,Anita  Verma ,East,Printer,electronics ,5,800,4000,,No,5,,Offline,,,2024-Q3,India,Delhi,Sales Rep C
+3445,03-01-2024,,East,Monitor,electronics ,-1,,10000,paid,,15,18,UPI,High,Not Returned,2024-Q3,india ,Mumbai,
+3483,03-01-2024,Vikram Rao,South ,Monitor,Tech,5,12000,10000,Pending,Yes,,0,UPI,High,,2024-Q2,india ,Mumbai,Sales Rep A
+3447,03-01-2024,,West,Laptop,electronics ,1,20000,20000,Paid,Yes,5,,Card,,,2024-Q3,India,Chennai,Sales Rep A
+3485,01-02-2024,  Meera Iyer,North,Mobile,Tech,-1,12000,-12000,Pending,,,,Card,High,,2024-Q2,INDIA,,Sales Rep A
+3449,04-01-2024,Kavya Nair,South ,Monitor,electronics ,-1,55000,-55000,paid,,10,0,UPI,,Returned,2024-Q3,india ,Chennai,
+3461,05-01-2024,,North,Mobile,electronics ,5,800,4000,Completed,No,5,0,,High,,2024-Q1,India,Chennai,Sales Rep A
+3488,01-01-2024,Kavya Nair,South ,Laptop,Tech,1,800,-5000,Cancelled,,10,18,Online,High,Returned,2024-Q3,India,Bangalore,Sales Rep C
+3462,01-02-2024,,South,Mouse,electronics ,5,55000,275000,Pending,No,5,28,,,,2024-Q3,India,Delhi,
+3465,01-01-2024,Anita  Verma ,East,Mobile,electronics ,2,,10000,Pending,Yes,10,0,Card,Low,Returned,2024-Q3,india ,Delhi,Sales Rep A
+3469,01-01-2024,,South ,Keyboard,electronics ,1,12000,12000,paid,Yes,10,,,Medium,,2024-Q3,INDIA,,Sales Rep B
+3476,01-01-2024,,South ,Monitor,electronics ,2,20000,,Paid,,15,28,UPI,Medium,,2024-Q3,INDIA,Delhi,Sales Rep A
+3493,01-01-2024,Anita  Verma ,East,Monitor,Tech,2,800,10000,Completed,Yes,5,,,,Returned,2024-Q2,India,Bangalore,Sales Rep B
+3478,04-01-2024,Anita  Verma ,South,Laptop,electronics ,1,55000,55000,Pending,Yes,5,,Online,Medium,Returned,2024-Q1,INDIA,Delhi,Sales Rep A
+3484,01-01-2024,Vikram Rao,East,Tablet,electronics ,3,55000,165000,Paid,,10,0,Offline,Medium,Returned,2024-Q1,INDIA,Mumbai,Sales Rep B
+3486,05-01-2024,Vikram Rao,East,Laptop,electronics ,2,12000,24000,Pending,,15,18,Offline,Medium,Not Returned,2024-Q3,india ,Chennai,Sales Rep B
+3497,04-01-2024,Arjun Singh,West,Tablet,Tech,1,15000,15000,Pending,No,10,18,Online,Low,Not Returned,2024-Q3,INDIA,,
+3498,01-02-2024,Kavya Nair,North,Laptop,Tech,2,20000,10000,Paid,,,0,,,Not Returned,2024-Q3,india ,,Sales Rep B
+3492,04-01-2024,,South,Printer,electronics ,5,,10000,paid,Yes,10,,Online,Low,Returned,2024-Q1,India,Bangalore,Sales Rep A
+3496,04-01-2024,Meera Iyer,East,Keyboard,electronics ,2,500,1000,Cancelled,,10,18,Online,Medium,Not Returned,2024-Q1,India,,Sales Rep C
